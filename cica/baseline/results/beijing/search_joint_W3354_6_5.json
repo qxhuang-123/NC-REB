@@ -1,0 +1,17 @@
+{
+  "status": "infeasible",
+  "solver_status": 3,
+  "seconds": 18.136279100000138,
+  "bound": null,
+  "objective": null,
+  "gap": null,
+  "nodes": 1.0,
+  "tag": "search_joint_W3354_6_5",
+  "seeded_cuts": 638,
+  "separated_supports": [],
+  "mode": "full",
+  "capital_budget": 3354,
+  "proof": "infeasible_integer_master_with_valid_original_graph_cuts",
+  "lambda_endpoint": "6/5",
+  "right_contract": true
+}

@@ -1,0 +1,80 @@
+{
+  "file": "E:\\PythonProject\\NCREB-四城完整实验-20261102\\research\\history_20261023\\outputs\\shenzhen_shared_capital_observed_case.npz",
+  "sha256": "690afdf4ee1635a461aa70ccb9d0180a4f818e84387baa4e6f6bc248047931a2",
+  "fields": {
+    "times": {
+      "shape": [
+        758
+      ],
+      "dtype": "datetime64[ns]"
+    },
+    "uids": {
+      "shape": [
+        2395
+      ],
+      "dtype": "<U24"
+    },
+    "busy": {
+      "shape": [
+        758,
+        2395
+      ],
+      "dtype": "int32"
+    },
+    "baseline_capacity": {
+      "shape": [
+        758,
+        2395
+      ],
+      "dtype": "int32"
+    },
+    "demand": {
+      "shape": [
+        758,
+        1475
+      ],
+      "dtype": "int32"
+    },
+    "cell_keys": {
+      "shape": [
+        1475,
+        2
+      ],
+      "dtype": "int64"
+    },
+    "owner_cell": {
+      "shape": [
+        2395
+      ],
+      "dtype": "int64"
+    },
+    "coordinates_m": {
+      "shape": [
+        2395,
+        2
+      ],
+      "dtype": "float64"
+    }
+  },
+  "split_date": "2026-02-21",
+  "rows": 758,
+  "design_rows": 525,
+  "held_rows": 233,
+  "missing_demand_capacity_coords": 0,
+  "solver": [
+    13,
+    0,
+    3
+  ],
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.5.4",
+  "counts": [
+    2395,
+    1475,
+    14514,
+    525
+  ],
+  "groups": 359,
+  "historical_witnesses": 161,
+  "unique_historical_supports_with_singletons": 1499
+}

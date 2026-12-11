@@ -1,0 +1,62 @@
+{
+  "case": "access_150",
+  "ratio": "6/5",
+  "right": false,
+  "radius": 800,
+  "percent": 150,
+  "budget": 5889,
+  "unsupported": [],
+  "onsite_menu_fails": true,
+  "joint_menu_fails": false,
+  "menu_witness": [],
+  "onsite_menu_witness": [
+    {
+      "demand_cells": [
+        1630
+      ],
+      "supply_indices": [
+        174,
+        2307,
+        5972,
+        5990
+      ],
+      "demand": 78,
+      "capacity": 76,
+      "deficit": 2,
+      "rhs": 10,
+      "period": 78
+    }
+  ],
+  "joint": {
+    "status": "time_limit",
+    "solver_status": 9,
+    "seconds": 44.69290059999912,
+    "bound": null,
+    "objective": 5889.0,
+    "gap": null,
+    "nodes": 0.0,
+    "mode": "full",
+    "n_pool": 1007,
+    "n_laminar": null,
+    "lazy_supports": [],
+    "minutes_limit": 0.36666666666666664,
+    "new_capital": 130.0,
+    "original_capital": 5759.0,
+    "access_units": 0,
+    "access_groups": {},
+    "original_graph": {
+      "total_deficit": 0,
+      "worst_period_deficit": 0,
+      "unmet_periods": 0,
+      "periods": 525,
+      "legal_access": true,
+      "total_cost": 5889.0,
+      "new_cost": 130.0,
+      "onsite_count": 1045,
+      "new_count": 10,
+      "worst": null
+    },
+    "plan": "phase_access_150_1.npy"
+  },
+  "classification": "within_budget"
+}

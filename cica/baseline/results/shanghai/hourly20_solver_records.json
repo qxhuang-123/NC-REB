@@ -1,0 +1,4210 @@
+[
+  {
+    "status": "optimal",
+    "objective": 470.0,
+    "bound": 470.0,
+    "gap": 0.0,
+    "seconds": 1.5720430999999735,
+    "t": 0
+  },
+  {
+    "status": "optimal",
+    "objective": 366.0,
+    "bound": 366.0,
+    "gap": 0.0,
+    "seconds": 1.4537423000001581,
+    "t": 1
+  },
+  {
+    "status": "optimal",
+    "objective": 197.0,
+    "bound": 197.0,
+    "gap": 0.0,
+    "seconds": 1.244058600000244,
+    "t": 2
+  },
+  {
+    "status": "optimal",
+    "objective": 180.0,
+    "bound": 180.0,
+    "gap": 0.0,
+    "seconds": 1.1129822000002605,
+    "t": 3
+  },
+  {
+    "status": "optimal",
+    "objective": 137.0,
+    "bound": 137.0,
+    "gap": 0.0,
+    "seconds": 0.991087499999594,
+    "t": 4
+  },
+  {
+    "status": "optimal",
+    "objective": 155.0,
+    "bound": 155.0,
+    "gap": 0.0,
+    "seconds": 1.0460038000001077,
+    "t": 5
+  },
+  {
+    "status": "optimal",
+    "objective": 127.0,
+    "bound": 127.0,
+    "gap": 0.0,
+    "seconds": 0.8459081000000879,
+    "t": 6
+  },
+  {
+    "status": "optimal",
+    "objective": 101.0,
+    "bound": 101.0,
+    "gap": 0.0,
+    "seconds": 0.6421542999996745,
+    "t": 7
+  },
+  {
+    "status": "optimal",
+    "objective": 93.0,
+    "bound": 93.0,
+    "gap": 0.0,
+    "seconds": 0.5536735000005137,
+    "t": 8
+  },
+  {
+    "status": "optimal",
+    "objective": 63.0,
+    "bound": 63.0,
+    "gap": 0.0,
+    "seconds": 0.5647668999999951,
+    "t": 9
+  },
+  {
+    "status": "optimal",
+    "objective": 88.0,
+    "bound": 88.0,
+    "gap": 0.0,
+    "seconds": 0.5686150999999882,
+    "t": 10
+  },
+  {
+    "status": "optimal",
+    "objective": 90.0,
+    "bound": 90.0,
+    "gap": 0.0,
+    "seconds": 0.9133769999998549,
+    "t": 11
+  },
+  {
+    "status": "optimal",
+    "objective": 128.0,
+    "bound": 128.0,
+    "gap": 0.0,
+    "seconds": 1.327590599999894,
+    "t": 12
+  },
+  {
+    "status": "optimal",
+    "objective": 153.0,
+    "bound": 153.0,
+    "gap": 0.0,
+    "seconds": 1.2750836999994135,
+    "t": 13
+  },
+  {
+    "status": "optimal",
+    "objective": 108.0,
+    "bound": 108.0,
+    "gap": 0.0,
+    "seconds": 1.2951643000005788,
+    "t": 14
+  },
+  {
+    "status": "optimal",
+    "objective": 158.0,
+    "bound": 158.0,
+    "gap": 0.0,
+    "seconds": 1.3068496000005325,
+    "t": 15
+  },
+  {
+    "status": "optimal",
+    "objective": 156.0,
+    "bound": 156.0,
+    "gap": 0.0,
+    "seconds": 1.2398539000005258,
+    "t": 16
+  },
+  {
+    "status": "optimal",
+    "objective": 128.0,
+    "bound": 128.0,
+    "gap": 0.0,
+    "seconds": 1.2394105999992462,
+    "t": 17
+  },
+  {
+    "status": "optimal",
+    "objective": 83.0,
+    "bound": 83.0,
+    "gap": 0.0,
+    "seconds": 0.7857828999995036,
+    "t": 18
+  },
+  {
+    "status": "optimal",
+    "objective": 88.0,
+    "bound": 88.0,
+    "gap": 0.0,
+    "seconds": 0.5035761999997703,
+    "t": 19
+  },
+  {
+    "status": "optimal",
+    "objective": 93.0,
+    "bound": 93.0,
+    "gap": 0.0,
+    "seconds": 0.326680000000124,
+    "t": 20
+  },
+  {
+    "status": "optimal",
+    "objective": 103.0,
+    "bound": 103.0,
+    "gap": 0.0,
+    "seconds": 0.3406412000003911,
+    "t": 21
+  },
+  {
+    "status": "optimal",
+    "objective": 403.0,
+    "bound": 403.0,
+    "gap": 0.0,
+    "seconds": 0.6593081000000893,
+    "t": 22
+  },
+  {
+    "status": "optimal",
+    "objective": 308.0,
+    "bound": 308.0,
+    "gap": 0.0,
+    "seconds": 0.6282986999995046,
+    "t": 23
+  },
+  {
+    "status": "optimal",
+    "objective": 432.0,
+    "bound": 432.0,
+    "gap": 0.0,
+    "seconds": 0.7523472999992009,
+    "t": 24
+  },
+  {
+    "status": "optimal",
+    "objective": 281.0,
+    "bound": 281.0,
+    "gap": 0.0,
+    "seconds": 0.694202800000312,
+    "t": 25
+  },
+  {
+    "status": "optimal",
+    "objective": 160.0,
+    "bound": 160.0,
+    "gap": 0.0,
+    "seconds": 1.1820315000004484,
+    "t": 26
+  },
+  {
+    "status": "optimal",
+    "objective": 140.0,
+    "bound": 140.0,
+    "gap": 0.0,
+    "seconds": 0.8478293999996822,
+    "t": 27
+  },
+  {
+    "status": "optimal",
+    "objective": 165.0,
+    "bound": 165.0,
+    "gap": 0.0,
+    "seconds": 0.6012596999999005,
+    "t": 28
+  },
+  {
+    "status": "optimal",
+    "objective": 155.0,
+    "bound": 155.0,
+    "gap": 0.0,
+    "seconds": 0.536286000000473,
+    "t": 29
+  },
+  {
+    "status": "optimal",
+    "objective": 123.0,
+    "bound": 123.0,
+    "gap": 0.0,
+    "seconds": 0.46077340000010736,
+    "t": 30
+  },
+  {
+    "status": "optimal",
+    "objective": 101.0,
+    "bound": 101.0,
+    "gap": 0.0,
+    "seconds": 0.40246989999923244,
+    "t": 31
+  },
+  {
+    "status": "optimal",
+    "objective": 78.0,
+    "bound": 78.0,
+    "gap": 0.0,
+    "seconds": 0.34462509999957547,
+    "t": 32
+  },
+  {
+    "status": "optimal",
+    "objective": 68.0,
+    "bound": 68.0,
+    "gap": 0.0,
+    "seconds": 0.3238845999994737,
+    "t": 33
+  },
+  {
+    "status": "optimal",
+    "objective": 106.0,
+    "bound": 106.0,
+    "gap": 0.0,
+    "seconds": 0.4921524999999747,
+    "t": 34
+  },
+  {
+    "status": "optimal",
+    "objective": 121.0,
+    "bound": 121.0,
+    "gap": 0.0,
+    "seconds": 1.374453999999787,
+    "t": 35
+  },
+  {
+    "status": "optimal",
+    "objective": 123.0,
+    "bound": 123.0,
+    "gap": 0.0,
+    "seconds": 1.7262611999994988,
+    "t": 36
+  },
+  {
+    "status": "optimal",
+    "objective": 158.0,
+    "bound": 158.0,
+    "gap": 0.0,
+    "seconds": 1.8403419999995094,
+    "t": 37
+  },
+  {
+    "status": "optimal",
+    "objective": 146.0,
+    "bound": 146.0,
+    "gap": 0.0,
+    "seconds": 0.9703687000001082,
+    "t": 38
+  },
+  {
+    "status": "optimal",
+    "objective": 168.0,
+    "bound": 168.0,
+    "gap": 0.0,
+    "seconds": 0.7338847000000897,
+    "t": 39
+  },
+  {
+    "status": "optimal",
+    "objective": 189.0,
+    "bound": 189.0,
+    "gap": 0.0,
+    "seconds": 0.9323645000004035,
+    "t": 40
+  },
+  {
+    "status": "optimal",
+    "objective": 146.0,
+    "bound": 146.0,
+    "gap": 0.0,
+    "seconds": 0.9639958000007027,
+    "t": 41
+  },
+  {
+    "status": "optimal",
+    "objective": 96.0,
+    "bound": 96.0,
+    "gap": 0.0,
+    "seconds": 1.585279700000683,
+    "t": 42
+  },
+  {
+    "status": "optimal",
+    "objective": 96.0,
+    "bound": 96.0,
+    "gap": 0.0,
+    "seconds": 1.3008950000003097,
+    "t": 43
+  },
+  {
+    "status": "optimal",
+    "objective": 107.0,
+    "bound": 107.0,
+    "gap": 0.0,
+    "seconds": 1.0747474999998303,
+    "t": 44
+  },
+  {
+    "status": "optimal",
+    "objective": 124.0,
+    "bound": 124.0,
+    "gap": 0.0,
+    "seconds": 1.264719600000717,
+    "t": 45
+  },
+  {
+    "status": "bounded_or_seed",
+    "objective": 2246.0,
+    "bound": null,
+    "gap": null,
+    "seconds": 1.8703527999996368,
+    "t": 46
+  },
+  {
+    "status": "bounded_or_seed",
+    "objective": 2276.0,
+    "bound": null,
+    "gap": null,
+    "seconds": 1.7810202000000572,
+    "t": 47
+  },
+  {
+    "status": "bounded_or_seed",
+    "objective": 2241.0,
+    "bound": null,
+    "gap": null,
+    "seconds": 1.7730456999997841,
+    "t": 48
+  },
+  {
+    "status": "bounded_or_seed",
+    "objective": 2221.0,
+    "bound": null,
+    "gap": null,
+    "seconds": 1.7566815000000133,
+    "t": 49
+  },
+  {
+    "status": "bounded_or_seed",
+    "objective": 2221.0,
+    "bound": null,
+    "gap": null,
+    "seconds": 1.7996118999999453,
+    "t": 50
+  },
+  {
+    "status": "optimal",
+    "objective": 214.0,
+    "bound": 214.0,
+    "gap": 0.0,
+    "seconds": 1.5274003000004086,
+    "t": 51
+  },
+  {
+    "status": "optimal",
+    "objective": 193.0,
+    "bound": 193.0,
+    "gap": 0.0,
+    "seconds": 1.4982311000003392,
+    "t": 52
+  },
+  {
+    "status": "optimal",
+    "objective": 193.0,
+    "bound": 193.0,
+    "gap": 0.0,
+    "seconds": 1.4744588000003205,
+    "t": 53
+  },
+  {
+    "status": "optimal",
+    "objective": 136.0,
+    "bound": 136.0,
+    "gap": 0.0,
+    "seconds": 1.340342899999996,
+    "t": 54
+  },
+  {
+    "status": "optimal",
+    "objective": 108.0,
+    "bound": 108.0,
+    "gap": 0.0,
+    "seconds": 1.091118500000448,
+    "t": 55
+  },
+  {
+    "status": "optimal",
+    "objective": 101.0,
+    "bound": 101.0,
+    "gap": 0.0,
+    "seconds": 0.9352581999992253,
+    "t": 56
+  },
+  {
+    "status": "optimal",
+    "objective": 86.0,
+    "bound": 86.0,
+    "gap": 0.0,
+    "seconds": 0.8392017999995005,
+    "t": 57
+  },
+  {
+    "status": "optimal",
+    "objective": 86.0,
+    "bound": 86.0,
+    "gap": 0.0,
+    "seconds": 0.9810521999997945,
+    "t": 58
+  },
+  {
+    "status": "optimal",
+    "objective": 133.0,
+    "bound": 133.0,
+    "gap": 0.0,
+    "seconds": 1.3862859999999273,
+    "t": 59
+  },
+  {
+    "status": "optimal",
+    "objective": 174.0,
+    "bound": 174.0,
+    "gap": 0.0,
+    "seconds": 1.5744037999993452,
+    "t": 60
+  },
+  {
+    "status": "optimal",
+    "objective": 178.0,
+    "bound": 178.0,
+    "gap": 0.0,
+    "seconds": 1.6924757999995563,
+    "t": 61
+  },
+  {
+    "status": "optimal",
+    "objective": 158.0,
+    "bound": 158.0,
+    "gap": 0.0,
+    "seconds": 1.5358356999995522,
+    "t": 62
+  },
+  {
+    "status": "optimal",
+    "objective": 146.0,
+    "bound": 146.0,
+    "gap": 0.0,
+    "seconds": 1.604371400000673,
+    "t": 63
+  },
+  {
+    "status": "bounded_or_seed",
+    "objective": 196.0,
+    "bound": 136.0,
+    "gap": 0.30612244897959184,
+    "seconds": 1.8794643999999607,
+    "t": 64
+  },
+  {
+    "status": "optimal",
+    "objective": 172.0,
+    "bound": 172.0,
+    "gap": 0.0,
+    "seconds": 1.654785400000037,
+    "t": 65
+  },
+  {
+    "status": "optimal",
+    "objective": 93.0,
+    "bound": 93.0,
+    "gap": 0.0,
+    "seconds": 1.3102809000001798,
+    "t": 66
+  },
+  {
+    "status": "optimal",
+    "objective": 98.0,
+    "bound": 98.0,
+    "gap": 0.0,
+    "seconds": 1.18003569999928,
+    "t": 67
+  },
+  {
+    "status": "optimal",
+    "objective": 93.0,
+    "bound": 93.0,
+    "gap": 0.0,
+    "seconds": 1.0577141000003394,
+    "t": 68
+  },
+  {
+    "status": "optimal",
+    "objective": 108.0,
+    "bound": 108.0,
+    "gap": 0.0,
+    "seconds": 1.3304997999994157,
+    "t": 69
+  },
+  {
+    "status": "bounded_or_seed",
+    "objective": 2251.0,
+    "bound": null,
+    "gap": null,
+    "seconds": 1.9105515000001105,
+    "t": 70
+  },
+  {
+    "status": "bounded_or_seed",
+    "objective": 2263.0,
+    "bound": null,
+    "gap": null,
+    "seconds": 2.041951799999879,
+    "t": 71
+  },
+  {
+    "status": "bounded_or_seed",
+    "objective": 2261.0,
+    "bound": null,
+    "gap": null,
+    "seconds": 1.9120653999998467,
+    "t": 72
+  },
+  {
+    "status": "bounded_or_seed",
+    "objective": 2208.0,
+    "bound": null,
+    "gap": null,
+    "seconds": 1.8131563999995706,
+    "t": 73
+  },
+  {
+    "status": "bounded_or_seed",
+    "objective": 2221.0,
+    "bound": null,
+    "gap": null,
+    "seconds": 1.8026327000006859,
+    "t": 74
+  },
+  {
+    "status": "optimal",
+    "objective": 149.0,
+    "bound": 149.0,
+    "gap": 0.0,
+    "seconds": 1.7628449000003457,
+    "t": 75
+  },
+  {
+    "status": "optimal",
+    "objective": 146.0,
+    "bound": 146.0,
+    "gap": 0.0,
+    "seconds": 1.4186560000007375,
+    "t": 76
+  },
+  {
+    "status": "optimal",
+    "objective": 116.0,
+    "bound": 116.0,
+    "gap": 0.0,
+    "seconds": 1.470015599999897,
+    "t": 77
+  },
+  {
+    "status": "optimal",
+    "objective": 147.0,
+    "bound": 147.0,
+    "gap": 0.0,
+    "seconds": 1.1876023999993777,
+    "t": 78
+  },
+  {
+    "status": "optimal",
+    "objective": 88.0,
+    "bound": 88.0,
+    "gap": 0.0,
+    "seconds": 1.1374063000002934,
+    "t": 79
+  },
+  {
+    "status": "optimal",
+    "objective": 91.0,
+    "bound": 91.0,
+    "gap": 0.0,
+    "seconds": 1.1321649999999863,
+    "t": 80
+  },
+  {
+    "status": "optimal",
+    "objective": 128.0,
+    "bound": 128.0,
+    "gap": 0.0,
+    "seconds": 0.9129999000006137,
+    "t": 81
+  },
+  {
+    "status": "optimal",
+    "objective": 116.0,
+    "bound": 116.0,
+    "gap": 0.0,
+    "seconds": 0.8967949999996563,
+    "t": 82
+  },
+  {
+    "status": "optimal",
+    "objective": 134.0,
+    "bound": 134.0,
+    "gap": 0.0,
+    "seconds": 1.4669920999995156,
+    "t": 83
+  },
+  {
+    "status": "bounded_or_seed",
+    "objective": 151.0,
+    "bound": 138.0,
+    "gap": 0.08609271523178808,
+    "seconds": 1.8051769000003333,
+    "t": 84
+  },
+  {
+    "status": "bounded_or_seed",
+    "objective": 2273.0,
+    "bound": null,
+    "gap": null,
+    "seconds": 1.8846337000004496,
+    "t": 85
+  },
+  {
+    "status": "bounded_or_seed",
+    "objective": 2291.0,
+    "bound": null,
+    "gap": null,
+    "seconds": 1.8814681000003475,
+    "t": 86
+  },
+  {
+    "status": "optimal",
+    "objective": 166.0,
+    "bound": 166.0,
+    "gap": 0.0,
+    "seconds": 1.821993300000031,
+    "t": 87
+  },
+  {
+    "status": "optimal",
+    "objective": 159.0,
+    "bound": 159.0,
+    "gap": 0.0,
+    "seconds": 1.6734136000004582,
+    "t": 88
+  },
+  {
+    "status": "optimal",
+    "objective": 174.0,
+    "bound": 174.0,
+    "gap": 0.0,
+    "seconds": 1.5453267000002597,
+    "t": 89
+  },
+  {
+    "status": "optimal",
+    "objective": 93.0,
+    "bound": 93.0,
+    "gap": 0.0,
+    "seconds": 1.456438999999591,
+    "t": 90
+  },
+  {
+    "status": "optimal",
+    "objective": 81.0,
+    "bound": 81.0,
+    "gap": 0.0,
+    "seconds": 1.0436199999994642,
+    "t": 91
+  },
+  {
+    "status": "optimal",
+    "objective": 83.0,
+    "bound": 83.0,
+    "gap": 0.0,
+    "seconds": 0.8046416999995927,
+    "t": 92
+  },
+  {
+    "status": "optimal",
+    "objective": 68.0,
+    "bound": 68.0,
+    "gap": 0.0,
+    "seconds": 1.0021331999996619,
+    "t": 93
+  },
+  {
+    "status": "bounded_or_seed",
+    "objective": 2261.0,
+    "bound": null,
+    "gap": null,
+    "seconds": 1.7619795999999042,
+    "t": 94
+  },
+  {
+    "status": "bounded_or_seed",
+    "objective": 2286.0,
+    "bound": null,
+    "gap": null,
+    "seconds": 1.7910855000000083,
+    "t": 95
+  },
+  {
+    "status": "optimal",
+    "objective": 251.0,
+    "bound": 251.0,
+    "gap": 0.0,
+    "seconds": 1.7726647999998022,
+    "t": 96
+  },
+  {
+    "status": "optimal",
+    "objective": 173.0,
+    "bound": 173.0,
+    "gap": 0.0,
+    "seconds": 1.6518139999998311,
+    "t": 97
+  },
+  {
+    "status": "optimal",
+    "objective": 156.0,
+    "bound": 156.0,
+    "gap": 0.0,
+    "seconds": 1.1863855000001422,
+    "t": 98
+  },
+  {
+    "status": "optimal",
+    "objective": 127.0,
+    "bound": 127.0,
+    "gap": 0.0,
+    "seconds": 1.110611500000232,
+    "t": 99
+  },
+  {
+    "status": "optimal",
+    "objective": 91.0,
+    "bound": 91.0,
+    "gap": 0.0,
+    "seconds": 1.194038399999954,
+    "t": 100
+  },
+  {
+    "status": "optimal",
+    "objective": 116.0,
+    "bound": 116.0,
+    "gap": 0.0,
+    "seconds": 1.3682273000003988,
+    "t": 101
+  },
+  {
+    "status": "optimal",
+    "objective": 93.0,
+    "bound": 93.0,
+    "gap": 0.0,
+    "seconds": 1.1685484999998152,
+    "t": 102
+  },
+  {
+    "status": "optimal",
+    "objective": 68.0,
+    "bound": 68.0,
+    "gap": 0.0,
+    "seconds": 0.9756399999996574,
+    "t": 103
+  },
+  {
+    "status": "optimal",
+    "objective": 73.0,
+    "bound": 73.0,
+    "gap": 0.0,
+    "seconds": 0.8773886999997558,
+    "t": 104
+  },
+  {
+    "status": "optimal",
+    "objective": 93.0,
+    "bound": 93.0,
+    "gap": 0.0,
+    "seconds": 0.9325715000004493,
+    "t": 105
+  },
+  {
+    "status": "optimal",
+    "objective": 83.0,
+    "bound": 83.0,
+    "gap": 0.0,
+    "seconds": 0.9019858999999997,
+    "t": 106
+  },
+  {
+    "status": "optimal",
+    "objective": 133.0,
+    "bound": 133.0,
+    "gap": 0.0,
+    "seconds": 1.36228680000022,
+    "t": 107
+  },
+  {
+    "status": "bounded_or_seed",
+    "objective": 2261.0,
+    "bound": null,
+    "gap": null,
+    "seconds": 2.002932200000032,
+    "t": 108
+  },
+  {
+    "status": "optimal",
+    "objective": 173.0,
+    "bound": 173.0,
+    "gap": 0.0,
+    "seconds": 1.825270699999237,
+    "t": 109
+  },
+  {
+    "status": "optimal",
+    "objective": 148.0,
+    "bound": 148.0,
+    "gap": 0.0,
+    "seconds": 1.7924086000002717,
+    "t": 110
+  },
+  {
+    "status": "optimal",
+    "objective": 133.0,
+    "bound": 133.0,
+    "gap": 0.0,
+    "seconds": 1.6359362000002875,
+    "t": 111
+  },
+  {
+    "status": "optimal",
+    "objective": 133.0,
+    "bound": 133.0,
+    "gap": 0.0,
+    "seconds": 1.5716332000001785,
+    "t": 112
+  },
+  {
+    "status": "optimal",
+    "objective": 133.0,
+    "bound": 133.0,
+    "gap": 0.0,
+    "seconds": 1.6658587000001717,
+    "t": 113
+  },
+  {
+    "status": "optimal",
+    "objective": 108.0,
+    "bound": 108.0,
+    "gap": 0.0,
+    "seconds": 1.1984908000003998,
+    "t": 114
+  },
+  {
+    "status": "optimal",
+    "objective": 75.0,
+    "bound": 75.0,
+    "gap": 0.0,
+    "seconds": 1.0128318999995827,
+    "t": 115
+  },
+  {
+    "status": "optimal",
+    "objective": 80.0,
+    "bound": 80.0,
+    "gap": 0.0,
+    "seconds": 0.7424347999995007,
+    "t": 116
+  },
+  {
+    "status": "optimal",
+    "objective": 70.0,
+    "bound": 70.0,
+    "gap": 0.0,
+    "seconds": 1.1000047000006816,
+    "t": 117
+  },
+  {
+    "status": "optimal",
+    "objective": 264.0,
+    "bound": 264.0,
+    "gap": 0.0,
+    "seconds": 1.7962612000001172,
+    "t": 118
+  },
+  {
+    "status": "bounded_or_seed",
+    "objective": 2236.0,
+    "bound": null,
+    "gap": null,
+    "seconds": 1.9274234000004071,
+    "t": 119
+  },
+  {
+    "status": "bounded_or_seed",
+    "objective": 2251.0,
+    "bound": null,
+    "gap": null,
+    "seconds": 1.8283055000001696,
+    "t": 120
+  },
+  {
+    "status": "bounded_or_seed",
+    "objective": 2221.0,
+    "bound": null,
+    "gap": null,
+    "seconds": 1.7988563999997496,
+    "t": 121
+  },
+  {
+    "status": "optimal",
+    "objective": 162.0,
+    "bound": 162.0,
+    "gap": 0.0,
+    "seconds": 1.5713402999999744,
+    "t": 122
+  },
+  {
+    "status": "optimal",
+    "objective": 137.0,
+    "bound": 137.0,
+    "gap": 0.0,
+    "seconds": 1.4691374000003634,
+    "t": 123
+  },
+  {
+    "status": "optimal",
+    "objective": 98.0,
+    "bound": 98.0,
+    "gap": 0.0,
+    "seconds": 1.3675180999998702,
+    "t": 124
+  },
+  {
+    "status": "optimal",
+    "objective": 126.0,
+    "bound": 126.0,
+    "gap": 0.0,
+    "seconds": 1.3795776999995724,
+    "t": 125
+  },
+  {
+    "status": "optimal",
+    "objective": 88.0,
+    "bound": 88.0,
+    "gap": 0.0,
+    "seconds": 1.1671805000005406,
+    "t": 126
+  },
+  {
+    "status": "optimal",
+    "objective": 108.0,
+    "bound": 108.0,
+    "gap": 0.0,
+    "seconds": 0.7879434000005858,
+    "t": 127
+  },
+  {
+    "status": "optimal",
+    "objective": 55.0,
+    "bound": 55.0,
+    "gap": 0.0,
+    "seconds": 0.6853968000004897,
+    "t": 128
+  },
+  {
+    "status": "optimal",
+    "objective": 73.0,
+    "bound": 73.0,
+    "gap": 0.0,
+    "seconds": 0.6117206999997507,
+    "t": 129
+  },
+  {
+    "status": "optimal",
+    "objective": 78.0,
+    "bound": 78.0,
+    "gap": 0.0,
+    "seconds": 0.7859173000006194,
+    "t": 130
+  },
+  {
+    "status": "optimal",
+    "objective": 80.0,
+    "bound": 80.0,
+    "gap": 0.0,
+    "seconds": 1.167651300000216,
+    "t": 131
+  },
+  {
+    "status": "optimal",
+    "objective": 188.0,
+    "bound": 188.0,
+    "gap": 0.0,
+    "seconds": 1.3584290999997393,
+    "t": 132
+  },
+  {
+    "status": "optimal",
+    "objective": 153.0,
+    "bound": 153.0,
+    "gap": 0.0,
+    "seconds": 1.3685709000001225,
+    "t": 133
+  },
+  {
+    "status": "optimal",
+    "objective": 143.0,
+    "bound": 143.0,
+    "gap": 0.0,
+    "seconds": 1.2908108999999968,
+    "t": 134
+  },
+  {
+    "status": "optimal",
+    "objective": 128.0,
+    "bound": 128.0,
+    "gap": 0.0,
+    "seconds": 1.3459753999995883,
+    "t": 135
+  },
+  {
+    "status": "optimal",
+    "objective": 129.0,
+    "bound": 129.0,
+    "gap": 0.0,
+    "seconds": 1.2950752000006105,
+    "t": 136
+  },
+  {
+    "status": "optimal",
+    "objective": 113.0,
+    "bound": 113.0,
+    "gap": 0.0,
+    "seconds": 1.1412097000002177,
+    "t": 137
+  },
+  {
+    "status": "optimal",
+    "objective": 73.0,
+    "bound": 73.0,
+    "gap": 0.0,
+    "seconds": 0.9449416999996174,
+    "t": 138
+  },
+  {
+    "status": "optimal",
+    "objective": 73.0,
+    "bound": 73.0,
+    "gap": 0.0,
+    "seconds": 0.7879043000002639,
+    "t": 139
+  },
+  {
+    "status": "optimal",
+    "objective": 63.0,
+    "bound": 63.0,
+    "gap": 0.0,
+    "seconds": 0.8585454000003665,
+    "t": 140
+  },
+  {
+    "status": "optimal",
+    "objective": 103.0,
+    "bound": 103.0,
+    "gap": 0.0,
+    "seconds": 0.7898343999995632,
+    "t": 141
+  },
+  {
+    "status": "optimal",
+    "objective": 231.0,
+    "bound": 231.0,
+    "gap": 0.0,
+    "seconds": 1.4992763000000195,
+    "t": 142
+  },
+  {
+    "status": "optimal",
+    "objective": 271.0,
+    "bound": 271.0,
+    "gap": 0.0,
+    "seconds": 1.5788775000000896,
+    "t": 143
+  },
+  {
+    "status": "optimal",
+    "objective": 266.0,
+    "bound": 266.0,
+    "gap": 0.0,
+    "seconds": 1.6132107999992513,
+    "t": 144
+  },
+  {
+    "status": "optimal",
+    "objective": 248.0,
+    "bound": 248.0,
+    "gap": 0.0,
+    "seconds": 1.501534900000479,
+    "t": 145
+  },
+  {
+    "status": "optimal",
+    "objective": 140.0,
+    "bound": 140.0,
+    "gap": 0.0,
+    "seconds": 1.2502598000000944,
+    "t": 146
+  },
+  {
+    "status": "optimal",
+    "objective": 126.0,
+    "bound": 126.0,
+    "gap": 0.0,
+    "seconds": 1.0600094999999783,
+    "t": 147
+  },
+  {
+    "status": "optimal",
+    "objective": 119.0,
+    "bound": 119.0,
+    "gap": 0.0,
+    "seconds": 1.048851999999897,
+    "t": 148
+  },
+  {
+    "status": "optimal",
+    "objective": 122.0,
+    "bound": 122.0,
+    "gap": 0.0,
+    "seconds": 1.0481347000004462,
+    "t": 149
+  },
+  {
+    "status": "optimal",
+    "objective": 103.0,
+    "bound": 103.0,
+    "gap": 0.0,
+    "seconds": 0.9802856999995129,
+    "t": 150
+  },
+  {
+    "status": "optimal",
+    "objective": 63.0,
+    "bound": 63.0,
+    "gap": 0.0,
+    "seconds": 0.8143414999995002,
+    "t": 151
+  },
+  {
+    "status": "optimal",
+    "objective": 43.0,
+    "bound": 43.0,
+    "gap": 0.0,
+    "seconds": 0.6911000000000058,
+    "t": 152
+  },
+  {
+    "status": "optimal",
+    "objective": 53.0,
+    "bound": 53.0,
+    "gap": 0.0,
+    "seconds": 0.7212567999995372,
+    "t": 153
+  },
+  {
+    "status": "optimal",
+    "objective": 68.0,
+    "bound": 68.0,
+    "gap": 0.0,
+    "seconds": 0.5767690000002403,
+    "t": 154
+  },
+  {
+    "status": "optimal",
+    "objective": 108.0,
+    "bound": 108.0,
+    "gap": 0.0,
+    "seconds": 1.0336839999999938,
+    "t": 155
+  },
+  {
+    "status": "optimal",
+    "objective": 151.0,
+    "bound": 151.0,
+    "gap": 0.0,
+    "seconds": 1.248884700000417,
+    "t": 156
+  },
+  {
+    "status": "optimal",
+    "objective": 123.0,
+    "bound": 123.0,
+    "gap": 0.0,
+    "seconds": 1.2021254999999655,
+    "t": 157
+  },
+  {
+    "status": "optimal",
+    "objective": 103.0,
+    "bound": 103.0,
+    "gap": 0.0,
+    "seconds": 1.1292948000000251,
+    "t": 158
+  },
+  {
+    "status": "optimal",
+    "objective": 103.0,
+    "bound": 103.0,
+    "gap": 0.0,
+    "seconds": 1.07345019999957,
+    "t": 159
+  },
+  {
+    "status": "optimal",
+    "objective": 103.0,
+    "bound": 103.0,
+    "gap": 0.0,
+    "seconds": 1.2131294999999227,
+    "t": 160
+  },
+  {
+    "status": "optimal",
+    "objective": 93.0,
+    "bound": 93.0,
+    "gap": 0.0,
+    "seconds": 1.1720066999996561,
+    "t": 161
+  },
+  {
+    "status": "optimal",
+    "objective": 58.0,
+    "bound": 58.0,
+    "gap": 0.0,
+    "seconds": 0.7893540000004577,
+    "t": 162
+  },
+  {
+    "status": "optimal",
+    "objective": 53.0,
+    "bound": 53.0,
+    "gap": 0.0,
+    "seconds": 0.7217339999997421,
+    "t": 163
+  },
+  {
+    "status": "optimal",
+    "objective": 58.0,
+    "bound": 58.0,
+    "gap": 0.0,
+    "seconds": 0.8028210000002218,
+    "t": 164
+  },
+  {
+    "status": "optimal",
+    "objective": 63.0,
+    "bound": 63.0,
+    "gap": 0.0,
+    "seconds": 0.7496258000001035,
+    "t": 165
+  },
+  {
+    "status": "optimal",
+    "objective": 183.0,
+    "bound": 183.0,
+    "gap": 0.0,
+    "seconds": 1.3378170999994836,
+    "t": 166
+  },
+  {
+    "status": "optimal",
+    "objective": 254.0,
+    "bound": 254.0,
+    "gap": 0.0,
+    "seconds": 1.5161890000008498,
+    "t": 167
+  },
+  {
+    "status": "optimal",
+    "objective": 201.0,
+    "bound": 201.0,
+    "gap": 0.0,
+    "seconds": 1.3738124999999854,
+    "t": 168
+  },
+  {
+    "status": "optimal",
+    "objective": 161.0,
+    "bound": 161.0,
+    "gap": 0.0,
+    "seconds": 1.264238199999454,
+    "t": 169
+  },
+  {
+    "status": "optimal",
+    "objective": 116.0,
+    "bound": 116.0,
+    "gap": 0.0,
+    "seconds": 1.2119979999997668,
+    "t": 170
+  },
+  {
+    "status": "optimal",
+    "objective": 137.0,
+    "bound": 137.0,
+    "gap": 0.0,
+    "seconds": 1.1530381999991732,
+    "t": 171
+  },
+  {
+    "status": "optimal",
+    "objective": 120.0,
+    "bound": 120.0,
+    "gap": 0.0,
+    "seconds": 0.9813336999995954,
+    "t": 172
+  },
+  {
+    "status": "optimal",
+    "objective": 79.0,
+    "bound": 79.0,
+    "gap": 0.0,
+    "seconds": 1.0668461000004754,
+    "t": 173
+  },
+  {
+    "status": "optimal",
+    "objective": 86.0,
+    "bound": 86.0,
+    "gap": 0.0,
+    "seconds": 0.8737154000000373,
+    "t": 174
+  },
+  {
+    "status": "optimal",
+    "objective": 63.0,
+    "bound": 63.0,
+    "gap": 0.0,
+    "seconds": 0.6656120999996347,
+    "t": 175
+  },
+  {
+    "status": "optimal",
+    "objective": 58.0,
+    "bound": 58.0,
+    "gap": 0.0,
+    "seconds": 0.576167300000634,
+    "t": 176
+  },
+  {
+    "status": "optimal",
+    "objective": 55.0,
+    "bound": 55.0,
+    "gap": 0.0,
+    "seconds": 0.5714000000007218,
+    "t": 177
+  },
+  {
+    "status": "optimal",
+    "objective": 48.0,
+    "bound": 48.0,
+    "gap": 0.0,
+    "seconds": 0.5190091999993456,
+    "t": 178
+  },
+  {
+    "status": "optimal",
+    "objective": 58.0,
+    "bound": 58.0,
+    "gap": 0.0,
+    "seconds": 0.8714054000001852,
+    "t": 179
+  },
+  {
+    "status": "optimal",
+    "objective": 141.0,
+    "bound": 141.0,
+    "gap": 0.0,
+    "seconds": 1.1843896000000314,
+    "t": 180
+  },
+  {
+    "status": "optimal",
+    "objective": 93.0,
+    "bound": 93.0,
+    "gap": 0.0,
+    "seconds": 1.2683371999992232,
+    "t": 181
+  },
+  {
+    "status": "optimal",
+    "objective": 78.0,
+    "bound": 78.0,
+    "gap": 0.0,
+    "seconds": 1.1603752000000895,
+    "t": 182
+  },
+  {
+    "status": "optimal",
+    "objective": 86.0,
+    "bound": 86.0,
+    "gap": 0.0,
+    "seconds": 1.1565392000002248,
+    "t": 183
+  },
+  {
+    "status": "optimal",
+    "objective": 113.0,
+    "bound": 113.0,
+    "gap": 0.0,
+    "seconds": 1.2253839000004518,
+    "t": 184
+  },
+  {
+    "status": "optimal",
+    "objective": 123.0,
+    "bound": 123.0,
+    "gap": 0.0,
+    "seconds": 1.1015718999997262,
+    "t": 185
+  },
+  {
+    "status": "optimal",
+    "objective": 80.0,
+    "bound": 80.0,
+    "gap": 0.0,
+    "seconds": 0.7531549000004816,
+    "t": 186
+  },
+  {
+    "status": "optimal",
+    "objective": 78.0,
+    "bound": 78.0,
+    "gap": 0.0,
+    "seconds": 0.7738153000000239,
+    "t": 187
+  },
+  {
+    "status": "optimal",
+    "objective": 88.0,
+    "bound": 88.0,
+    "gap": 0.0,
+    "seconds": 0.7240169000006063,
+    "t": 188
+  },
+  {
+    "status": "optimal",
+    "objective": 93.0,
+    "bound": 93.0,
+    "gap": 0.0,
+    "seconds": 0.746425199999976,
+    "t": 189
+  },
+  {
+    "status": "optimal",
+    "objective": 228.0,
+    "bound": 228.0,
+    "gap": 0.0,
+    "seconds": 1.417111499999919,
+    "t": 190
+  },
+  {
+    "status": "optimal",
+    "objective": 241.0,
+    "bound": 241.0,
+    "gap": 0.0,
+    "seconds": 1.3960964999996577,
+    "t": 191
+  },
+  {
+    "status": "optimal",
+    "objective": 224.0,
+    "bound": 224.0,
+    "gap": 0.0,
+    "seconds": 1.4011680999992677,
+    "t": 192
+  },
+  {
+    "status": "optimal",
+    "objective": 246.0,
+    "bound": 246.0,
+    "gap": 0.0,
+    "seconds": 1.3429845999999088,
+    "t": 193
+  },
+  {
+    "status": "optimal",
+    "objective": 216.0,
+    "bound": 216.0,
+    "gap": 0.0,
+    "seconds": 1.2074842000001809,
+    "t": 194
+  },
+  {
+    "status": "optimal",
+    "objective": 170.0,
+    "bound": 170.0,
+    "gap": 0.0,
+    "seconds": 1.0008234999995693,
+    "t": 195
+  },
+  {
+    "status": "optimal",
+    "objective": 155.0,
+    "bound": 155.0,
+    "gap": 0.0,
+    "seconds": 0.9674642999998468,
+    "t": 196
+  },
+  {
+    "status": "optimal",
+    "objective": 155.0,
+    "bound": 155.0,
+    "gap": 0.0,
+    "seconds": 0.9584354999997231,
+    "t": 197
+  },
+  {
+    "status": "optimal",
+    "objective": 124.0,
+    "bound": 124.0,
+    "gap": 0.0,
+    "seconds": 0.8030702999994901,
+    "t": 198
+  },
+  {
+    "status": "optimal",
+    "objective": 119.0,
+    "bound": 119.0,
+    "gap": 0.0,
+    "seconds": 0.7717391999995016,
+    "t": 199
+  },
+  {
+    "status": "optimal",
+    "objective": 81.0,
+    "bound": 81.0,
+    "gap": 0.0,
+    "seconds": 0.6982686000001195,
+    "t": 200
+  },
+  {
+    "status": "optimal",
+    "objective": 76.0,
+    "bound": 76.0,
+    "gap": 0.0,
+    "seconds": 0.6614090999992186,
+    "t": 201
+  },
+  {
+    "status": "optimal",
+    "objective": 81.0,
+    "bound": 81.0,
+    "gap": 0.0,
+    "seconds": 0.6789687999998932,
+    "t": 202
+  },
+  {
+    "status": "optimal",
+    "objective": 84.0,
+    "bound": 84.0,
+    "gap": 0.0,
+    "seconds": 1.0743628999998691,
+    "t": 203
+  },
+  {
+    "status": "optimal",
+    "objective": 190.0,
+    "bound": 190.0,
+    "gap": 0.0,
+    "seconds": 1.433575000000019,
+    "t": 204
+  },
+  {
+    "status": "optimal",
+    "objective": 182.0,
+    "bound": 182.0,
+    "gap": 0.0,
+    "seconds": 1.538880699999936,
+    "t": 205
+  },
+  {
+    "status": "optimal",
+    "objective": 114.0,
+    "bound": 114.0,
+    "gap": 0.0,
+    "seconds": 1.3217032000002291,
+    "t": 206
+  },
+  {
+    "status": "optimal",
+    "objective": 170.0,
+    "bound": 170.0,
+    "gap": 0.0,
+    "seconds": 1.320667400000275,
+    "t": 207
+  },
+  {
+    "status": "optimal",
+    "objective": 147.0,
+    "bound": 147.0,
+    "gap": 0.0,
+    "seconds": 1.425499399999353,
+    "t": 208
+  },
+  {
+    "status": "optimal",
+    "objective": 113.0,
+    "bound": 113.0,
+    "gap": 0.0,
+    "seconds": 1.2845744000005652,
+    "t": 209
+  },
+  {
+    "status": "optimal",
+    "objective": 103.0,
+    "bound": 103.0,
+    "gap": 0.0,
+    "seconds": 1.0435657999996693,
+    "t": 210
+  },
+  {
+    "status": "optimal",
+    "objective": 78.0,
+    "bound": 78.0,
+    "gap": 0.0,
+    "seconds": 0.9245041000003766,
+    "t": 211
+  },
+  {
+    "status": "optimal",
+    "objective": 83.0,
+    "bound": 83.0,
+    "gap": 0.0,
+    "seconds": 0.9367035999994187,
+    "t": 212
+  },
+  {
+    "status": "optimal",
+    "objective": 106.0,
+    "bound": 106.0,
+    "gap": 0.0,
+    "seconds": 0.9721293000002333,
+    "t": 213
+  },
+  {
+    "status": "optimal",
+    "objective": 269.0,
+    "bound": 269.0,
+    "gap": 0.0,
+    "seconds": 1.558313200000157,
+    "t": 214
+  },
+  {
+    "status": "optimal",
+    "objective": 506.0,
+    "bound": 506.0,
+    "gap": 0.0,
+    "seconds": 1.7688019999995959,
+    "t": 215
+  },
+  {
+    "status": "optimal",
+    "objective": 357.0,
+    "bound": 357.0,
+    "gap": 0.0,
+    "seconds": 1.6714584999999715,
+    "t": 216
+  },
+  {
+    "status": "bounded_or_seed",
+    "objective": 2261.0,
+    "bound": null,
+    "gap": null,
+    "seconds": 1.7464681000001292,
+    "t": 217
+  },
+  {
+    "status": "optimal",
+    "objective": 248.0,
+    "bound": 248.0,
+    "gap": 0.0,
+    "seconds": 1.6010701999994126,
+    "t": 218
+  },
+  {
+    "status": "optimal",
+    "objective": 182.0,
+    "bound": 182.0,
+    "gap": 0.0,
+    "seconds": 1.4661556999999448,
+    "t": 219
+  },
+  {
+    "status": "optimal",
+    "objective": 171.0,
+    "bound": 171.0,
+    "gap": 0.0,
+    "seconds": 1.2160438999999315,
+    "t": 220
+  },
+  {
+    "status": "optimal",
+    "objective": 171.0,
+    "bound": 171.0,
+    "gap": 0.0,
+    "seconds": 1.1432891999993444,
+    "t": 221
+  },
+  {
+    "status": "optimal",
+    "objective": 156.0,
+    "bound": 156.0,
+    "gap": 0.0,
+    "seconds": 1.0899552000000767,
+    "t": 222
+  },
+  {
+    "status": "optimal",
+    "objective": 111.0,
+    "bound": 111.0,
+    "gap": 0.0,
+    "seconds": 0.8081161000000066,
+    "t": 223
+  },
+  {
+    "status": "optimal",
+    "objective": 98.0,
+    "bound": 98.0,
+    "gap": 0.0,
+    "seconds": 0.8873690000000352,
+    "t": 224
+  },
+  {
+    "status": "optimal",
+    "objective": 83.0,
+    "bound": 83.0,
+    "gap": 0.0,
+    "seconds": 0.7230023000001893,
+    "t": 225
+  },
+  {
+    "status": "optimal",
+    "objective": 88.0,
+    "bound": 88.0,
+    "gap": 0.0,
+    "seconds": 0.8717978999993647,
+    "t": 226
+  },
+  {
+    "status": "optimal",
+    "objective": 123.0,
+    "bound": 123.0,
+    "gap": 0.0,
+    "seconds": 1.2250874000001204,
+    "t": 227
+  },
+  {
+    "status": "optimal",
+    "objective": 159.0,
+    "bound": 159.0,
+    "gap": 0.0,
+    "seconds": 1.5050594999993336,
+    "t": 228
+  },
+  {
+    "status": "optimal",
+    "objective": 191.0,
+    "bound": 191.0,
+    "gap": 0.0,
+    "seconds": 1.5246622999993633,
+    "t": 229
+  },
+  {
+    "status": "optimal",
+    "objective": 204.0,
+    "bound": 204.0,
+    "gap": 0.0,
+    "seconds": 1.5606298000002425,
+    "t": 230
+  },
+  {
+    "status": "optimal",
+    "objective": 195.0,
+    "bound": 195.0,
+    "gap": 0.0,
+    "seconds": 1.4321886999996423,
+    "t": 231
+  },
+  {
+    "status": "optimal",
+    "objective": 162.0,
+    "bound": 162.0,
+    "gap": 0.0,
+    "seconds": 1.4619971000001897,
+    "t": 232
+  },
+  {
+    "status": "optimal",
+    "objective": 156.0,
+    "bound": 156.0,
+    "gap": 0.0,
+    "seconds": 1.2826393999994252,
+    "t": 233
+  },
+  {
+    "status": "optimal",
+    "objective": 96.0,
+    "bound": 96.0,
+    "gap": 0.0,
+    "seconds": 1.168764199999714,
+    "t": 234
+  },
+  {
+    "status": "optimal",
+    "objective": 83.0,
+    "bound": 83.0,
+    "gap": 0.0,
+    "seconds": 0.9080401000001075,
+    "t": 235
+  },
+  {
+    "status": "optimal",
+    "objective": 106.0,
+    "bound": 106.0,
+    "gap": 0.0,
+    "seconds": 0.9070416000004116,
+    "t": 236
+  },
+  {
+    "status": "optimal",
+    "objective": 73.0,
+    "bound": 73.0,
+    "gap": 0.0,
+    "seconds": 0.6176208999995652,
+    "t": 237
+  },
+  {
+    "status": "optimal",
+    "objective": 249.0,
+    "bound": 249.0,
+    "gap": 0.0,
+    "seconds": 1.223998099999335,
+    "t": 238
+  },
+  {
+    "status": "bounded_or_seed",
+    "objective": 408.0,
+    "bound": 361.0,
+    "gap": 0.11519607843137254,
+    "seconds": 1.752579500000138,
+    "t": 239
+  },
+  {
+    "status": "optimal",
+    "objective": 328.0,
+    "bound": 328.0,
+    "gap": 0.0,
+    "seconds": 1.5527672000007442,
+    "t": 240
+  },
+  {
+    "status": "optimal",
+    "objective": 199.0,
+    "bound": 199.0,
+    "gap": 0.0,
+    "seconds": 1.4412021999996796,
+    "t": 241
+  },
+  {
+    "status": "optimal",
+    "objective": 137.0,
+    "bound": 137.0,
+    "gap": 0.0,
+    "seconds": 1.260014599999522,
+    "t": 242
+  },
+  {
+    "status": "optimal",
+    "objective": 113.0,
+    "bound": 113.0,
+    "gap": 0.0,
+    "seconds": 1.0916152999998303,
+    "t": 243
+  },
+  {
+    "status": "optimal",
+    "objective": 140.0,
+    "bound": 140.0,
+    "gap": 0.0,
+    "seconds": 1.0497136999993018,
+    "t": 244
+  },
+  {
+    "status": "optimal",
+    "objective": 137.0,
+    "bound": 137.0,
+    "gap": 0.0,
+    "seconds": 1.0515149000002566,
+    "t": 245
+  },
+  {
+    "status": "optimal",
+    "objective": 129.0,
+    "bound": 129.0,
+    "gap": 0.0,
+    "seconds": 0.9468097999997553,
+    "t": 246
+  },
+  {
+    "status": "optimal",
+    "objective": 83.0,
+    "bound": 83.0,
+    "gap": 0.0,
+    "seconds": 1.0465606999996453,
+    "t": 247
+  },
+  {
+    "status": "optimal",
+    "objective": 53.0,
+    "bound": 53.0,
+    "gap": 0.0,
+    "seconds": 0.726596999999856,
+    "t": 248
+  },
+  {
+    "status": "optimal",
+    "objective": 63.0,
+    "bound": 63.0,
+    "gap": 0.0,
+    "seconds": 0.6922660000000178,
+    "t": 249
+  },
+  {
+    "status": "optimal",
+    "objective": 48.0,
+    "bound": 48.0,
+    "gap": 0.0,
+    "seconds": 0.8379323999997723,
+    "t": 250
+  },
+  {
+    "status": "optimal",
+    "objective": 119.0,
+    "bound": 119.0,
+    "gap": 0.0,
+    "seconds": 1.0551599000000351,
+    "t": 251
+  },
+  {
+    "status": "optimal",
+    "objective": 154.0,
+    "bound": 154.0,
+    "gap": 0.0,
+    "seconds": 1.3878114999997706,
+    "t": 252
+  },
+  {
+    "status": "optimal",
+    "objective": 133.0,
+    "bound": 133.0,
+    "gap": 0.0,
+    "seconds": 1.318523500000083,
+    "t": 253
+  },
+  {
+    "status": "optimal",
+    "objective": 156.0,
+    "bound": 156.0,
+    "gap": 0.0,
+    "seconds": 1.3931455000001733,
+    "t": 254
+  },
+  {
+    "status": "optimal",
+    "objective": 144.0,
+    "bound": 144.0,
+    "gap": 0.0,
+    "seconds": 1.3918977000002997,
+    "t": 255
+  },
+  {
+    "status": "optimal",
+    "objective": 197.0,
+    "bound": 197.0,
+    "gap": 0.0,
+    "seconds": 1.4241170000004786,
+    "t": 256
+  },
+  {
+    "status": "optimal",
+    "objective": 149.0,
+    "bound": 149.0,
+    "gap": 0.0,
+    "seconds": 1.3699870999998893,
+    "t": 257
+  },
+  {
+    "status": "optimal",
+    "objective": 108.0,
+    "bound": 108.0,
+    "gap": 0.0,
+    "seconds": 0.9904613999997309,
+    "t": 258
+  },
+  {
+    "status": "optimal",
+    "objective": 88.0,
+    "bound": 88.0,
+    "gap": 0.0,
+    "seconds": 0.9281141999999818,
+    "t": 259
+  },
+  {
+    "status": "optimal",
+    "objective": 83.0,
+    "bound": 83.0,
+    "gap": 0.0,
+    "seconds": 0.848212699999749,
+    "t": 260
+  },
+  {
+    "status": "optimal",
+    "objective": 88.0,
+    "bound": 88.0,
+    "gap": 0.0,
+    "seconds": 0.8426340000005439,
+    "t": 261
+  },
+  {
+    "status": "optimal",
+    "objective": 281.0,
+    "bound": 281.0,
+    "gap": 0.0,
+    "seconds": 1.6250003000004654,
+    "t": 262
+  },
+  {
+    "status": "optimal",
+    "objective": 314.0,
+    "bound": 314.0,
+    "gap": 0.0,
+    "seconds": 1.679576100000304,
+    "t": 263
+  },
+  {
+    "status": "optimal",
+    "objective": 225.0,
+    "bound": 225.0,
+    "gap": 0.0,
+    "seconds": 1.4403623999996853,
+    "t": 264
+  },
+  {
+    "status": "optimal",
+    "objective": 247.0,
+    "bound": 247.0,
+    "gap": 0.0,
+    "seconds": 1.4117143000003125,
+    "t": 265
+  },
+  {
+    "status": "optimal",
+    "objective": 189.0,
+    "bound": 189.0,
+    "gap": 0.0,
+    "seconds": 1.1790194999994128,
+    "t": 266
+  },
+  {
+    "status": "optimal",
+    "objective": 165.0,
+    "bound": 165.0,
+    "gap": 0.0,
+    "seconds": 1.0248331000002509,
+    "t": 267
+  },
+  {
+    "status": "optimal",
+    "objective": 155.0,
+    "bound": 155.0,
+    "gap": 0.0,
+    "seconds": 0.9856646999996883,
+    "t": 268
+  },
+  {
+    "status": "optimal",
+    "objective": 145.0,
+    "bound": 145.0,
+    "gap": 0.0,
+    "seconds": 1.114008499999727,
+    "t": 269
+  },
+  {
+    "status": "optimal",
+    "objective": 105.0,
+    "bound": 105.0,
+    "gap": 0.0,
+    "seconds": 0.8469228000003568,
+    "t": 270
+  },
+  {
+    "status": "optimal",
+    "objective": 95.0,
+    "bound": 95.0,
+    "gap": 0.0,
+    "seconds": 0.7410776000006081,
+    "t": 271
+  },
+  {
+    "status": "optimal",
+    "objective": 85.0,
+    "bound": 85.0,
+    "gap": 0.0,
+    "seconds": 0.6175748000005115,
+    "t": 272
+  },
+  {
+    "status": "optimal",
+    "objective": 78.0,
+    "bound": 78.0,
+    "gap": 0.0,
+    "seconds": 0.6911041999992449,
+    "t": 273
+  },
+  {
+    "status": "optimal",
+    "objective": 78.0,
+    "bound": 78.0,
+    "gap": 0.0,
+    "seconds": 0.7417550000000119,
+    "t": 274
+  },
+  {
+    "status": "optimal",
+    "objective": 128.0,
+    "bound": 128.0,
+    "gap": 0.0,
+    "seconds": 1.0760278999996444,
+    "t": 275
+  },
+  {
+    "status": "optimal",
+    "objective": 177.0,
+    "bound": 177.0,
+    "gap": 0.0,
+    "seconds": 1.5120962999999392,
+    "t": 276
+  },
+  {
+    "status": "optimal",
+    "objective": 162.0,
+    "bound": 162.0,
+    "gap": 0.0,
+    "seconds": 1.3410411000004387,
+    "t": 277
+  },
+  {
+    "status": "optimal",
+    "objective": 111.0,
+    "bound": 111.0,
+    "gap": 0.0,
+    "seconds": 1.199467000000368,
+    "t": 278
+  },
+  {
+    "status": "optimal",
+    "objective": 148.0,
+    "bound": 148.0,
+    "gap": 0.0,
+    "seconds": 1.2345510000004651,
+    "t": 279
+  },
+  {
+    "status": "optimal",
+    "objective": 184.0,
+    "bound": 184.0,
+    "gap": 0.0,
+    "seconds": 1.2703277000000526,
+    "t": 280
+  },
+  {
+    "status": "optimal",
+    "objective": 140.0,
+    "bound": 140.0,
+    "gap": 0.0,
+    "seconds": 1.2632993000006536,
+    "t": 281
+  },
+  {
+    "status": "optimal",
+    "objective": 83.0,
+    "bound": 83.0,
+    "gap": 0.0,
+    "seconds": 0.9330162000005657,
+    "t": 282
+  },
+  {
+    "status": "optimal",
+    "objective": 63.0,
+    "bound": 63.0,
+    "gap": 0.0,
+    "seconds": 0.8765036000004329,
+    "t": 283
+  },
+  {
+    "status": "optimal",
+    "objective": 63.0,
+    "bound": 63.0,
+    "gap": 0.0,
+    "seconds": 0.8175999999994019,
+    "t": 284
+  },
+  {
+    "status": "optimal",
+    "objective": 101.0,
+    "bound": 101.0,
+    "gap": 0.0,
+    "seconds": 0.8160549000003812,
+    "t": 285
+  },
+  {
+    "status": "optimal",
+    "objective": 242.0,
+    "bound": 242.0,
+    "gap": 0.0,
+    "seconds": 1.4812276000002385,
+    "t": 286
+  },
+  {
+    "status": "optimal",
+    "objective": 167.0,
+    "bound": 167.0,
+    "gap": 0.0,
+    "seconds": 1.555202399999871,
+    "t": 287
+  },
+  {
+    "status": "optimal",
+    "objective": 227.0,
+    "bound": 227.0,
+    "gap": 0.0,
+    "seconds": 1.395601700000043,
+    "t": 288
+  },
+  {
+    "status": "optimal",
+    "objective": 146.0,
+    "bound": 146.0,
+    "gap": 0.0,
+    "seconds": 1.4077136999994764,
+    "t": 289
+  },
+  {
+    "status": "optimal",
+    "objective": 136.0,
+    "bound": 136.0,
+    "gap": 0.0,
+    "seconds": 1.1519483000001856,
+    "t": 290
+  },
+  {
+    "status": "optimal",
+    "objective": 131.0,
+    "bound": 131.0,
+    "gap": 0.0,
+    "seconds": 1.060641900000519,
+    "t": 291
+  },
+  {
+    "status": "optimal",
+    "objective": 132.0,
+    "bound": 132.0,
+    "gap": 0.0,
+    "seconds": 0.9740115000004153,
+    "t": 292
+  },
+  {
+    "status": "optimal",
+    "objective": 118.0,
+    "bound": 118.0,
+    "gap": 0.0,
+    "seconds": 0.8847430999994685,
+    "t": 293
+  },
+  {
+    "status": "optimal",
+    "objective": 103.0,
+    "bound": 103.0,
+    "gap": 0.0,
+    "seconds": 0.8519704999998794,
+    "t": 294
+  },
+  {
+    "status": "optimal",
+    "objective": 103.0,
+    "bound": 103.0,
+    "gap": 0.0,
+    "seconds": 0.7380487999998877,
+    "t": 295
+  },
+  {
+    "status": "optimal",
+    "objective": 68.0,
+    "bound": 68.0,
+    "gap": 0.0,
+    "seconds": 0.6548636999996233,
+    "t": 296
+  },
+  {
+    "status": "optimal",
+    "objective": 76.0,
+    "bound": 76.0,
+    "gap": 0.0,
+    "seconds": 0.5725640000000567,
+    "t": 297
+  },
+  {
+    "status": "optimal",
+    "objective": 86.0,
+    "bound": 86.0,
+    "gap": 0.0,
+    "seconds": 0.6764734999997017,
+    "t": 298
+  },
+  {
+    "status": "optimal",
+    "objective": 108.0,
+    "bound": 108.0,
+    "gap": 0.0,
+    "seconds": 0.9745038999999451,
+    "t": 299
+  },
+  {
+    "status": "optimal",
+    "objective": 138.0,
+    "bound": 138.0,
+    "gap": 0.0,
+    "seconds": 1.202096499999243,
+    "t": 300
+  },
+  {
+    "status": "optimal",
+    "objective": 178.0,
+    "bound": 178.0,
+    "gap": 0.0,
+    "seconds": 1.268598299999212,
+    "t": 301
+  },
+  {
+    "status": "optimal",
+    "objective": 140.0,
+    "bound": 140.0,
+    "gap": 0.0,
+    "seconds": 1.2444293999997171,
+    "t": 302
+  },
+  {
+    "status": "optimal",
+    "objective": 135.0,
+    "bound": 135.0,
+    "gap": 0.0,
+    "seconds": 1.2436251999997694,
+    "t": 303
+  },
+  {
+    "status": "optimal",
+    "objective": 128.0,
+    "bound": 128.0,
+    "gap": 0.0,
+    "seconds": 1.1131017999996402,
+    "t": 304
+  },
+  {
+    "status": "optimal",
+    "objective": 118.0,
+    "bound": 118.0,
+    "gap": 0.0,
+    "seconds": 1.0384055000004082,
+    "t": 305
+  },
+  {
+    "status": "optimal",
+    "objective": 83.0,
+    "bound": 83.0,
+    "gap": 0.0,
+    "seconds": 0.8462091000001237,
+    "t": 306
+  },
+  {
+    "status": "optimal",
+    "objective": 63.0,
+    "bound": 63.0,
+    "gap": 0.0,
+    "seconds": 0.9086935000004814,
+    "t": 307
+  },
+  {
+    "status": "optimal",
+    "objective": 78.0,
+    "bound": 78.0,
+    "gap": 0.0,
+    "seconds": 0.7922631999999794,
+    "t": 308
+  },
+  {
+    "status": "optimal",
+    "objective": 86.0,
+    "bound": 86.0,
+    "gap": 0.0,
+    "seconds": 0.7238756000006106,
+    "t": 309
+  },
+  {
+    "status": "optimal",
+    "objective": 242.0,
+    "bound": 242.0,
+    "gap": 0.0,
+    "seconds": 1.4174745999998777,
+    "t": 310
+  },
+  {
+    "status": "optimal",
+    "objective": 189.0,
+    "bound": 189.0,
+    "gap": 0.0,
+    "seconds": 1.3405890000003637,
+    "t": 311
+  },
+  {
+    "status": "optimal",
+    "objective": 177.0,
+    "bound": 177.0,
+    "gap": 0.0,
+    "seconds": 1.3311707999991995,
+    "t": 312
+  },
+  {
+    "status": "optimal",
+    "objective": 175.0,
+    "bound": 175.0,
+    "gap": 0.0,
+    "seconds": 1.2450109000001248,
+    "t": 313
+  },
+  {
+    "status": "optimal",
+    "objective": 129.0,
+    "bound": 129.0,
+    "gap": 0.0,
+    "seconds": 1.079905300000064,
+    "t": 314
+  },
+  {
+    "status": "optimal",
+    "objective": 103.0,
+    "bound": 103.0,
+    "gap": 0.0,
+    "seconds": 1.0161357999995744,
+    "t": 315
+  },
+  {
+    "status": "optimal",
+    "objective": 111.0,
+    "bound": 111.0,
+    "gap": 0.0,
+    "seconds": 0.8823100999998132,
+    "t": 316
+  },
+  {
+    "status": "optimal",
+    "objective": 86.0,
+    "bound": 86.0,
+    "gap": 0.0,
+    "seconds": 0.835567500000252,
+    "t": 317
+  },
+  {
+    "status": "optimal",
+    "objective": 68.0,
+    "bound": 68.0,
+    "gap": 0.0,
+    "seconds": 0.7580066999998962,
+    "t": 318
+  },
+  {
+    "status": "optimal",
+    "objective": 73.0,
+    "bound": 73.0,
+    "gap": 0.0,
+    "seconds": 0.623205599999892,
+    "t": 319
+  },
+  {
+    "status": "optimal",
+    "objective": 83.0,
+    "bound": 83.0,
+    "gap": 0.0,
+    "seconds": 0.5855105999999068,
+    "t": 320
+  },
+  {
+    "status": "optimal",
+    "objective": 88.0,
+    "bound": 88.0,
+    "gap": 0.0,
+    "seconds": 0.5835162000003038,
+    "t": 321
+  },
+  {
+    "status": "optimal",
+    "objective": 73.0,
+    "bound": 73.0,
+    "gap": 0.0,
+    "seconds": 0.6413306000004013,
+    "t": 322
+  },
+  {
+    "status": "optimal",
+    "objective": 119.0,
+    "bound": 119.0,
+    "gap": 0.0,
+    "seconds": 0.9786805000003369,
+    "t": 323
+  },
+  {
+    "status": "optimal",
+    "objective": 128.0,
+    "bound": 128.0,
+    "gap": 0.0,
+    "seconds": 1.2006874999997308,
+    "t": 324
+  },
+  {
+    "status": "optimal",
+    "objective": 118.0,
+    "bound": 118.0,
+    "gap": 0.0,
+    "seconds": 1.168627000000015,
+    "t": 325
+  },
+  {
+    "status": "optimal",
+    "objective": 113.0,
+    "bound": 113.0,
+    "gap": 0.0,
+    "seconds": 1.0899282000000312,
+    "t": 326
+  },
+  {
+    "status": "optimal",
+    "objective": 126.0,
+    "bound": 126.0,
+    "gap": 0.0,
+    "seconds": 1.1264012000001458,
+    "t": 327
+  },
+  {
+    "status": "optimal",
+    "objective": 118.0,
+    "bound": 118.0,
+    "gap": 0.0,
+    "seconds": 1.1647424000002502,
+    "t": 328
+  },
+  {
+    "status": "optimal",
+    "objective": 110.0,
+    "bound": 110.0,
+    "gap": 0.0,
+    "seconds": 1.0785151000000042,
+    "t": 329
+  },
+  {
+    "status": "optimal",
+    "objective": 104.0,
+    "bound": 104.0,
+    "gap": 0.0,
+    "seconds": 0.8102866999997786,
+    "t": 330
+  },
+  {
+    "status": "optimal",
+    "objective": 103.0,
+    "bound": 103.0,
+    "gap": 0.0,
+    "seconds": 0.7347284999996191,
+    "t": 331
+  },
+  {
+    "status": "optimal",
+    "objective": 108.0,
+    "bound": 108.0,
+    "gap": 0.0,
+    "seconds": 0.8407176000000618,
+    "t": 332
+  },
+  {
+    "status": "optimal",
+    "objective": 98.0,
+    "bound": 98.0,
+    "gap": 0.0,
+    "seconds": 0.7068439000004219,
+    "t": 333
+  },
+  {
+    "status": "optimal",
+    "objective": 172.0,
+    "bound": 172.0,
+    "gap": 0.0,
+    "seconds": 1.1884884999999485,
+    "t": 334
+  },
+  {
+    "status": "optimal",
+    "objective": 182.0,
+    "bound": 182.0,
+    "gap": 0.0,
+    "seconds": 1.3733153000002858,
+    "t": 335
+  },
+  {
+    "status": "optimal",
+    "objective": 153.0,
+    "bound": 153.0,
+    "gap": 0.0,
+    "seconds": 1.2022291000002951,
+    "t": 336
+  },
+  {
+    "status": "optimal",
+    "objective": 154.0,
+    "bound": 154.0,
+    "gap": 0.0,
+    "seconds": 1.2309501999998247,
+    "t": 337
+  },
+  {
+    "status": "optimal",
+    "objective": 126.0,
+    "bound": 126.0,
+    "gap": 0.0,
+    "seconds": 1.0936307000001761,
+    "t": 338
+  },
+  {
+    "status": "optimal",
+    "objective": 123.0,
+    "bound": 123.0,
+    "gap": 0.0,
+    "seconds": 0.9464045999993687,
+    "t": 339
+  },
+  {
+    "status": "optimal",
+    "objective": 98.0,
+    "bound": 98.0,
+    "gap": 0.0,
+    "seconds": 0.9101312000002508,
+    "t": 340
+  },
+  {
+    "status": "optimal",
+    "objective": 108.0,
+    "bound": 108.0,
+    "gap": 0.0,
+    "seconds": 0.8833756000003632,
+    "t": 341
+  },
+  {
+    "status": "optimal",
+    "objective": 103.0,
+    "bound": 103.0,
+    "gap": 0.0,
+    "seconds": 0.7592545999996219,
+    "t": 342
+  },
+  {
+    "status": "optimal",
+    "objective": 93.0,
+    "bound": 93.0,
+    "gap": 0.0,
+    "seconds": 0.659827999999834,
+    "t": 343
+  },
+  {
+    "status": "optimal",
+    "objective": 68.0,
+    "bound": 68.0,
+    "gap": 0.0,
+    "seconds": 0.5825398999995741,
+    "t": 344
+  },
+  {
+    "status": "optimal",
+    "objective": 63.0,
+    "bound": 63.0,
+    "gap": 0.0,
+    "seconds": 0.5465659999999843,
+    "t": 345
+  },
+  {
+    "status": "optimal",
+    "objective": 71.0,
+    "bound": 71.0,
+    "gap": 0.0,
+    "seconds": 0.6540898999992351,
+    "t": 346
+  },
+  {
+    "status": "optimal",
+    "objective": 86.0,
+    "bound": 86.0,
+    "gap": 0.0,
+    "seconds": 0.9520905999997922,
+    "t": 347
+  },
+  {
+    "status": "optimal",
+    "objective": 121.0,
+    "bound": 121.0,
+    "gap": 0.0,
+    "seconds": 1.1011708000005456,
+    "t": 348
+  },
+  {
+    "status": "optimal",
+    "objective": 93.0,
+    "bound": 93.0,
+    "gap": 0.0,
+    "seconds": 1.0604848000002676,
+    "t": 349
+  },
+  {
+    "status": "optimal",
+    "objective": 83.0,
+    "bound": 83.0,
+    "gap": 0.0,
+    "seconds": 1.1371819000005416,
+    "t": 350
+  },
+  {
+    "status": "optimal",
+    "objective": 103.0,
+    "bound": 103.0,
+    "gap": 0.0,
+    "seconds": 1.0575700999997935,
+    "t": 351
+  },
+  {
+    "status": "optimal",
+    "objective": 113.0,
+    "bound": 113.0,
+    "gap": 0.0,
+    "seconds": 1.0301775999996607,
+    "t": 352
+  },
+  {
+    "status": "optimal",
+    "objective": 93.0,
+    "bound": 93.0,
+    "gap": 0.0,
+    "seconds": 1.0408864000000904,
+    "t": 353
+  },
+  {
+    "status": "optimal",
+    "objective": 80.0,
+    "bound": 80.0,
+    "gap": 0.0,
+    "seconds": 0.8122617999997601,
+    "t": 354
+  },
+  {
+    "status": "optimal",
+    "objective": 60.0,
+    "bound": 60.0,
+    "gap": 0.0,
+    "seconds": 0.7366127000004781,
+    "t": 355
+  },
+  {
+    "status": "optimal",
+    "objective": 60.0,
+    "bound": 60.0,
+    "gap": 0.0,
+    "seconds": 0.7356771000004301,
+    "t": 356
+  },
+  {
+    "status": "optimal",
+    "objective": 68.0,
+    "bound": 68.0,
+    "gap": 0.0,
+    "seconds": 0.7716595000001689,
+    "t": 357
+  },
+  {
+    "status": "optimal",
+    "objective": 91.0,
+    "bound": 91.0,
+    "gap": 0.0,
+    "seconds": 1.1178707999997641,
+    "t": 358
+  },
+  {
+    "status": "optimal",
+    "objective": 130.0,
+    "bound": 130.0,
+    "gap": 0.0,
+    "seconds": 1.2334442999999737,
+    "t": 359
+  },
+  {
+    "status": "optimal",
+    "objective": 126.0,
+    "bound": 126.0,
+    "gap": 0.0,
+    "seconds": 1.1062337000003026,
+    "t": 360
+  },
+  {
+    "status": "optimal",
+    "objective": 129.0,
+    "bound": 129.0,
+    "gap": 0.0,
+    "seconds": 1.0580747999993037,
+    "t": 361
+  },
+  {
+    "status": "optimal",
+    "objective": 116.0,
+    "bound": 116.0,
+    "gap": 0.0,
+    "seconds": 0.9423782000003484,
+    "t": 362
+  },
+  {
+    "status": "optimal",
+    "objective": 124.0,
+    "bound": 124.0,
+    "gap": 0.0,
+    "seconds": 0.8392272000000958,
+    "t": 363
+  },
+  {
+    "status": "optimal",
+    "objective": 80.0,
+    "bound": 80.0,
+    "gap": 0.0,
+    "seconds": 0.7798260999998092,
+    "t": 364
+  },
+  {
+    "status": "optimal",
+    "objective": 60.0,
+    "bound": 60.0,
+    "gap": 0.0,
+    "seconds": 0.732261600000129,
+    "t": 365
+  },
+  {
+    "status": "optimal",
+    "objective": 75.0,
+    "bound": 75.0,
+    "gap": 0.0,
+    "seconds": 0.6849978000000192,
+    "t": 366
+  },
+  {
+    "status": "optimal",
+    "objective": 85.0,
+    "bound": 85.0,
+    "gap": 0.0,
+    "seconds": 0.6658302000005278,
+    "t": 367
+  },
+  {
+    "status": "optimal",
+    "objective": 50.0,
+    "bound": 50.0,
+    "gap": 0.0,
+    "seconds": 0.5735033999999359,
+    "t": 368
+  },
+  {
+    "status": "optimal",
+    "objective": 68.0,
+    "bound": 68.0,
+    "gap": 0.0,
+    "seconds": 0.6061878000000434,
+    "t": 369
+  },
+  {
+    "status": "optimal",
+    "objective": 63.0,
+    "bound": 63.0,
+    "gap": 0.0,
+    "seconds": 0.6629258000002665,
+    "t": 370
+  },
+  {
+    "status": "optimal",
+    "objective": 68.0,
+    "bound": 68.0,
+    "gap": 0.0,
+    "seconds": 0.8913567999998122,
+    "t": 371
+  },
+  {
+    "status": "optimal",
+    "objective": 113.0,
+    "bound": 113.0,
+    "gap": 0.0,
+    "seconds": 1.0617191999999704,
+    "t": 372
+  },
+  {
+    "status": "optimal",
+    "objective": 101.0,
+    "bound": 101.0,
+    "gap": 0.0,
+    "seconds": 1.0610160000005635,
+    "t": 373
+  },
+  {
+    "status": "optimal",
+    "objective": 98.0,
+    "bound": 98.0,
+    "gap": 0.0,
+    "seconds": 1.0085820000003878,
+    "t": 374
+  },
+  {
+    "status": "optimal",
+    "objective": 63.0,
+    "bound": 63.0,
+    "gap": 0.0,
+    "seconds": 1.1421940000000177,
+    "t": 375
+  },
+  {
+    "status": "optimal",
+    "objective": 101.0,
+    "bound": 101.0,
+    "gap": 0.0,
+    "seconds": 1.198666399999638,
+    "t": 376
+  },
+  {
+    "status": "optimal",
+    "objective": 81.0,
+    "bound": 81.0,
+    "gap": 0.0,
+    "seconds": 1.0205968000000212,
+    "t": 377
+  },
+  {
+    "status": "optimal",
+    "objective": 88.0,
+    "bound": 88.0,
+    "gap": 0.0,
+    "seconds": 0.7524741999995967,
+    "t": 378
+  },
+  {
+    "status": "optimal",
+    "objective": 73.0,
+    "bound": 73.0,
+    "gap": 0.0,
+    "seconds": 0.805574500000148,
+    "t": 379
+  },
+  {
+    "status": "optimal",
+    "objective": 68.0,
+    "bound": 68.0,
+    "gap": 0.0,
+    "seconds": 0.7154049000000668,
+    "t": 380
+  },
+  {
+    "status": "optimal",
+    "objective": 78.0,
+    "bound": 78.0,
+    "gap": 0.0,
+    "seconds": 0.7120214999995369,
+    "t": 381
+  },
+  {
+    "status": "optimal",
+    "objective": 131.0,
+    "bound": 131.0,
+    "gap": 0.0,
+    "seconds": 1.1460832000002483,
+    "t": 382
+  },
+  {
+    "status": "optimal",
+    "objective": 139.0,
+    "bound": 139.0,
+    "gap": 0.0,
+    "seconds": 1.2916148000003886,
+    "t": 383
+  },
+  {
+    "status": "optimal",
+    "objective": 116.0,
+    "bound": 116.0,
+    "gap": 0.0,
+    "seconds": 0.980666200000087,
+    "t": 384
+  },
+  {
+    "status": "optimal",
+    "objective": 116.0,
+    "bound": 116.0,
+    "gap": 0.0,
+    "seconds": 0.8233908000001975,
+    "t": 385
+  },
+  {
+    "status": "optimal",
+    "objective": 93.0,
+    "bound": 93.0,
+    "gap": 0.0,
+    "seconds": 0.7975404999997409,
+    "t": 386
+  },
+  {
+    "status": "optimal",
+    "objective": 109.0,
+    "bound": 109.0,
+    "gap": 0.0,
+    "seconds": 0.803191599999991,
+    "t": 387
+  },
+  {
+    "status": "optimal",
+    "objective": 96.0,
+    "bound": 96.0,
+    "gap": 0.0,
+    "seconds": 0.7256185999995068,
+    "t": 388
+  },
+  {
+    "status": "optimal",
+    "objective": 103.0,
+    "bound": 103.0,
+    "gap": 0.0,
+    "seconds": 0.7211770000003526,
+    "t": 389
+  },
+  {
+    "status": "optimal",
+    "objective": 88.0,
+    "bound": 88.0,
+    "gap": 0.0,
+    "seconds": 0.6524887000005037,
+    "t": 390
+  },
+  {
+    "status": "optimal",
+    "objective": 73.0,
+    "bound": 73.0,
+    "gap": 0.0,
+    "seconds": 0.6743317999998908,
+    "t": 391
+  },
+  {
+    "status": "optimal",
+    "objective": 58.0,
+    "bound": 58.0,
+    "gap": 0.0,
+    "seconds": 0.5807018000004973,
+    "t": 392
+  },
+  {
+    "status": "optimal",
+    "objective": 73.0,
+    "bound": 73.0,
+    "gap": 0.0,
+    "seconds": 0.6456453999999212,
+    "t": 393
+  },
+  {
+    "status": "optimal",
+    "objective": 73.0,
+    "bound": 73.0,
+    "gap": 0.0,
+    "seconds": 0.7068010000002687,
+    "t": 394
+  },
+  {
+    "status": "optimal",
+    "objective": 81.0,
+    "bound": 81.0,
+    "gap": 0.0,
+    "seconds": 1.0466067999996085,
+    "t": 395
+  },
+  {
+    "status": "optimal",
+    "objective": 83.0,
+    "bound": 83.0,
+    "gap": 0.0,
+    "seconds": 1.0975545999999667,
+    "t": 396
+  },
+  {
+    "status": "optimal",
+    "objective": 78.0,
+    "bound": 78.0,
+    "gap": 0.0,
+    "seconds": 1.1335816000000705,
+    "t": 397
+  },
+  {
+    "status": "optimal",
+    "objective": 83.0,
+    "bound": 83.0,
+    "gap": 0.0,
+    "seconds": 1.063581399999748,
+    "t": 398
+  },
+  {
+    "status": "optimal",
+    "objective": 63.0,
+    "bound": 63.0,
+    "gap": 0.0,
+    "seconds": 1.1104841999995188,
+    "t": 399
+  },
+  {
+    "status": "optimal",
+    "objective": 78.0,
+    "bound": 78.0,
+    "gap": 0.0,
+    "seconds": 0.9656108999997741,
+    "t": 400
+  },
+  {
+    "status": "optimal",
+    "objective": 66.0,
+    "bound": 66.0,
+    "gap": 0.0,
+    "seconds": 0.9605146000003515,
+    "t": 401
+  },
+  {
+    "status": "optimal",
+    "objective": 53.0,
+    "bound": 53.0,
+    "gap": 0.0,
+    "seconds": 0.7467141999995874,
+    "t": 402
+  },
+  {
+    "status": "optimal",
+    "objective": 58.0,
+    "bound": 58.0,
+    "gap": 0.0,
+    "seconds": 0.7048698999997214,
+    "t": 403
+  },
+  {
+    "status": "optimal",
+    "objective": 58.0,
+    "bound": 58.0,
+    "gap": 0.0,
+    "seconds": 0.7026593999999022,
+    "t": 404
+  },
+  {
+    "status": "optimal",
+    "objective": 63.0,
+    "bound": 63.0,
+    "gap": 0.0,
+    "seconds": 0.6880246999999144,
+    "t": 405
+  },
+  {
+    "status": "optimal",
+    "objective": 79.0,
+    "bound": 79.0,
+    "gap": 0.0,
+    "seconds": 0.8850273999996716,
+    "t": 406
+  },
+  {
+    "status": "optimal",
+    "objective": 71.0,
+    "bound": 71.0,
+    "gap": 0.0,
+    "seconds": 0.95295090000036,
+    "t": 407
+  },
+  {
+    "status": "optimal",
+    "objective": 96.0,
+    "bound": 96.0,
+    "gap": 0.0,
+    "seconds": 0.8449425999997402,
+    "t": 408
+  },
+  {
+    "status": "optimal",
+    "objective": 83.0,
+    "bound": 83.0,
+    "gap": 0.0,
+    "seconds": 0.7960370000000694,
+    "t": 409
+  },
+  {
+    "status": "optimal",
+    "objective": 86.0,
+    "bound": 86.0,
+    "gap": 0.0,
+    "seconds": 0.8451112000002468,
+    "t": 410
+  },
+  {
+    "status": "optimal",
+    "objective": 76.0,
+    "bound": 76.0,
+    "gap": 0.0,
+    "seconds": 0.7962115000000267,
+    "t": 411
+  },
+  {
+    "status": "optimal",
+    "objective": 81.0,
+    "bound": 81.0,
+    "gap": 0.0,
+    "seconds": 0.7131929000006494,
+    "t": 412
+  },
+  {
+    "status": "optimal",
+    "objective": 78.0,
+    "bound": 78.0,
+    "gap": 0.0,
+    "seconds": 0.6809609000001728,
+    "t": 413
+  },
+  {
+    "status": "optimal",
+    "objective": 73.0,
+    "bound": 73.0,
+    "gap": 0.0,
+    "seconds": 0.7415350999999646,
+    "t": 414
+  },
+  {
+    "status": "optimal",
+    "objective": 53.0,
+    "bound": 53.0,
+    "gap": 0.0,
+    "seconds": 0.6937839999991411,
+    "t": 415
+  },
+  {
+    "status": "optimal",
+    "objective": 53.0,
+    "bound": 53.0,
+    "gap": 0.0,
+    "seconds": 0.5282364000004236,
+    "t": 416
+  },
+  {
+    "status": "optimal",
+    "objective": 48.0,
+    "bound": 48.0,
+    "gap": 0.0,
+    "seconds": 0.7064315999996325,
+    "t": 417
+  },
+  {
+    "status": "optimal",
+    "objective": 48.0,
+    "bound": 48.0,
+    "gap": 0.0,
+    "seconds": 0.6756646000003457,
+    "t": 418
+  },
+  {
+    "status": "optimal",
+    "objective": 63.0,
+    "bound": 63.0,
+    "gap": 0.0,
+    "seconds": 0.6543579999997746,
+    "t": 419
+  },
+  {
+    "status": "optimal",
+    "objective": 53.0,
+    "bound": 53.0,
+    "gap": 0.0,
+    "seconds": 0.8137031999995088,
+    "t": 420
+  },
+  {
+    "status": "optimal",
+    "objective": 58.0,
+    "bound": 58.0,
+    "gap": 0.0,
+    "seconds": 0.8803577999997287,
+    "t": 421
+  },
+  {
+    "status": "optimal",
+    "objective": 68.0,
+    "bound": 68.0,
+    "gap": 0.0,
+    "seconds": 0.7591012000002593,
+    "t": 422
+  },
+  {
+    "status": "optimal",
+    "objective": 78.0,
+    "bound": 78.0,
+    "gap": 0.0,
+    "seconds": 0.8979518000005555,
+    "t": 423
+  },
+  {
+    "status": "optimal",
+    "objective": 83.0,
+    "bound": 83.0,
+    "gap": 0.0,
+    "seconds": 0.7794640000001891,
+    "t": 424
+  },
+  {
+    "status": "optimal",
+    "objective": 55.0,
+    "bound": 55.0,
+    "gap": 0.0,
+    "seconds": 0.7318835999994917,
+    "t": 425
+  },
+  {
+    "status": "optimal",
+    "objective": 50.0,
+    "bound": 50.0,
+    "gap": 0.0,
+    "seconds": 0.5945830000000569,
+    "t": 426
+  },
+  {
+    "status": "optimal",
+    "objective": 48.0,
+    "bound": 48.0,
+    "gap": 0.0,
+    "seconds": 0.5936525999995865,
+    "t": 427
+  },
+  {
+    "status": "optimal",
+    "objective": 45.0,
+    "bound": 45.0,
+    "gap": 0.0,
+    "seconds": 0.5906733000001623,
+    "t": 428
+  },
+  {
+    "status": "optimal",
+    "objective": 50.0,
+    "bound": 50.0,
+    "gap": 0.0,
+    "seconds": 0.6201404000003095,
+    "t": 429
+  },
+  {
+    "status": "optimal",
+    "objective": 55.0,
+    "bound": 55.0,
+    "gap": 0.0,
+    "seconds": 0.783142900000712,
+    "t": 430
+  },
+  {
+    "status": "optimal",
+    "objective": 75.0,
+    "bound": 75.0,
+    "gap": 0.0,
+    "seconds": 0.9044829999993453,
+    "t": 431
+  },
+  {
+    "status": "optimal",
+    "objective": 60.0,
+    "bound": 60.0,
+    "gap": 0.0,
+    "seconds": 0.7651175000000876,
+    "t": 432
+  },
+  {
+    "status": "optimal",
+    "objective": 60.0,
+    "bound": 60.0,
+    "gap": 0.0,
+    "seconds": 0.678910999999971,
+    "t": 433
+  },
+  {
+    "status": "optimal",
+    "objective": 70.0,
+    "bound": 70.0,
+    "gap": 0.0,
+    "seconds": 0.6369227999994109,
+    "t": 434
+  },
+  {
+    "status": "optimal",
+    "objective": 65.0,
+    "bound": 65.0,
+    "gap": 0.0,
+    "seconds": 0.6258061000007729,
+    "t": 435
+  },
+  {
+    "status": "optimal",
+    "objective": 50.0,
+    "bound": 50.0,
+    "gap": 0.0,
+    "seconds": 0.6270246000003681,
+    "t": 436
+  },
+  {
+    "status": "optimal",
+    "objective": 55.0,
+    "bound": 55.0,
+    "gap": 0.0,
+    "seconds": 0.63036910000028,
+    "t": 437
+  },
+  {
+    "status": "optimal",
+    "objective": 50.0,
+    "bound": 50.0,
+    "gap": 0.0,
+    "seconds": 0.5707013999999617,
+    "t": 438
+  },
+  {
+    "status": "optimal",
+    "objective": 45.0,
+    "bound": 45.0,
+    "gap": 0.0,
+    "seconds": 0.5674117999997179,
+    "t": 439
+  },
+  {
+    "status": "optimal",
+    "objective": 45.0,
+    "bound": 45.0,
+    "gap": 0.0,
+    "seconds": 0.6741836000001058,
+    "t": 440
+  },
+  {
+    "status": "optimal",
+    "objective": 45.0,
+    "bound": 45.0,
+    "gap": 0.0,
+    "seconds": 0.5332674999999654,
+    "t": 441
+  },
+  {
+    "status": "optimal",
+    "objective": 50.0,
+    "bound": 50.0,
+    "gap": 0.0,
+    "seconds": 0.5909569000004922,
+    "t": 442
+  },
+  {
+    "status": "optimal",
+    "objective": 55.0,
+    "bound": 55.0,
+    "gap": 0.0,
+    "seconds": 0.6522648000000117,
+    "t": 443
+  },
+  {
+    "status": "optimal",
+    "objective": 58.0,
+    "bound": 58.0,
+    "gap": 0.0,
+    "seconds": 0.8469431999992594,
+    "t": 444
+  },
+  {
+    "status": "optimal",
+    "objective": 88.0,
+    "bound": 88.0,
+    "gap": 0.0,
+    "seconds": 0.8372448999998596,
+    "t": 445
+  },
+  {
+    "status": "optimal",
+    "objective": 70.0,
+    "bound": 70.0,
+    "gap": 0.0,
+    "seconds": 0.8336147999998502,
+    "t": 446
+  },
+  {
+    "status": "optimal",
+    "objective": 78.0,
+    "bound": 78.0,
+    "gap": 0.0,
+    "seconds": 0.7944687999997768,
+    "t": 447
+  },
+  {
+    "status": "optimal",
+    "objective": 73.0,
+    "bound": 73.0,
+    "gap": 0.0,
+    "seconds": 0.7472551000000749,
+    "t": 448
+  },
+  {
+    "status": "optimal",
+    "objective": 58.0,
+    "bound": 58.0,
+    "gap": 0.0,
+    "seconds": 0.7073165000001609,
+    "t": 449
+  },
+  {
+    "status": "optimal",
+    "objective": 63.0,
+    "bound": 63.0,
+    "gap": 0.0,
+    "seconds": 0.6087480000005598,
+    "t": 450
+  },
+  {
+    "status": "optimal",
+    "objective": 50.0,
+    "bound": 50.0,
+    "gap": 0.0,
+    "seconds": 0.5929707999994207,
+    "t": 451
+  },
+  {
+    "status": "optimal",
+    "objective": 50.0,
+    "bound": 50.0,
+    "gap": 0.0,
+    "seconds": 0.5807915999994293,
+    "t": 452
+  },
+  {
+    "status": "optimal",
+    "objective": 55.0,
+    "bound": 55.0,
+    "gap": 0.0,
+    "seconds": 0.5779906000007031,
+    "t": 453
+  },
+  {
+    "status": "optimal",
+    "objective": 68.0,
+    "bound": 68.0,
+    "gap": 0.0,
+    "seconds": 0.7261447999999291,
+    "t": 454
+  },
+  {
+    "status": "optimal",
+    "objective": 83.0,
+    "bound": 83.0,
+    "gap": 0.0,
+    "seconds": 0.8197913999993034,
+    "t": 455
+  },
+  {
+    "status": "optimal",
+    "objective": 63.0,
+    "bound": 63.0,
+    "gap": 0.0,
+    "seconds": 0.8006416000007448,
+    "t": 456
+  },
+  {
+    "status": "optimal",
+    "objective": 55.0,
+    "bound": 55.0,
+    "gap": 0.0,
+    "seconds": 0.7078715999996348,
+    "t": 457
+  },
+  {
+    "status": "optimal",
+    "objective": 65.0,
+    "bound": 65.0,
+    "gap": 0.0,
+    "seconds": 0.6283996000001935,
+    "t": 458
+  },
+  {
+    "status": "optimal",
+    "objective": 45.0,
+    "bound": 45.0,
+    "gap": 0.0,
+    "seconds": 0.6120792000001529,
+    "t": 459
+  },
+  {
+    "status": "optimal",
+    "objective": 40.0,
+    "bound": 40.0,
+    "gap": 0.0,
+    "seconds": 0.6162426000000778,
+    "t": 460
+  },
+  {
+    "status": "optimal",
+    "objective": 40.0,
+    "bound": 40.0,
+    "gap": 0.0,
+    "seconds": 0.5334663000003275,
+    "t": 461
+  },
+  {
+    "status": "optimal",
+    "objective": 40.0,
+    "bound": 40.0,
+    "gap": 0.0,
+    "seconds": 0.568405700000767,
+    "t": 462
+  },
+  {
+    "status": "optimal",
+    "objective": 48.0,
+    "bound": 48.0,
+    "gap": 0.0,
+    "seconds": 0.5925030999997034,
+    "t": 463
+  },
+  {
+    "status": "optimal",
+    "objective": 45.0,
+    "bound": 45.0,
+    "gap": 0.0,
+    "seconds": 0.5508024999999179,
+    "t": 464
+  },
+  {
+    "status": "optimal",
+    "objective": 45.0,
+    "bound": 45.0,
+    "gap": 0.0,
+    "seconds": 0.5430891000005431,
+    "t": 465
+  },
+  {
+    "status": "optimal",
+    "objective": 60.0,
+    "bound": 60.0,
+    "gap": 0.0,
+    "seconds": 0.5348148000002766,
+    "t": 466
+  },
+  {
+    "status": "optimal",
+    "objective": 45.0,
+    "bound": 45.0,
+    "gap": 0.0,
+    "seconds": 0.6838886000005004,
+    "t": 467
+  },
+  {
+    "status": "optimal",
+    "objective": 50.0,
+    "bound": 50.0,
+    "gap": 0.0,
+    "seconds": 0.6836067000003823,
+    "t": 468
+  },
+  {
+    "status": "optimal",
+    "objective": 95.0,
+    "bound": 95.0,
+    "gap": 0.0,
+    "seconds": 0.8511494999993374,
+    "t": 469
+  },
+  {
+    "status": "optimal",
+    "objective": 98.0,
+    "bound": 98.0,
+    "gap": 0.0,
+    "seconds": 0.9282535000002099,
+    "t": 470
+  },
+  {
+    "status": "optimal",
+    "objective": 80.0,
+    "bound": 80.0,
+    "gap": 0.0,
+    "seconds": 0.9216560000004392,
+    "t": 471
+  },
+  {
+    "status": "optimal",
+    "objective": 60.0,
+    "bound": 60.0,
+    "gap": 0.0,
+    "seconds": 0.8353691000002073,
+    "t": 472
+  },
+  {
+    "status": "optimal",
+    "objective": 58.0,
+    "bound": 58.0,
+    "gap": 0.0,
+    "seconds": 0.7796549999993658,
+    "t": 473
+  },
+  {
+    "status": "optimal",
+    "objective": 45.0,
+    "bound": 45.0,
+    "gap": 0.0,
+    "seconds": 0.6860055000006469,
+    "t": 474
+  },
+  {
+    "status": "optimal",
+    "objective": 45.0,
+    "bound": 45.0,
+    "gap": 0.0,
+    "seconds": 0.6032940999994025,
+    "t": 475
+  },
+  {
+    "status": "optimal",
+    "objective": 40.0,
+    "bound": 40.0,
+    "gap": 0.0,
+    "seconds": 0.6223559000000023,
+    "t": 476
+  },
+  {
+    "status": "optimal",
+    "objective": 75.0,
+    "bound": 75.0,
+    "gap": 0.0,
+    "seconds": 0.8520066999999472,
+    "t": 477
+  },
+  {
+    "status": "optimal",
+    "objective": 65.0,
+    "bound": 65.0,
+    "gap": 0.0,
+    "seconds": 0.8026458000003913,
+    "t": 478
+  },
+  {
+    "status": "optimal",
+    "objective": 75.0,
+    "bound": 75.0,
+    "gap": 0.0,
+    "seconds": 0.7503290000004199,
+    "t": 479
+  },
+  {
+    "status": "optimal",
+    "objective": 73.0,
+    "bound": 73.0,
+    "gap": 0.0,
+    "seconds": 0.7071299999997791,
+    "t": 480
+  },
+  {
+    "status": "optimal",
+    "objective": 55.0,
+    "bound": 55.0,
+    "gap": 0.0,
+    "seconds": 0.6262499000004027,
+    "t": 481
+  },
+  {
+    "status": "optimal",
+    "objective": 60.0,
+    "bound": 60.0,
+    "gap": 0.0,
+    "seconds": 0.6420165999998062,
+    "t": 482
+  },
+  {
+    "status": "optimal",
+    "objective": 60.0,
+    "bound": 60.0,
+    "gap": 0.0,
+    "seconds": 0.6430322000005617,
+    "t": 483
+  },
+  {
+    "status": "optimal",
+    "objective": 55.0,
+    "bound": 55.0,
+    "gap": 0.0,
+    "seconds": 0.6073196999996071,
+    "t": 484
+  },
+  {
+    "status": "optimal",
+    "objective": 55.0,
+    "bound": 55.0,
+    "gap": 0.0,
+    "seconds": 0.6397541000005731,
+    "t": 485
+  },
+  {
+    "status": "optimal",
+    "objective": 40.0,
+    "bound": 40.0,
+    "gap": 0.0,
+    "seconds": 0.5866315000002942,
+    "t": 486
+  },
+  {
+    "status": "optimal",
+    "objective": 35.0,
+    "bound": 35.0,
+    "gap": 0.0,
+    "seconds": 0.6386188000005859,
+    "t": 487
+  },
+  {
+    "status": "optimal",
+    "objective": 45.0,
+    "bound": 45.0,
+    "gap": 0.0,
+    "seconds": 0.5464703999996345,
+    "t": 488
+  },
+  {
+    "status": "optimal",
+    "objective": 60.0,
+    "bound": 60.0,
+    "gap": 0.0,
+    "seconds": 0.6711952999994537,
+    "t": 489
+  },
+  {
+    "status": "optimal",
+    "objective": 53.0,
+    "bound": 53.0,
+    "gap": 0.0,
+    "seconds": 0.831765699999778,
+    "t": 490
+  },
+  {
+    "status": "optimal",
+    "objective": 60.0,
+    "bound": 60.0,
+    "gap": 0.0,
+    "seconds": 0.7783644999999524,
+    "t": 491
+  },
+  {
+    "status": "optimal",
+    "objective": 70.0,
+    "bound": 70.0,
+    "gap": 0.0,
+    "seconds": 0.8183502000001681,
+    "t": 492
+  },
+  {
+    "status": "optimal",
+    "objective": 101.0,
+    "bound": 101.0,
+    "gap": 0.0,
+    "seconds": 0.8689449000003151,
+    "t": 493
+  },
+  {
+    "status": "optimal",
+    "objective": 70.0,
+    "bound": 70.0,
+    "gap": 0.0,
+    "seconds": 0.8148366999994323,
+    "t": 494
+  },
+  {
+    "status": "optimal",
+    "objective": 48.0,
+    "bound": 48.0,
+    "gap": 0.0,
+    "seconds": 0.7977931999994325,
+    "t": 495
+  },
+  {
+    "status": "optimal",
+    "objective": 40.0,
+    "bound": 40.0,
+    "gap": 0.0,
+    "seconds": 0.7721057999997356,
+    "t": 496
+  },
+  {
+    "status": "optimal",
+    "objective": 40.0,
+    "bound": 40.0,
+    "gap": 0.0,
+    "seconds": 0.6325338000006013,
+    "t": 497
+  },
+  {
+    "status": "optimal",
+    "objective": 50.0,
+    "bound": 50.0,
+    "gap": 0.0,
+    "seconds": 0.6091492999994443,
+    "t": 498
+  },
+  {
+    "status": "optimal",
+    "objective": 60.0,
+    "bound": 60.0,
+    "gap": 0.0,
+    "seconds": 0.6143572000000859,
+    "t": 499
+  },
+  {
+    "status": "optimal",
+    "objective": 80.0,
+    "bound": 80.0,
+    "gap": 0.0,
+    "seconds": 0.7809927999996944,
+    "t": 500
+  },
+  {
+    "status": "optimal",
+    "objective": 70.0,
+    "bound": 70.0,
+    "gap": 0.0,
+    "seconds": 0.8343261999998504,
+    "t": 501
+  },
+  {
+    "status": "optimal",
+    "objective": 73.0,
+    "bound": 73.0,
+    "gap": 0.0,
+    "seconds": 0.6856279000003269,
+    "t": 502
+  },
+  {
+    "status": "optimal",
+    "objective": 83.0,
+    "bound": 83.0,
+    "gap": 0.0,
+    "seconds": 0.7095802000003459,
+    "t": 503
+  },
+  {
+    "status": "optimal",
+    "objective": 60.0,
+    "bound": 60.0,
+    "gap": 0.0,
+    "seconds": 0.7822566999993796,
+    "t": 504
+  },
+  {
+    "status": "optimal",
+    "objective": 50.0,
+    "bound": 50.0,
+    "gap": 0.0,
+    "seconds": 0.6248974999998609,
+    "t": 505
+  },
+  {
+    "status": "optimal",
+    "objective": 63.0,
+    "bound": 63.0,
+    "gap": 0.0,
+    "seconds": 0.5904006999999183,
+    "t": 506
+  },
+  {
+    "status": "optimal",
+    "objective": 58.0,
+    "bound": 58.0,
+    "gap": 0.0,
+    "seconds": 0.5732397000001583,
+    "t": 507
+  },
+  {
+    "status": "optimal",
+    "objective": 55.0,
+    "bound": 55.0,
+    "gap": 0.0,
+    "seconds": 0.5972009999995862,
+    "t": 508
+  },
+  {
+    "status": "optimal",
+    "objective": 58.0,
+    "bound": 58.0,
+    "gap": 0.0,
+    "seconds": 0.5898831000004066,
+    "t": 509
+  },
+  {
+    "status": "optimal",
+    "objective": 45.0,
+    "bound": 45.0,
+    "gap": 0.0,
+    "seconds": 0.532640899999933,
+    "t": 510
+  },
+  {
+    "status": "optimal",
+    "objective": 45.0,
+    "bound": 45.0,
+    "gap": 0.0,
+    "seconds": 0.6088377999994918,
+    "t": 511
+  },
+  {
+    "status": "optimal",
+    "objective": 50.0,
+    "bound": 50.0,
+    "gap": 0.0,
+    "seconds": 0.5432650999991893,
+    "t": 512
+  },
+  {
+    "status": "optimal",
+    "objective": 75.0,
+    "bound": 75.0,
+    "gap": 0.0,
+    "seconds": 0.6122451000001092,
+    "t": 513
+  },
+  {
+    "status": "optimal",
+    "objective": 88.0,
+    "bound": 88.0,
+    "gap": 0.0,
+    "seconds": 0.7225643000001583,
+    "t": 514
+  },
+  {
+    "status": "optimal",
+    "objective": 75.0,
+    "bound": 75.0,
+    "gap": 0.0,
+    "seconds": 0.7111128999995344,
+    "t": 515
+  },
+  {
+    "status": "optimal",
+    "objective": 85.0,
+    "bound": 85.0,
+    "gap": 0.0,
+    "seconds": 0.7196659999999611,
+    "t": 516
+  },
+  {
+    "status": "optimal",
+    "objective": 100.0,
+    "bound": 100.0,
+    "gap": 0.0,
+    "seconds": 0.7755408000002717,
+    "t": 517
+  },
+  {
+    "status": "optimal",
+    "objective": 75.0,
+    "bound": 75.0,
+    "gap": 0.0,
+    "seconds": 0.8009095999996134,
+    "t": 518
+  },
+  {
+    "status": "optimal",
+    "objective": 83.0,
+    "bound": 83.0,
+    "gap": 0.0,
+    "seconds": 0.7670208999998067,
+    "t": 519
+  },
+  {
+    "status": "optimal",
+    "objective": 66.0,
+    "bound": 66.0,
+    "gap": 0.0,
+    "seconds": 0.6210465000003751,
+    "t": 520
+  },
+  {
+    "status": "optimal",
+    "objective": 53.0,
+    "bound": 53.0,
+    "gap": 0.0,
+    "seconds": 0.6061179999996966,
+    "t": 521
+  },
+  {
+    "status": "optimal",
+    "objective": 55.0,
+    "bound": 55.0,
+    "gap": 0.0,
+    "seconds": 0.5285143000000971,
+    "t": 522
+  },
+  {
+    "status": "optimal",
+    "objective": 50.0,
+    "bound": 50.0,
+    "gap": 0.0,
+    "seconds": 0.521102300000166,
+    "t": 523
+  },
+  {
+    "status": "optimal",
+    "objective": 65.0,
+    "bound": 65.0,
+    "gap": 0.0,
+    "seconds": 0.658539699999892,
+    "t": 524
+  },
+  {
+    "status": "optimal",
+    "objective": 65.0,
+    "bound": 65.0,
+    "gap": 0.0,
+    "seconds": 0.7457135999993625,
+    "t": 525
+  }
+]

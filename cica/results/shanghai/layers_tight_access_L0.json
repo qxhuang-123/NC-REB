@@ -1,0 +1,19 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 0.704572200000257,
+  "bound": 277.0,
+  "objective": 277.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "mode": "L0",
+  "n_pool": 385,
+  "n_laminar": null,
+  "lazy_supports": [],
+  "minutes_limit": 1.0,
+  "new_capital": 277.0,
+  "original_capital": 0.0,
+  "access_units": 0,
+  "access_groups": {},
+  "plan": "layers_tight_access_L0.npy"
+}

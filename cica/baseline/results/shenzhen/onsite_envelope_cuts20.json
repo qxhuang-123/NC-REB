@@ -1,0 +1,877 @@
+[
+  {
+    "demand_cells": [
+      452,
+      592,
+      937,
+      1085,
+      1100,
+      1101
+    ],
+    "supply_indices": [
+      4,
+      19,
+      43,
+      154,
+      342,
+      575,
+      1354,
+      1968,
+      2145,
+      2847,
+      2987,
+      3332,
+      3480,
+      3495,
+      3496
+    ],
+    "demand": 321,
+    "capacity": 305,
+    "deficit": 16,
+    "rhs": 52,
+    "period": 0
+  },
+  {
+    "demand_cells": [
+      937
+    ],
+    "supply_indices": [
+      19,
+      154,
+      3332
+    ],
+    "demand": 63,
+    "capacity": 61,
+    "deficit": 2,
+    "rhs": 10,
+    "period": 1
+  },
+  {
+    "demand_cells": [
+      452,
+      937,
+      1100,
+      1101
+    ],
+    "supply_indices": [
+      19,
+      43,
+      154,
+      342,
+      1354,
+      1968,
+      2847,
+      3332,
+      3495,
+      3496
+    ],
+    "demand": 215,
+    "capacity": 203,
+    "deficit": 12,
+    "rhs": 36,
+    "period": 24
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 25
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 26
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 27
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 29
+  },
+  {
+    "demand_cells": [
+      695
+    ],
+    "supply_indices": [
+      1302,
+      3090
+    ],
+    "demand": 99,
+    "capacity": 96,
+    "deficit": 3,
+    "rhs": 7,
+    "period": 36
+  },
+  {
+    "demand_cells": [
+      695
+    ],
+    "supply_indices": [
+      1302,
+      3090
+    ],
+    "demand": 98,
+    "capacity": 96,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 37
+  },
+  {
+    "demand_cells": [
+      452,
+      592,
+      1085
+    ],
+    "supply_indices": [
+      4,
+      43,
+      575,
+      2145,
+      2847,
+      2987,
+      3480
+    ],
+    "demand": 136,
+    "capacity": 132,
+    "deficit": 4,
+    "rhs": 20,
+    "period": 48
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 50
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 51
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 53
+  },
+  {
+    "demand_cells": [
+      283,
+      1085,
+      1327
+    ],
+    "supply_indices": [
+      4,
+      1111,
+      1270,
+      2678,
+      3480,
+      3722
+    ],
+    "demand": 159,
+    "capacity": 149,
+    "deficit": 10,
+    "rhs": 22,
+    "period": 55
+  },
+  {
+    "demand_cells": [
+      283,
+      937,
+      1085,
+      1312
+    ],
+    "supply_indices": [
+      4,
+      19,
+      154,
+      1111,
+      2055,
+      2678,
+      3332,
+      3480,
+      3698,
+      3707
+    ],
+    "demand": 187,
+    "capacity": 179,
+    "deficit": 8,
+    "rhs": 28,
+    "period": 72
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 76
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 77
+  },
+  {
+    "demand_cells": [
+      283,
+      1085
+    ],
+    "supply_indices": [
+      4,
+      1111,
+      2678,
+      3480
+    ],
+    "demand": 99,
+    "capacity": 96,
+    "deficit": 3,
+    "rhs": 11,
+    "period": 79
+  },
+  {
+    "demand_cells": [
+      772,
+      937,
+      1100,
+      1101
+    ],
+    "supply_indices": [
+      19,
+      154,
+      342,
+      568,
+      1354,
+      1968,
+      3146,
+      3167,
+      3190,
+      3332,
+      3495,
+      3496
+    ],
+    "demand": 197,
+    "capacity": 195,
+    "deficit": 2,
+    "rhs": 26,
+    "period": 96
+  },
+  {
+    "demand_cells": [
+      534
+    ],
+    "supply_indices": [
+      340,
+      2929
+    ],
+    "demand": 27,
+    "capacity": 26,
+    "deficit": 1,
+    "rhs": 5,
+    "period": 109
+  },
+  {
+    "demand_cells": [
+      283,
+      452,
+      592,
+      1100,
+      1101
+    ],
+    "supply_indices": [
+      43,
+      342,
+      575,
+      1111,
+      1354,
+      1968,
+      2145,
+      2678,
+      2847,
+      2987,
+      3495,
+      3496
+    ],
+    "demand": 299,
+    "capacity": 292,
+    "deficit": 7,
+    "rhs": 35,
+    "period": 120
+  },
+  {
+    "demand_cells": [
+      452,
+      592,
+      937,
+      1085,
+      1100,
+      1101
+    ],
+    "supply_indices": [
+      4,
+      19,
+      43,
+      154,
+      342,
+      575,
+      1354,
+      1968,
+      2145,
+      2847,
+      2987,
+      3332,
+      3480,
+      3495,
+      3496
+    ],
+    "demand": 321,
+    "capacity": 305,
+    "deficit": 16,
+    "rhs": 52,
+    "period": 144
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 148
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 149
+  },
+  {
+    "demand_cells": [
+      452,
+      592,
+      937,
+      1100,
+      1101
+    ],
+    "supply_indices": [
+      19,
+      43,
+      154,
+      342,
+      575,
+      1354,
+      1968,
+      2145,
+      2847,
+      2987,
+      3332,
+      3495,
+      3496
+    ],
+    "demand": 292,
+    "capacity": 281,
+    "deficit": 11,
+    "rhs": 43,
+    "period": 168
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 172
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 173
+  },
+  {
+    "demand_cells": [
+      283
+    ],
+    "supply_indices": [
+      1111,
+      2678
+    ],
+    "demand": 74,
+    "capacity": 72,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 175
+  },
+  {
+    "demand_cells": [
+      452,
+      592,
+      937
+    ],
+    "supply_indices": [
+      19,
+      43,
+      154,
+      575,
+      2145,
+      2847,
+      2987,
+      3332
+    ],
+    "demand": 170,
+    "capacity": 169,
+    "deficit": 1,
+    "rhs": 21,
+    "period": 192
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 193
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 194
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 196
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 197
+  },
+  {
+    "demand_cells": [
+      452,
+      592,
+      937
+    ],
+    "supply_indices": [
+      19,
+      43,
+      154,
+      575,
+      2145,
+      2847,
+      2987,
+      3332
+    ],
+    "demand": 173,
+    "capacity": 169,
+    "deficit": 4,
+    "rhs": 24,
+    "period": 216
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 220
+  },
+  {
+    "demand_cells": [
+      283,
+      1085
+    ],
+    "supply_indices": [
+      4,
+      1111,
+      2678,
+      3480
+    ],
+    "demand": 98,
+    "capacity": 96,
+    "deficit": 2,
+    "rhs": 10,
+    "period": 223
+  },
+  {
+    "demand_cells": [
+      283,
+      1231,
+      1232,
+      1445
+    ],
+    "supply_indices": [
+      526,
+      1111,
+      1915,
+      2384,
+      2678,
+      3618,
+      3626,
+      3627,
+      3840
+    ],
+    "demand": 210,
+    "capacity": 198,
+    "deficit": 12,
+    "rhs": 28,
+    "period": 247
+  },
+  {
+    "demand_cells": [
+      1436
+    ],
+    "supply_indices": [
+      158,
+      3831
+    ],
+    "demand": 48,
+    "capacity": 44,
+    "deficit": 4,
+    "rhs": 8,
+    "period": 261
+  },
+  {
+    "demand_cells": [
+      937
+    ],
+    "supply_indices": [
+      19,
+      154,
+      3332
+    ],
+    "demand": 62,
+    "capacity": 61,
+    "deficit": 1,
+    "rhs": 9,
+    "period": 264
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 288
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 290
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 291
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 312
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 313
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 336
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 337
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 338
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 360
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 362
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 363
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 364
+  },
+  {
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 6,
+    "period": 365
+  }
+]

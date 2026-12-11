@@ -1,0 +1,13 @@
+{
+  "city": "shenzhen",
+  "method": "component_benders",
+  "replica": 1,
+  "returncode": 0,
+  "process_wall_seconds": 41.20012459999998,
+  "peak_rss_mib": 106.26953125,
+  "peak_private_mib": 81.71875,
+  "minimum_available_gib": 9.986270904541016,
+  "guard_stop": null,
+  "algorithm_budget_seconds": 120.0,
+  "private_memory_limit_gib": 6
+}

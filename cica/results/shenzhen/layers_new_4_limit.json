@@ -1,0 +1,89 @@
+{
+  "L0": {
+    "status": "infeasible",
+    "solver_status": 3,
+    "seconds": 0.04595999999946798,
+    "bound": null,
+    "objective": null,
+    "gap": null,
+    "nodes": 0.0,
+    "mode": "L0",
+    "n_pool": 114,
+    "n_laminar": null,
+    "lazy_supports": [],
+    "minutes_limit": 0.9166666666666666
+  },
+  "LA": {
+    "status": "infeasible",
+    "solver_status": 3,
+    "seconds": 0.03702009999688016,
+    "bound": null,
+    "objective": null,
+    "gap": null,
+    "nodes": 0.0,
+    "mode": "LA",
+    "n_pool": 114,
+    "n_laminar": null,
+    "lazy_supports": [],
+    "minutes_limit": 0.9166666666666666
+  },
+  "LC": {
+    "status": "infeasible",
+    "solver_status": 3,
+    "seconds": 0.045785399997839704,
+    "bound": null,
+    "objective": null,
+    "gap": null,
+    "nodes": 0.0,
+    "mode": "LC",
+    "n_pool": 114,
+    "n_laminar": null,
+    "lazy_supports": [],
+    "minutes_limit": 0.9166666666666666
+  },
+  "Llam": {
+    "status": "infeasible",
+    "solver_status": 3,
+    "seconds": 0.041995899999164976,
+    "bound": null,
+    "objective": null,
+    "gap": null,
+    "nodes": 0.0,
+    "mode": "Llam",
+    "n_pool": 114,
+    "n_laminar": 102,
+    "lazy_supports": [],
+    "minutes_limit": 0.9166666666666666
+  },
+  "LJ": {
+    "status": "infeasible",
+    "solver_status": 3,
+    "seconds": 0.0709404999979597,
+    "bound": null,
+    "objective": null,
+    "gap": null,
+    "nodes": 0.0,
+    "mode": "LJ",
+    "n_pool": 114,
+    "n_laminar": null,
+    "lazy_supports": [],
+    "minutes_limit": 0.9166666666666666
+  },
+  "full": {
+    "status": "mathematical_infeasible",
+    "witness": {
+      "cells": [
+        283
+      ],
+      "sites": [
+        1111,
+        2678
+      ],
+      "time": 55,
+      "demand": 78,
+      "capacity": 76,
+      "free_menu_capacity": 76
+    },
+    "seconds": 0.012950500000442844
+  }
+}

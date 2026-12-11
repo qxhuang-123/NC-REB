@@ -1,0 +1,4385 @@
+{
+  "city": "shenzhen",
+  "method": "CRBBC",
+  "records": [
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 200,
+      "projection": {
+        "screen_rows": 0,
+        "seconds": 0.0026622000004863366,
+        "proof": null,
+        "cuts": []
+      },
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_certificate",
+      "seconds": 5.635497100000066,
+      "pool_size": 0,
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "plan": "onsite_100_200.npy",
+      "new_sites": 0,
+      "expansions": 0,
+      "access_used": 0,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 175,
+      "projection": {
+        "screen_rows": 0,
+        "seconds": 0.00045540000064647757,
+        "proof": null,
+        "cuts": []
+      },
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_certificate",
+      "seconds": 0.01206369999999879,
+      "pool_size": 0,
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "plan": "onsite_100_175.npy",
+      "new_sites": 0,
+      "expansions": 0,
+      "access_used": 0,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 150,
+      "projection": {
+        "screen_rows": 0,
+        "seconds": 0.00028640000164159574,
+        "proof": null,
+        "cuts": []
+      },
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_certificate",
+      "seconds": 0.013607400000182679,
+      "pool_size": 0,
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "plan": "onsite_100_150.npy",
+      "new_sites": 0,
+      "expansions": 0,
+      "access_used": 0,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 125,
+      "projection": {
+        "screen_rows": 0,
+        "seconds": 0.0002413000001979526,
+        "proof": null,
+        "cuts": []
+      },
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_certificate",
+      "seconds": 0.010863999999855878,
+      "pool_size": 0,
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "plan": "onsite_100_125.npy",
+      "new_sites": 0,
+      "expansions": 0,
+      "access_used": 0,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 100,
+      "projection": {
+        "screen_rows": 0,
+        "seconds": 0.0002671999973244965,
+        "proof": null,
+        "cuts": []
+      },
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_certificate",
+      "seconds": 0.011194200000318233,
+      "pool_size": 0,
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "plan": "onsite_100_100.npy",
+      "new_sites": 0,
+      "expansions": 0,
+      "access_used": 0,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 75,
+      "projection": {
+        "screen_rows": 0,
+        "seconds": 0.0002241000001959037,
+        "proof": null,
+        "cuts": []
+      },
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_certificate",
+      "seconds": 0.009986299999582116,
+      "pool_size": 0,
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "plan": "onsite_100_75.npy",
+      "new_sites": 0,
+      "expansions": 0,
+      "access_used": 0,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 50,
+      "projection": {
+        "screen_rows": 0,
+        "seconds": 0.0002193000000261236,
+        "proof": null,
+        "cuts": []
+      },
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_certificate",
+      "seconds": 0.010395000001153676,
+      "pool_size": 0,
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "plan": "onsite_100_50.npy",
+      "new_sites": 0,
+      "expansions": 0,
+      "access_used": 0,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 105,
+      "access_percent": 200,
+      "projection": {
+        "screen_rows": 46,
+        "seconds": 0.008062999997491715,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 21.823419500000455,
+      "nodes": 1.0,
+      "bound": 266.0,
+      "status": "optimal",
+      "cost": 266,
+      "origin": "optimizer",
+      "seconds": 25.72285920000286,
+      "pool_size": 52,
+      "plan_hash": "fcd1be44d914d99c70bc014ee7684e5ffa32135d8ee5d24675e41792b9d4de66",
+      "plan": "onsite_105_200.npy",
+      "new_sites": 0,
+      "expansions": 52,
+      "access_used": 108,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 105,
+      "access_percent": 175,
+      "projection": {
+        "screen_rows": 52,
+        "seconds": 0.0015004000015323982,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.09947480000118958,
+      "nodes": 1.0,
+      "bound": 266.0,
+      "status": "optimal",
+      "cost": 266,
+      "origin": "optimizer",
+      "seconds": 0.23346140000285232,
+      "pool_size": 52,
+      "plan_hash": "fcd1be44d914d99c70bc014ee7684e5ffa32135d8ee5d24675e41792b9d4de66",
+      "plan": "onsite_105_175.npy",
+      "new_sites": 0,
+      "expansions": 52,
+      "access_used": 108,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 105,
+      "access_percent": 150,
+      "projection": {
+        "screen_rows": 52,
+        "seconds": 0.0008498000024701469,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.08019810000041616,
+      "nodes": 1.0,
+      "bound": 266.0,
+      "status": "optimal",
+      "cost": 266,
+      "origin": "optimizer",
+      "seconds": 0.20195679999960703,
+      "pool_size": 52,
+      "plan_hash": "fcd1be44d914d99c70bc014ee7684e5ffa32135d8ee5d24675e41792b9d4de66",
+      "plan": "onsite_105_150.npy",
+      "new_sites": 0,
+      "expansions": 52,
+      "access_used": 108,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 105,
+      "access_percent": 125,
+      "projection": {
+        "screen_rows": 52,
+        "seconds": 0.0006981000005907845,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.09731440000177827,
+      "nodes": 1.0,
+      "bound": 266.0,
+      "status": "optimal",
+      "cost": 266,
+      "origin": "optimizer",
+      "seconds": 0.2216456999994989,
+      "pool_size": 52,
+      "plan_hash": "fcd1be44d914d99c70bc014ee7684e5ffa32135d8ee5d24675e41792b9d4de66",
+      "plan": "onsite_105_125.npy",
+      "new_sites": 0,
+      "expansions": 52,
+      "access_used": 108,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 105,
+      "access_percent": 100,
+      "projection": {
+        "screen_rows": 52,
+        "seconds": 0.0008187000021280255,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.1073182000000088,
+      "nodes": 1.0,
+      "bound": 266.0,
+      "status": "optimal",
+      "cost": 266,
+      "origin": "optimizer",
+      "seconds": 0.23926760000176728,
+      "pool_size": 52,
+      "plan_hash": "fcd1be44d914d99c70bc014ee7684e5ffa32135d8ee5d24675e41792b9d4de66",
+      "plan": "onsite_105_100.npy",
+      "new_sites": 0,
+      "expansions": 52,
+      "access_used": 108,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 105,
+      "access_percent": 75,
+      "projection": {
+        "screen_rows": 52,
+        "seconds": 0.0009050000007846393,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.08855490000132704,
+      "nodes": 1.0,
+      "bound": 266.0,
+      "status": "optimal",
+      "cost": 266,
+      "origin": "optimizer",
+      "seconds": 0.19323249999797554,
+      "pool_size": 52,
+      "plan_hash": "fcd1be44d914d99c70bc014ee7684e5ffa32135d8ee5d24675e41792b9d4de66",
+      "plan": "onsite_105_75.npy",
+      "new_sites": 0,
+      "expansions": 52,
+      "access_used": 108,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 105,
+      "access_percent": 50,
+      "projection": {
+        "screen_rows": 52,
+        "seconds": 0.0010634999998728745,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.07503920000090147,
+      "nodes": 1.0,
+      "bound": 266.0,
+      "status": "optimal",
+      "cost": 266,
+      "origin": "optimizer",
+      "seconds": 0.19247340000219992,
+      "pool_size": 52,
+      "plan_hash": "fcd1be44d914d99c70bc014ee7684e5ffa32135d8ee5d24675e41792b9d4de66",
+      "plan": "onsite_105_50.npy",
+      "new_sites": 0,
+      "expansions": 52,
+      "access_used": 108,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 110,
+      "access_percent": 200,
+      "projection": {
+        "screen_rows": 57,
+        "seconds": 0.010576000000583008,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 33.92026410000108,
+      "nodes": 1.0,
+      "bound": 352.0,
+      "status": "optimal",
+      "cost": 352,
+      "origin": "optimizer",
+      "seconds": 36.60812769999757,
+      "pool_size": 58,
+      "plan_hash": "39446c1bb38b0655b2261ec21d6460817fdb761a5b0b3ecf8ce780ad15e5b6e5",
+      "plan": "onsite_110_200.npy",
+      "new_sites": 0,
+      "expansions": 62,
+      "access_used": 152,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 110,
+      "access_percent": 175,
+      "projection": {
+        "screen_rows": 58,
+        "seconds": 0.0005993000013404526,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.07208410000021104,
+      "nodes": 1.0,
+      "bound": 352.0,
+      "status": "optimal",
+      "cost": 352,
+      "origin": "optimizer",
+      "seconds": 0.14836659999855328,
+      "pool_size": 58,
+      "plan_hash": "39446c1bb38b0655b2261ec21d6460817fdb761a5b0b3ecf8ce780ad15e5b6e5",
+      "plan": "onsite_110_175.npy",
+      "new_sites": 0,
+      "expansions": 62,
+      "access_used": 152,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 110,
+      "access_percent": 150,
+      "projection": {
+        "screen_rows": 58,
+        "seconds": 0.0005923999997321516,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.07426960000157123,
+      "nodes": 1.0,
+      "bound": 352.0,
+      "status": "optimal",
+      "cost": 352,
+      "origin": "optimizer",
+      "seconds": 0.15628780000042752,
+      "pool_size": 58,
+      "plan_hash": "39446c1bb38b0655b2261ec21d6460817fdb761a5b0b3ecf8ce780ad15e5b6e5",
+      "plan": "onsite_110_150.npy",
+      "new_sites": 0,
+      "expansions": 62,
+      "access_used": 152,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 110,
+      "access_percent": 125,
+      "projection": {
+        "screen_rows": 58,
+        "seconds": 0.0009316999967268202,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.10768889999962994,
+      "nodes": 1.0,
+      "bound": 352.0,
+      "status": "optimal",
+      "cost": 352,
+      "origin": "optimizer",
+      "seconds": 0.2002917999998317,
+      "pool_size": 58,
+      "plan_hash": "39446c1bb38b0655b2261ec21d6460817fdb761a5b0b3ecf8ce780ad15e5b6e5",
+      "plan": "onsite_110_125.npy",
+      "new_sites": 0,
+      "expansions": 62,
+      "access_used": 152,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 110,
+      "access_percent": 100,
+      "projection": {
+        "screen_rows": 58,
+        "seconds": 0.0005049999999755528,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.09141789999921457,
+      "nodes": 1.0,
+      "bound": 352.0,
+      "status": "optimal",
+      "cost": 352,
+      "origin": "optimizer",
+      "seconds": 0.18078960000275401,
+      "pool_size": 58,
+      "plan_hash": "39446c1bb38b0655b2261ec21d6460817fdb761a5b0b3ecf8ce780ad15e5b6e5",
+      "plan": "onsite_110_100.npy",
+      "new_sites": 0,
+      "expansions": 62,
+      "access_used": 152,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 110,
+      "access_percent": 75,
+      "projection": {
+        "screen_rows": 58,
+        "seconds": 0.0008875000021362212,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.08064079999894602,
+      "nodes": 1.0,
+      "bound": 352.0,
+      "status": "optimal",
+      "cost": 352,
+      "origin": "optimizer",
+      "seconds": 0.2154119000006176,
+      "pool_size": 58,
+      "plan_hash": "39446c1bb38b0655b2261ec21d6460817fdb761a5b0b3ecf8ce780ad15e5b6e5",
+      "plan": "onsite_110_75.npy",
+      "new_sites": 0,
+      "expansions": 62,
+      "access_used": 152,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 110,
+      "access_percent": 50,
+      "projection": {
+        "screen_rows": 58,
+        "seconds": 0.0009495000012975652,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.13744340000266675,
+      "nodes": 1.0,
+      "bound": 352.0,
+      "status": "optimal",
+      "cost": 352,
+      "origin": "optimizer",
+      "seconds": 0.2516372999998566,
+      "pool_size": 58,
+      "plan_hash": "39446c1bb38b0655b2261ec21d6460817fdb761a5b0b3ecf8ce780ad15e5b6e5",
+      "plan": "onsite_110_50.npy",
+      "new_sites": 0,
+      "expansions": 62,
+      "access_used": 152,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 115,
+      "access_percent": 200,
+      "projection": {
+        "screen_rows": 78,
+        "seconds": 0.011183300000993768,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 116,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 4,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 6
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.01252329999988433,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 115,
+      "access_percent": 175,
+      "projection": {
+        "screen_rows": 78,
+        "seconds": 0.0005135999999765772,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 116,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 4,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 6
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0017005000008794013,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 115,
+      "access_percent": 150,
+      "projection": {
+        "screen_rows": 78,
+        "seconds": 0.0005399000001489185,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 116,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 4,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 6
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0015959999982442241,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 115,
+      "access_percent": 125,
+      "projection": {
+        "screen_rows": 78,
+        "seconds": 0.000476399996841792,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 116,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 4,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 6
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0024349999985133763,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 115,
+      "access_percent": 100,
+      "projection": {
+        "screen_rows": 78,
+        "seconds": 0.00036689999978989363,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 116,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 4,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 6
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0014507999985653441,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 115,
+      "access_percent": 75,
+      "projection": {
+        "screen_rows": 78,
+        "seconds": 0.00042639999810489826,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 116,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 4,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 6
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.001678399999946123,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 115,
+      "access_percent": 50,
+      "projection": {
+        "screen_rows": 78,
+        "seconds": 0.0003065000018978026,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 116,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 4,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 6
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.001322000000072876,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 120,
+      "access_percent": 200,
+      "projection": {
+        "screen_rows": 86,
+        "seconds": 0.009380799998325529,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 121,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 9,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 10
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.010593699997116346,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 120,
+      "access_percent": 175,
+      "projection": {
+        "screen_rows": 86,
+        "seconds": 0.0003322000011394266,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 121,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 9,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 10
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0014897000000928529,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 120,
+      "access_percent": 150,
+      "projection": {
+        "screen_rows": 86,
+        "seconds": 0.00043059999734396115,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 121,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 9,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 10
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0015113000008568633,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 120,
+      "access_percent": 125,
+      "projection": {
+        "screen_rows": 86,
+        "seconds": 0.0004034000012325123,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 121,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 9,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 10
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0014926000003470108,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 120,
+      "access_percent": 100,
+      "projection": {
+        "screen_rows": 86,
+        "seconds": 0.0005221999999776017,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 121,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 9,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 10
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0022108999983174726,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 120,
+      "access_percent": 75,
+      "projection": {
+        "screen_rows": 86,
+        "seconds": 0.00031650000164518133,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 121,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 9,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 10
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.00136920000295504,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 120,
+      "access_percent": 50,
+      "projection": {
+        "screen_rows": 86,
+        "seconds": 0.00035769999885815196,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 121,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 9,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 10
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.002550999997765757,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 125,
+      "access_percent": 200,
+      "projection": {
+        "screen_rows": 102,
+        "seconds": 0.009923199999320786,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 126,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 14,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 16
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.011512499997479608,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 125,
+      "access_percent": 175,
+      "projection": {
+        "screen_rows": 102,
+        "seconds": 0.000623800002358621,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 126,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 14,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 16
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0021564999988186173,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 125,
+      "access_percent": 150,
+      "projection": {
+        "screen_rows": 102,
+        "seconds": 0.0006668999994872138,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 126,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 14,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 16
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0028039000026183203,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 125,
+      "access_percent": 125,
+      "projection": {
+        "screen_rows": 102,
+        "seconds": 0.0006546000004163943,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 126,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 14,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 16
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0022776999976485968,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 125,
+      "access_percent": 100,
+      "projection": {
+        "screen_rows": 102,
+        "seconds": 0.000712499997462146,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 126,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 14,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 16
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0026848999987123534,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 125,
+      "access_percent": 75,
+      "projection": {
+        "screen_rows": 102,
+        "seconds": 0.0006490999985544477,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 126,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 14,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 16
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0025544999989506323,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 125,
+      "access_percent": 50,
+      "projection": {
+        "screen_rows": 102,
+        "seconds": 0.0006511999999929685,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 126,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 14,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 16
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.002310100000613602,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 130,
+      "access_percent": 200,
+      "projection": {
+        "screen_rows": 115,
+        "seconds": 0.00910930000100052,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 131,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 19,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 23
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.01111269999819342,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 130,
+      "access_percent": 175,
+      "projection": {
+        "screen_rows": 115,
+        "seconds": 0.0004622000014933292,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 131,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 19,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 23
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0026332999987062067,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 130,
+      "access_percent": 150,
+      "projection": {
+        "screen_rows": 115,
+        "seconds": 0.0007035999988147523,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 131,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 19,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 23
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.002803799998218892,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 130,
+      "access_percent": 125,
+      "projection": {
+        "screen_rows": 115,
+        "seconds": 0.0005903999990550801,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 131,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 19,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 23
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0026859999998123385,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 130,
+      "access_percent": 100,
+      "projection": {
+        "screen_rows": 115,
+        "seconds": 0.0007230000010167714,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 131,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 19,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 23
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0027174999995622784,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 130,
+      "access_percent": 75,
+      "projection": {
+        "screen_rows": 115,
+        "seconds": 0.0007220000006782357,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 131,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 19,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 23
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0028066000013495795,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 130,
+      "access_percent": 50,
+      "projection": {
+        "screen_rows": 115,
+        "seconds": 0.0006919000006746501,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 131,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 19,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 23
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0027030000019294675,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 135,
+      "access_percent": 200,
+      "projection": {
+        "screen_rows": 123,
+        "seconds": 0.01163530000121682,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 136,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 24,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 34
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.013412399999651825,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 135,
+      "access_percent": 175,
+      "projection": {
+        "screen_rows": 123,
+        "seconds": 0.0005691000005754177,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 136,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 24,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 34
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0020402000009198673,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 135,
+      "access_percent": 150,
+      "projection": {
+        "screen_rows": 123,
+        "seconds": 0.0008232000000134576,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 136,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 24,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 34
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.002600499999971362,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 135,
+      "access_percent": 125,
+      "projection": {
+        "screen_rows": 123,
+        "seconds": 0.0009583999999449588,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 136,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 24,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 34
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0023572000027343165,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 135,
+      "access_percent": 100,
+      "projection": {
+        "screen_rows": 123,
+        "seconds": 0.0004667000030167401,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 136,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 24,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 34
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.002310100000613602,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 135,
+      "access_percent": 75,
+      "projection": {
+        "screen_rows": 123,
+        "seconds": 0.0008936999984143768,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 136,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 24,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 34
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0027701999970304314,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 135,
+      "access_percent": 50,
+      "projection": {
+        "screen_rows": 123,
+        "seconds": 0.0004760999981954228,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 136,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 24,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 35
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0021354000018618535,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 140,
+      "access_percent": 200,
+      "projection": {
+        "screen_rows": 131,
+        "seconds": 0.012716199998976663,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 141,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 29,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 41
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.014919100001861807,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 140,
+      "access_percent": 175,
+      "projection": {
+        "screen_rows": 131,
+        "seconds": 0.0009358999996038619,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 141,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 29,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 41
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0038753000008000527,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 140,
+      "access_percent": 150,
+      "projection": {
+        "screen_rows": 131,
+        "seconds": 0.0008716000011190772,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 141,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 29,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 41
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0030573999974876642,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 140,
+      "access_percent": 125,
+      "projection": {
+        "screen_rows": 131,
+        "seconds": 0.0015013000011094846,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 141,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 29,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 41
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0032580999977653846,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 140,
+      "access_percent": 100,
+      "projection": {
+        "screen_rows": 131,
+        "seconds": 0.0008202999997592997,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 141,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 29,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 41
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.00286469999991823,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 140,
+      "access_percent": 75,
+      "projection": {
+        "screen_rows": 131,
+        "seconds": 0.0005458000014186837,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 141,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 29,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 41
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.002277199997479329,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 140,
+      "access_percent": 50,
+      "projection": {
+        "screen_rows": 131,
+        "seconds": 0.0006557000015163794,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 141,
+          "upper": 112,
+          "free_access_upper": 112,
+          "deficit": 29,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 42
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0020867999992333353,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 145,
+      "access_percent": 200,
+      "projection": {
+        "screen_rows": 140,
+        "seconds": 0.008824499996990198,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 370,
+          "upper": 334,
+          "free_access_upper": 334,
+          "deficit": 36,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 51
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.009873499999230262,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 145,
+      "access_percent": 175,
+      "projection": {
+        "screen_rows": 140,
+        "seconds": 0.0008556000029784627,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 370,
+          "upper": 334,
+          "free_access_upper": 334,
+          "deficit": 36,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 51
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.001915799999551382,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 145,
+      "access_percent": 150,
+      "projection": {
+        "screen_rows": 140,
+        "seconds": 0.0012706999987130985,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 370,
+          "upper": 334,
+          "free_access_upper": 334,
+          "deficit": 36,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 51
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.003595000001951121,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 145,
+      "access_percent": 125,
+      "projection": {
+        "screen_rows": 140,
+        "seconds": 0.0007089999999152496,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 370,
+          "upper": 334,
+          "free_access_upper": 334,
+          "deficit": 36,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 51
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.001984200000151759,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 145,
+      "access_percent": 100,
+      "projection": {
+        "screen_rows": 140,
+        "seconds": 0.0005339000017556828,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 370,
+          "upper": 334,
+          "free_access_upper": 334,
+          "deficit": 36,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 51
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0019021000007342082,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 145,
+      "access_percent": 75,
+      "projection": {
+        "screen_rows": 140,
+        "seconds": 0.0006582999994861893,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 370,
+          "upper": 334,
+          "free_access_upper": 334,
+          "deficit": 36,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 51
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.001657399996474851,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 145,
+      "access_percent": 50,
+      "projection": {
+        "screen_rows": 140,
+        "seconds": 0.0005495000004884787,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 370,
+          "upper": 334,
+          "free_access_upper": 334,
+          "deficit": 36,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 53
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0014855999979772605,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 150,
+      "access_percent": 200,
+      "projection": {
+        "screen_rows": 147,
+        "seconds": 0.008338100000401028,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 383,
+          "upper": 334,
+          "free_access_upper": 334,
+          "deficit": 49,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 61
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.009288700002798578,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 150,
+      "access_percent": 175,
+      "projection": {
+        "screen_rows": 147,
+        "seconds": 0.0005897000010008924,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 383,
+          "upper": 334,
+          "free_access_upper": 334,
+          "deficit": 49,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 61
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.001872900000307709,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 150,
+      "access_percent": 150,
+      "projection": {
+        "screen_rows": 147,
+        "seconds": 0.0008764000012888573,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 383,
+          "upper": 334,
+          "free_access_upper": 334,
+          "deficit": 49,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 61
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.00210499999957392,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 150,
+      "access_percent": 125,
+      "projection": {
+        "screen_rows": 147,
+        "seconds": 0.00054430000091088,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 383,
+          "upper": 334,
+          "free_access_upper": 334,
+          "deficit": 49,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 61
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.00167919999876176,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 150,
+      "access_percent": 100,
+      "projection": {
+        "screen_rows": 147,
+        "seconds": 0.0009018999990075827,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 383,
+          "upper": 334,
+          "free_access_upper": 334,
+          "deficit": 49,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 61
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0026343999998061918,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 150,
+      "access_percent": 75,
+      "projection": {
+        "screen_rows": 147,
+        "seconds": 0.00097749999986263,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 383,
+          "upper": 334,
+          "free_access_upper": 334,
+          "deficit": 49,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 62
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0025963999978557695,
+      "pool_size": 58
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 150,
+      "access_percent": 50,
+      "projection": {
+        "screen_rows": 147,
+        "seconds": 0.0005418000000645407,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 383,
+          "upper": 334,
+          "free_access_upper": 334,
+          "deficit": 49,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 63
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0015342000006057788,
+      "pool_size": 58
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 100,
+      "access_percent": 200,
+      "projection": {
+        "screen_rows": 0,
+        "seconds": 0.011484899998322362,
+        "proof": null,
+        "cuts": []
+      },
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_certificate",
+      "seconds": 15.516206299998885,
+      "pool_size": 0,
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "plan": "joint_100_200.npy",
+      "new_sites": 0,
+      "expansions": 0,
+      "access_used": 0,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 100,
+      "access_percent": 175,
+      "projection": {
+        "screen_rows": 0,
+        "seconds": 0.0002282999994349666,
+        "proof": null,
+        "cuts": []
+      },
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_certificate",
+      "seconds": 0.012033999999403022,
+      "pool_size": 0,
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "plan": "joint_100_175.npy",
+      "new_sites": 0,
+      "expansions": 0,
+      "access_used": 0,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 100,
+      "access_percent": 150,
+      "projection": {
+        "screen_rows": 0,
+        "seconds": 0.0002759000017249491,
+        "proof": null,
+        "cuts": []
+      },
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_certificate",
+      "seconds": 0.017041099999914877,
+      "pool_size": 0,
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "plan": "joint_100_150.npy",
+      "new_sites": 0,
+      "expansions": 0,
+      "access_used": 0,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 100,
+      "access_percent": 125,
+      "projection": {
+        "screen_rows": 0,
+        "seconds": 0.00019869999960064888,
+        "proof": null,
+        "cuts": []
+      },
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_certificate",
+      "seconds": 0.012767700001859339,
+      "pool_size": 0,
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "plan": "joint_100_125.npy",
+      "new_sites": 0,
+      "expansions": 0,
+      "access_used": 0,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 100,
+      "access_percent": 100,
+      "projection": {
+        "screen_rows": 0,
+        "seconds": 0.0003720999993674923,
+        "proof": null,
+        "cuts": []
+      },
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_certificate",
+      "seconds": 0.014065600000321865,
+      "pool_size": 0,
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "plan": "joint_100_100.npy",
+      "new_sites": 0,
+      "expansions": 0,
+      "access_used": 0,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 100,
+      "access_percent": 75,
+      "projection": {
+        "screen_rows": 0,
+        "seconds": 0.0003532999980961904,
+        "proof": null,
+        "cuts": []
+      },
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_certificate",
+      "seconds": 0.011452700000518234,
+      "pool_size": 0,
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "plan": "joint_100_75.npy",
+      "new_sites": 0,
+      "expansions": 0,
+      "access_used": 0,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 100,
+      "access_percent": 50,
+      "projection": {
+        "screen_rows": 0,
+        "seconds": 0.0001405000002705492,
+        "proof": null,
+        "cuts": []
+      },
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_certificate",
+      "seconds": 0.008229200000641868,
+      "pool_size": 0,
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "plan": "joint_100_50.npy",
+      "new_sites": 0,
+      "expansions": 0,
+      "access_used": 0,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 105,
+      "access_percent": 200,
+      "projection": {
+        "screen_rows": 46,
+        "seconds": 0.0078414999989036,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 23.71330930000113,
+      "nodes": 1.0,
+      "bound": 266.0,
+      "status": "optimal",
+      "cost": 266,
+      "origin": "optimizer",
+      "seconds": 27.435872600002767,
+      "pool_size": 52,
+      "plan_hash": "3751054f33879949f2203853ff5ac4d5ec11c29a662932d8fac657b575156603",
+      "plan": "joint_105_200.npy",
+      "new_sites": 0,
+      "expansions": 52,
+      "access_used": 108,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 105,
+      "access_percent": 175,
+      "projection": {
+        "screen_rows": 52,
+        "seconds": 0.0015582999985781498,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.14915370000016992,
+      "nodes": 1.0,
+      "bound": 266.0,
+      "status": "optimal",
+      "cost": 266,
+      "origin": "optimizer",
+      "seconds": 0.2932653999996546,
+      "pool_size": 52,
+      "plan_hash": "3751054f33879949f2203853ff5ac4d5ec11c29a662932d8fac657b575156603",
+      "plan": "joint_105_175.npy",
+      "new_sites": 0,
+      "expansions": 52,
+      "access_used": 108,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 105,
+      "access_percent": 150,
+      "projection": {
+        "screen_rows": 52,
+        "seconds": 0.0011037000003852881,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.16157879999809666,
+      "nodes": 1.0,
+      "bound": 266.0,
+      "status": "optimal",
+      "cost": 266,
+      "origin": "optimizer",
+      "seconds": 0.30434539999987464,
+      "pool_size": 52,
+      "plan_hash": "3751054f33879949f2203853ff5ac4d5ec11c29a662932d8fac657b575156603",
+      "plan": "joint_105_150.npy",
+      "new_sites": 0,
+      "expansions": 52,
+      "access_used": 108,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 105,
+      "access_percent": 125,
+      "projection": {
+        "screen_rows": 52,
+        "seconds": 0.0014860999981465284,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.15999220000230707,
+      "nodes": 1.0,
+      "bound": 266.0,
+      "status": "optimal",
+      "cost": 266,
+      "origin": "optimizer",
+      "seconds": 0.3075132999983907,
+      "pool_size": 52,
+      "plan_hash": "3751054f33879949f2203853ff5ac4d5ec11c29a662932d8fac657b575156603",
+      "plan": "joint_105_125.npy",
+      "new_sites": 0,
+      "expansions": 52,
+      "access_used": 108,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 105,
+      "access_percent": 100,
+      "projection": {
+        "screen_rows": 52,
+        "seconds": 0.0011782000001403503,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.18735899999956018,
+      "nodes": 1.0,
+      "bound": 266.0,
+      "status": "optimal",
+      "cost": 266,
+      "origin": "optimizer",
+      "seconds": 0.3183370000006107,
+      "pool_size": 52,
+      "plan_hash": "3751054f33879949f2203853ff5ac4d5ec11c29a662932d8fac657b575156603",
+      "plan": "joint_105_100.npy",
+      "new_sites": 0,
+      "expansions": 52,
+      "access_used": 108,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 105,
+      "access_percent": 75,
+      "projection": {
+        "screen_rows": 52,
+        "seconds": 0.001437800001440337,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.1866943999993964,
+      "nodes": 1.0,
+      "bound": 266.0,
+      "status": "optimal",
+      "cost": 266,
+      "origin": "optimizer",
+      "seconds": 0.33297700000184705,
+      "pool_size": 52,
+      "plan_hash": "3751054f33879949f2203853ff5ac4d5ec11c29a662932d8fac657b575156603",
+      "plan": "joint_105_75.npy",
+      "new_sites": 0,
+      "expansions": 52,
+      "access_used": 108,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 105,
+      "access_percent": 50,
+      "projection": {
+        "screen_rows": 52,
+        "seconds": 0.0013376999995671213,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.185585599996557,
+      "nodes": 1.0,
+      "bound": 266.0,
+      "status": "optimal",
+      "cost": 266,
+      "origin": "optimizer",
+      "seconds": 0.3210503999980574,
+      "pool_size": 52,
+      "plan_hash": "3751054f33879949f2203853ff5ac4d5ec11c29a662932d8fac657b575156603",
+      "plan": "joint_105_50.npy",
+      "new_sites": 0,
+      "expansions": 52,
+      "access_used": 108,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 110,
+      "access_percent": 200,
+      "projection": {
+        "screen_rows": 57,
+        "seconds": 0.010856599998078309,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 31.19703329999902,
+      "nodes": 1.0,
+      "bound": 352.0,
+      "status": "optimal",
+      "cost": 352,
+      "origin": "optimizer",
+      "seconds": 34.02800239999851,
+      "pool_size": 58,
+      "plan_hash": "85cac9bdd7e4e65070002733501ac9bc716870bc81dfecb52548c5a42422fdd6",
+      "plan": "joint_110_200.npy",
+      "new_sites": 0,
+      "expansions": 62,
+      "access_used": 152,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 110,
+      "access_percent": 175,
+      "projection": {
+        "screen_rows": 58,
+        "seconds": 0.0021537000029638875,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.21600889999899664,
+      "nodes": 1.0,
+      "bound": 352.0,
+      "status": "optimal",
+      "cost": 352,
+      "origin": "optimizer",
+      "seconds": 0.3461008000012953,
+      "pool_size": 58,
+      "plan_hash": "85cac9bdd7e4e65070002733501ac9bc716870bc81dfecb52548c5a42422fdd6",
+      "plan": "joint_110_175.npy",
+      "new_sites": 0,
+      "expansions": 62,
+      "access_used": 152,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 110,
+      "access_percent": 150,
+      "projection": {
+        "screen_rows": 58,
+        "seconds": 0.0013650000000779983,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.21471110000129556,
+      "nodes": 1.0,
+      "bound": 352.0,
+      "status": "optimal",
+      "cost": 352,
+      "origin": "optimizer",
+      "seconds": 0.3564549000002444,
+      "pool_size": 58,
+      "plan_hash": "85cac9bdd7e4e65070002733501ac9bc716870bc81dfecb52548c5a42422fdd6",
+      "plan": "joint_110_150.npy",
+      "new_sites": 0,
+      "expansions": 62,
+      "access_used": 152,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 110,
+      "access_percent": 125,
+      "projection": {
+        "screen_rows": 58,
+        "seconds": 0.0017903999978443608,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.22756389999995008,
+      "nodes": 1.0,
+      "bound": 352.0,
+      "status": "optimal",
+      "cost": 352,
+      "origin": "optimizer",
+      "seconds": 0.357431299999007,
+      "pool_size": 58,
+      "plan_hash": "85cac9bdd7e4e65070002733501ac9bc716870bc81dfecb52548c5a42422fdd6",
+      "plan": "joint_110_125.npy",
+      "new_sites": 0,
+      "expansions": 62,
+      "access_used": 152,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 110,
+      "access_percent": 100,
+      "projection": {
+        "screen_rows": 58,
+        "seconds": 0.0014296999979706015,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.27830720000201836,
+      "nodes": 1.0,
+      "bound": 352.0,
+      "status": "optimal",
+      "cost": 352,
+      "origin": "optimizer",
+      "seconds": 0.42607670000143116,
+      "pool_size": 58,
+      "plan_hash": "85cac9bdd7e4e65070002733501ac9bc716870bc81dfecb52548c5a42422fdd6",
+      "plan": "joint_110_100.npy",
+      "new_sites": 0,
+      "expansions": 62,
+      "access_used": 152,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 110,
+      "access_percent": 75,
+      "projection": {
+        "screen_rows": 58,
+        "seconds": 0.0005988999982946552,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.28191549999974086,
+      "nodes": 1.0,
+      "bound": 352.0,
+      "status": "optimal",
+      "cost": 352,
+      "origin": "optimizer",
+      "seconds": 0.42227189999903203,
+      "pool_size": 58,
+      "plan_hash": "85cac9bdd7e4e65070002733501ac9bc716870bc81dfecb52548c5a42422fdd6",
+      "plan": "joint_110_75.npy",
+      "new_sites": 0,
+      "expansions": 62,
+      "access_used": 152,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 110,
+      "access_percent": 50,
+      "projection": {
+        "screen_rows": 58,
+        "seconds": 0.0012319999987084884,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.3109327999991365,
+      "nodes": 1.0,
+      "bound": 352.0,
+      "status": "optimal",
+      "cost": 352,
+      "origin": "optimizer",
+      "seconds": 0.43820680000135326,
+      "pool_size": 58,
+      "plan_hash": "85cac9bdd7e4e65070002733501ac9bc716870bc81dfecb52548c5a42422fdd6",
+      "plan": "joint_110_50.npy",
+      "new_sites": 0,
+      "expansions": 62,
+      "access_used": 152,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 115,
+      "access_percent": 200,
+      "projection": {
+        "screen_rows": 78,
+        "seconds": 0.012284799999179086,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 23.579847399996652,
+      "nodes": 1.0,
+      "bound": 632.0,
+      "status": "optimal",
+      "cost": 632,
+      "origin": "optimizer",
+      "seconds": 26.472951400002785,
+      "pool_size": 91,
+      "plan_hash": "785f0fd97ea03a25361e6484c139307a45c3cb456d18824e8f3f5fa1dc718419",
+      "plan": "joint_115_200.npy",
+      "new_sites": 6,
+      "expansions": 94,
+      "access_used": 268,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 115,
+      "access_percent": 175,
+      "projection": {
+        "screen_rows": 91,
+        "seconds": 0.0022466999980679248,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.2624625999997079,
+      "nodes": 1.0,
+      "bound": 632.0,
+      "status": "optimal",
+      "cost": 632,
+      "origin": "optimizer",
+      "seconds": 0.4087275000019872,
+      "pool_size": 91,
+      "plan_hash": "785f0fd97ea03a25361e6484c139307a45c3cb456d18824e8f3f5fa1dc718419",
+      "plan": "joint_115_175.npy",
+      "new_sites": 6,
+      "expansions": 94,
+      "access_used": 268,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 115,
+      "access_percent": 150,
+      "projection": {
+        "screen_rows": 91,
+        "seconds": 0.0015034000025480054,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.29090720000021975,
+      "nodes": 1.0,
+      "bound": 632.0,
+      "status": "optimal",
+      "cost": 632,
+      "origin": "optimizer",
+      "seconds": 0.4374151999982132,
+      "pool_size": 91,
+      "plan_hash": "785f0fd97ea03a25361e6484c139307a45c3cb456d18824e8f3f5fa1dc718419",
+      "plan": "joint_115_150.npy",
+      "new_sites": 6,
+      "expansions": 94,
+      "access_used": 268,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 115,
+      "access_percent": 125,
+      "projection": {
+        "screen_rows": 91,
+        "seconds": 0.0014139000013528857,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.2751685999974143,
+      "nodes": 1.0,
+      "bound": 632.0,
+      "status": "optimal",
+      "cost": 632,
+      "origin": "optimizer",
+      "seconds": 0.42332010000245646,
+      "pool_size": 91,
+      "plan_hash": "785f0fd97ea03a25361e6484c139307a45c3cb456d18824e8f3f5fa1dc718419",
+      "plan": "joint_115_125.npy",
+      "new_sites": 6,
+      "expansions": 94,
+      "access_used": 268,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 115,
+      "access_percent": 100,
+      "projection": {
+        "screen_rows": 91,
+        "seconds": 0.00170810000054189,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.3022101999995357,
+      "nodes": 1.0,
+      "bound": 632.0,
+      "status": "optimal",
+      "cost": 632,
+      "origin": "optimizer",
+      "seconds": 0.45209620000241557,
+      "pool_size": 91,
+      "plan_hash": "785f0fd97ea03a25361e6484c139307a45c3cb456d18824e8f3f5fa1dc718419",
+      "plan": "joint_115_100.npy",
+      "new_sites": 6,
+      "expansions": 94,
+      "access_used": 268,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 115,
+      "access_percent": 75,
+      "projection": {
+        "screen_rows": 91,
+        "seconds": 0.0017116999988502357,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.3483723000026657,
+      "nodes": 1.0,
+      "bound": 632.0,
+      "status": "optimal",
+      "cost": 632,
+      "origin": "optimizer",
+      "seconds": 0.5236482000000251,
+      "pool_size": 91,
+      "plan_hash": "785f0fd97ea03a25361e6484c139307a45c3cb456d18824e8f3f5fa1dc718419",
+      "plan": "joint_115_75.npy",
+      "new_sites": 6,
+      "expansions": 94,
+      "access_used": 268,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 115,
+      "access_percent": 50,
+      "projection": {
+        "screen_rows": 91,
+        "seconds": 0.0019310999996378087,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.35200519999852986,
+      "nodes": 1.0,
+      "bound": 632.0,
+      "status": "optimal",
+      "cost": 632,
+      "origin": "optimizer",
+      "seconds": 0.5003840000026685,
+      "pool_size": 91,
+      "plan_hash": "785f0fd97ea03a25361e6484c139307a45c3cb456d18824e8f3f5fa1dc718419",
+      "plan": "joint_115_50.npy",
+      "new_sites": 6,
+      "expansions": 94,
+      "access_used": 268,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 120,
+      "access_percent": 200,
+      "projection": {
+        "screen_rows": 99,
+        "seconds": 0.015586699999403208,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 43.331505999998626,
+      "nodes": 1.0,
+      "bound": 876.0,
+      "status": "optimal",
+      "cost": 876,
+      "origin": "optimizer",
+      "seconds": 46.25548449999769,
+      "pool_size": 103,
+      "plan_hash": "e04a230d33fc8b9762b52b2492f9160e33bc04c90d20b7c4519c80e3cc52cc98",
+      "plan": "joint_120_200.npy",
+      "new_sites": 11,
+      "expansions": 108,
+      "access_used": 378,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 120,
+      "access_percent": 175,
+      "projection": {
+        "screen_rows": 103,
+        "seconds": 0.0020368000004964415,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.278335099999822,
+      "nodes": 1.0,
+      "bound": 876.0,
+      "status": "optimal",
+      "cost": 876,
+      "origin": "optimizer",
+      "seconds": 0.4276733000006061,
+      "pool_size": 103,
+      "plan_hash": "e04a230d33fc8b9762b52b2492f9160e33bc04c90d20b7c4519c80e3cc52cc98",
+      "plan": "joint_120_175.npy",
+      "new_sites": 11,
+      "expansions": 108,
+      "access_used": 378,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 120,
+      "access_percent": 150,
+      "projection": {
+        "screen_rows": 103,
+        "seconds": 0.001721299999189796,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.2747672000004968,
+      "nodes": 1.0,
+      "bound": 876.0,
+      "status": "optimal",
+      "cost": 876,
+      "origin": "optimizer",
+      "seconds": 0.4265283000022464,
+      "pool_size": 103,
+      "plan_hash": "e04a230d33fc8b9762b52b2492f9160e33bc04c90d20b7c4519c80e3cc52cc98",
+      "plan": "joint_120_150.npy",
+      "new_sites": 11,
+      "expansions": 108,
+      "access_used": 378,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 120,
+      "access_percent": 125,
+      "projection": {
+        "screen_rows": 103,
+        "seconds": 0.0014198999997461215,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.2839419000010821,
+      "nodes": 1.0,
+      "bound": 876.0,
+      "status": "optimal",
+      "cost": 876,
+      "origin": "optimizer",
+      "seconds": 0.4138009999987844,
+      "pool_size": 103,
+      "plan_hash": "e04a230d33fc8b9762b52b2492f9160e33bc04c90d20b7c4519c80e3cc52cc98",
+      "plan": "joint_120_125.npy",
+      "new_sites": 11,
+      "expansions": 108,
+      "access_used": 378,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 120,
+      "access_percent": 100,
+      "projection": {
+        "screen_rows": 103,
+        "seconds": 0.0020659000001614913,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.31129940000028,
+      "nodes": 1.0,
+      "bound": 876.0,
+      "status": "optimal",
+      "cost": 876,
+      "origin": "optimizer",
+      "seconds": 0.46472949999952107,
+      "pool_size": 103,
+      "plan_hash": "e04a230d33fc8b9762b52b2492f9160e33bc04c90d20b7c4519c80e3cc52cc98",
+      "plan": "joint_120_100.npy",
+      "new_sites": 11,
+      "expansions": 108,
+      "access_used": 378,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 120,
+      "access_percent": 75,
+      "projection": {
+        "screen_rows": 103,
+        "seconds": 0.0019955000025220215,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.3645878999996057,
+      "nodes": 1.0,
+      "bound": 876.0,
+      "status": "optimal",
+      "cost": 876,
+      "origin": "optimizer",
+      "seconds": 0.5158746000015526,
+      "pool_size": 103,
+      "plan_hash": "e04a230d33fc8b9762b52b2492f9160e33bc04c90d20b7c4519c80e3cc52cc98",
+      "plan": "joint_120_75.npy",
+      "new_sites": 11,
+      "expansions": 108,
+      "access_used": 378,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 120,
+      "access_percent": 50,
+      "projection": {
+        "screen_rows": 103,
+        "seconds": 0.001639199999772245,
+        "proof": null,
+        "cuts": []
+      },
+      "optimizer_seconds": 0.29111940000075265,
+      "nodes": 1.0,
+      "bound": 876.0,
+      "status": "optimal",
+      "cost": 876,
+      "origin": "optimizer",
+      "seconds": 0.43973990000085905,
+      "pool_size": 103,
+      "plan_hash": "e04a230d33fc8b9762b52b2492f9160e33bc04c90d20b7c4519c80e3cc52cc98",
+      "plan": "joint_120_50.npy",
+      "new_sites": 11,
+      "expansions": 108,
+      "access_used": 378,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 125,
+      "access_percent": 200,
+      "projection": {
+        "screen_rows": 119,
+        "seconds": 0.01631919999999809,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            283
+          ],
+          "period": 55,
+          "demand": 82,
+          "upper": 80,
+          "free_access_upper": 80,
+          "deficit": 2,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 2
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.018490700000256766,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 125,
+      "access_percent": 175,
+      "projection": {
+        "screen_rows": 119,
+        "seconds": 0.0006395999989763368,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            283
+          ],
+          "period": 55,
+          "demand": 82,
+          "upper": 80,
+          "free_access_upper": 80,
+          "deficit": 2,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 2
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.002678700002434198,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 125,
+      "access_percent": 150,
+      "projection": {
+        "screen_rows": 119,
+        "seconds": 0.0008054999998421408,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            283
+          ],
+          "period": 55,
+          "demand": 82,
+          "upper": 80,
+          "free_access_upper": 80,
+          "deficit": 2,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 2
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0028418000001693144,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 125,
+      "access_percent": 125,
+      "projection": {
+        "screen_rows": 119,
+        "seconds": 0.0009417000001121778,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            283
+          ],
+          "period": 55,
+          "demand": 82,
+          "upper": 80,
+          "free_access_upper": 80,
+          "deficit": 2,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 2
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.003128100001049461,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 125,
+      "access_percent": 100,
+      "projection": {
+        "screen_rows": 119,
+        "seconds": 0.0009037000017997343,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            283
+          ],
+          "period": 55,
+          "demand": 82,
+          "upper": 80,
+          "free_access_upper": 80,
+          "deficit": 2,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 2
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.003267000000050757,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 125,
+      "access_percent": 75,
+      "projection": {
+        "screen_rows": 119,
+        "seconds": 0.001057800000126008,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            283
+          ],
+          "period": 55,
+          "demand": 82,
+          "upper": 80,
+          "free_access_upper": 80,
+          "deficit": 2,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 2
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.003978500000812346,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 125,
+      "access_percent": 50,
+      "projection": {
+        "screen_rows": 119,
+        "seconds": 0.0004970000009052455,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            283
+          ],
+          "period": 55,
+          "demand": 82,
+          "upper": 80,
+          "free_access_upper": 80,
+          "deficit": 2,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 3
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0021190999977989122,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 130,
+      "access_percent": 200,
+      "projection": {
+        "screen_rows": 132,
+        "seconds": 0.014498799999273615,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            283
+          ],
+          "period": 55,
+          "demand": 85,
+          "upper": 80,
+          "free_access_upper": 80,
+          "deficit": 5,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 5
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.016625899999780813,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 130,
+      "access_percent": 175,
+      "projection": {
+        "screen_rows": 132,
+        "seconds": 0.0009750999997777399,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            283
+          ],
+          "period": 55,
+          "demand": 85,
+          "upper": 80,
+          "free_access_upper": 80,
+          "deficit": 5,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 5
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.002583100002084393,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 130,
+      "access_percent": 150,
+      "projection": {
+        "screen_rows": 132,
+        "seconds": 0.0012475000003178138,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            283
+          ],
+          "period": 55,
+          "demand": 85,
+          "upper": 80,
+          "free_access_upper": 80,
+          "deficit": 5,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 5
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.003110900001047412,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 130,
+      "access_percent": 125,
+      "projection": {
+        "screen_rows": 132,
+        "seconds": 0.0010880000008910429,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            283
+          ],
+          "period": 55,
+          "demand": 85,
+          "upper": 80,
+          "free_access_upper": 80,
+          "deficit": 5,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 5
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.003674999999930151,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 130,
+      "access_percent": 100,
+      "projection": {
+        "screen_rows": 132,
+        "seconds": 0.0009372999993502162,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            283
+          ],
+          "period": 55,
+          "demand": 85,
+          "upper": 80,
+          "free_access_upper": 80,
+          "deficit": 5,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 5
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.003151699998852564,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 130,
+      "access_percent": 75,
+      "projection": {
+        "screen_rows": 132,
+        "seconds": 0.0010660000007192139,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            283
+          ],
+          "period": 55,
+          "demand": 85,
+          "upper": 80,
+          "free_access_upper": 80,
+          "deficit": 5,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 5
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.003371899998455774,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 130,
+      "access_percent": 50,
+      "projection": {
+        "screen_rows": 132,
+        "seconds": 0.0009280999984184746,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 131,
+          "upper": 124,
+          "free_access_upper": 128,
+          "deficit": 7,
+          "bottleneck": "menu_or_support",
+          "groups": [
+            {
+              "group": 244,
+              "legal_increment": 24,
+              "access": 24,
+              "no_access": 28
+            }
+          ],
+          "certificates_refuted": 9
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.003066599998419406,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 135,
+      "access_percent": 200,
+      "projection": {
+        "screen_rows": 140,
+        "seconds": 0.012880300000688294,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            283
+          ],
+          "period": 55,
+          "demand": 88,
+          "upper": 80,
+          "free_access_upper": 80,
+          "deficit": 8,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 7
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.016228199998295167,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 135,
+      "access_percent": 175,
+      "projection": {
+        "screen_rows": 140,
+        "seconds": 0.0010107999987667426,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            283
+          ],
+          "period": 55,
+          "demand": 88,
+          "upper": 80,
+          "free_access_upper": 80,
+          "deficit": 8,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 7
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.00323749999733991,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 135,
+      "access_percent": 150,
+      "projection": {
+        "screen_rows": 140,
+        "seconds": 0.0014708000016980805,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            283
+          ],
+          "period": 55,
+          "demand": 88,
+          "upper": 80,
+          "free_access_upper": 80,
+          "deficit": 8,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 7
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.004114200000913115,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 135,
+      "access_percent": 125,
+      "projection": {
+        "screen_rows": 140,
+        "seconds": 0.0009718000001157634,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            283
+          ],
+          "period": 55,
+          "demand": 88,
+          "upper": 80,
+          "free_access_upper": 80,
+          "deficit": 8,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 7
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0030960000003688037,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 135,
+      "access_percent": 100,
+      "projection": {
+        "screen_rows": 140,
+        "seconds": 0.0010748999993666075,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            283
+          ],
+          "period": 55,
+          "demand": 88,
+          "upper": 80,
+          "free_access_upper": 80,
+          "deficit": 8,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 7
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.003720299999258714,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 135,
+      "access_percent": 75,
+      "projection": {
+        "screen_rows": 140,
+        "seconds": 0.001034500000969274,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            283
+          ],
+          "period": 55,
+          "demand": 88,
+          "upper": 80,
+          "free_access_upper": 80,
+          "deficit": 8,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 7
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0029399000013654586,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 135,
+      "access_percent": 50,
+      "projection": {
+        "screen_rows": 140,
+        "seconds": 0.0009734999985084869,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 136,
+          "upper": 124,
+          "free_access_upper": 128,
+          "deficit": 12,
+          "bottleneck": "menu_or_support",
+          "groups": [
+            {
+              "group": 244,
+              "legal_increment": 24,
+              "access": 24,
+              "no_access": 28
+            }
+          ],
+          "certificates_refuted": 17
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0031061999980011024,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 140,
+      "access_percent": 200,
+      "projection": {
+        "screen_rows": 148,
+        "seconds": 0.013695199999347096,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 141,
+          "upper": 128,
+          "free_access_upper": 128,
+          "deficit": 13,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 11
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.016956900002696784,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 140,
+      "access_percent": 175,
+      "projection": {
+        "screen_rows": 148,
+        "seconds": 0.001474599997891346,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 141,
+          "upper": 128,
+          "free_access_upper": 128,
+          "deficit": 13,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 11
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0056794999982230365,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 140,
+      "access_percent": 150,
+      "projection": {
+        "screen_rows": 148,
+        "seconds": 0.0012251000007381663,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 141,
+          "upper": 128,
+          "free_access_upper": 128,
+          "deficit": 13,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 11
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0027942999986407813,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 140,
+      "access_percent": 125,
+      "projection": {
+        "screen_rows": 148,
+        "seconds": 0.000563900000997819,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 141,
+          "upper": 128,
+          "free_access_upper": 128,
+          "deficit": 13,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 11
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.00340900000082911,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 140,
+      "access_percent": 100,
+      "projection": {
+        "screen_rows": 148,
+        "seconds": 0.0010612999976729043,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 141,
+          "upper": 128,
+          "free_access_upper": 128,
+          "deficit": 13,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 11
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0036201000002620276,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 140,
+      "access_percent": 75,
+      "projection": {
+        "screen_rows": 148,
+        "seconds": 0.0012698999998974614,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 141,
+          "upper": 128,
+          "free_access_upper": 128,
+          "deficit": 13,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 13
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0034526000017649494,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 140,
+      "access_percent": 50,
+      "projection": {
+        "screen_rows": 148,
+        "seconds": 0.0010676999991119374,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 141,
+          "upper": 124,
+          "free_access_upper": 128,
+          "deficit": 17,
+          "bottleneck": "menu_or_support",
+          "groups": [
+            {
+              "group": 244,
+              "legal_increment": 24,
+              "access": 24,
+              "no_access": 28
+            }
+          ],
+          "certificates_refuted": 25
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.003843599999527214,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 145,
+      "access_percent": 200,
+      "projection": {
+        "screen_rows": 157,
+        "seconds": 0.013902800001233118,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 370,
+          "upper": 350,
+          "free_access_upper": 350,
+          "deficit": 20,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 13
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.016727499998523854,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 145,
+      "access_percent": 175,
+      "projection": {
+        "screen_rows": 157,
+        "seconds": 0.0018024000019067898,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 370,
+          "upper": 350,
+          "free_access_upper": 350,
+          "deficit": 20,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 13
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.004011799999716459,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 145,
+      "access_percent": 150,
+      "projection": {
+        "screen_rows": 157,
+        "seconds": 0.0010922000001301058,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 370,
+          "upper": 350,
+          "free_access_upper": 350,
+          "deficit": 20,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 13
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0027979000005871058,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 145,
+      "access_percent": 125,
+      "projection": {
+        "screen_rows": 157,
+        "seconds": 0.0015932999995129649,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 370,
+          "upper": 350,
+          "free_access_upper": 350,
+          "deficit": 20,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 13
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.004924400000163587,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 145,
+      "access_percent": 100,
+      "projection": {
+        "screen_rows": 157,
+        "seconds": 0.0010835999964911025,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 370,
+          "upper": 350,
+          "free_access_upper": 350,
+          "deficit": 20,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 13
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.003880599997501122,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 145,
+      "access_percent": 75,
+      "projection": {
+        "screen_rows": 157,
+        "seconds": 0.001092000002245186,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 370,
+          "upper": 350,
+          "free_access_upper": 350,
+          "deficit": 20,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 17
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0029710999988310505,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 145,
+      "access_percent": 50,
+      "projection": {
+        "screen_rows": 157,
+        "seconds": 0.0012771000001521315,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            1100,
+            1101
+          ],
+          "period": 0,
+          "demand": 146,
+          "upper": 124,
+          "free_access_upper": 128,
+          "deficit": 22,
+          "bottleneck": "menu_or_support",
+          "groups": [
+            {
+              "group": 244,
+              "legal_increment": 24,
+              "access": 24,
+              "no_access": 28
+            }
+          ],
+          "certificates_refuted": 29
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.005373300002247561,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 150,
+      "access_percent": 200,
+      "projection": {
+        "screen_rows": 164,
+        "seconds": 0.01338209999812534,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 383,
+          "upper": 350,
+          "free_access_upper": 350,
+          "deficit": 33,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 15
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.01558139999906416,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 150,
+      "access_percent": 175,
+      "projection": {
+        "screen_rows": 164,
+        "seconds": 0.0013285000022733584,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 383,
+          "upper": 350,
+          "free_access_upper": 350,
+          "deficit": 33,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 15
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.004721799999970244,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 150,
+      "access_percent": 150,
+      "projection": {
+        "screen_rows": 164,
+        "seconds": 0.001087500000721775,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 383,
+          "upper": 350,
+          "free_access_upper": 350,
+          "deficit": 33,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 15
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0027718999990611337,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 150,
+      "access_percent": 125,
+      "projection": {
+        "screen_rows": 164,
+        "seconds": 0.0006270000012591481,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 383,
+          "upper": 350,
+          "free_access_upper": 350,
+          "deficit": 33,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 15
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0025229999992006924,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 150,
+      "access_percent": 100,
+      "projection": {
+        "screen_rows": 164,
+        "seconds": 0.0012024000025121495,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 383,
+          "upper": 350,
+          "free_access_upper": 350,
+          "deficit": 33,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 15
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.003248099998018006,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 150,
+      "access_percent": 75,
+      "projection": {
+        "screen_rows": 164,
+        "seconds": 0.0010036999992735218,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 383,
+          "upper": 350,
+          "free_access_upper": 350,
+          "deficit": 33,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 21
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.003358899997692788,
+      "pool_size": 103
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 150,
+      "access_percent": 50,
+      "projection": {
+        "screen_rows": 164,
+        "seconds": 0.0015356999974756036,
+        "proof": {
+          "kind": "spatial_policy_cut",
+          "cells": [
+            199
+          ],
+          "period": 223,
+          "demand": 383,
+          "upper": 350,
+          "free_access_upper": 350,
+          "deficit": 33,
+          "bottleneck": "menu_or_support",
+          "groups": [],
+          "certificates_refuted": 33
+        },
+        "cuts": []
+      },
+      "status": "infeasible",
+      "cost": null,
+      "origin": "projection_proof",
+      "seconds": 0.0037878000002820045,
+      "pool_size": 103
+    }
+  ],
+  "stats": {
+    "candidates": 277,
+    "optimizer_calls": 42,
+    "region_hits": 0,
+    "zero_points": 14,
+    "operating_oracle": {
+      "onsite": {
+        "native": {
+          "topology_seconds": 0.030839899998682085,
+          "contract_seconds": 6.100998899990373,
+          "requests": 115,
+          "profile_hits": 14567,
+          "profile_misses": 1229,
+          "flows": 38978,
+          "formula_calls": 1363,
+          "capacity_aggregations": 9633,
+          "original_local_rows": 107100,
+          "unique_local_rows": 38362,
+          "maximal_local_rows": 7159,
+          "certificate_seconds": 61.26726540000527,
+          "early_failures": 72
+        },
+        "reduced": {
+          "requests": 57520,
+          "flows": 38978,
+          "formula_calls": 0,
+          "exact_hits": 203,
+          "primal_hits": 18339,
+          "cache_seconds": 1.6439396998212032,
+          "aggregation_seconds": 1.032539300071221,
+          "graph_seconds": 4.8988621000899,
+          "flow_seconds": 37.73454960012532,
+          "cut_seconds": 14.396259000583086
+        },
+        "phases": {},
+        "formula_separations": 1363,
+        "profile_entry_hits": 0,
+        "row_queries": 0,
+        "retained_contracts": 7159,
+        "original_contracts": 107100
+      },
+      "joint": {
+        "native": {
+          "topology_seconds": 0.06772040000214474,
+          "contract_seconds": 16.147952399998758,
+          "requests": 203,
+          "profile_hits": 22458,
+          "profile_misses": 1925,
+          "flows": 74914,
+          "formula_calls": 2032,
+          "capacity_aggregations": 14572,
+          "original_local_rows": 107100,
+          "unique_local_rows": 38362,
+          "maximal_local_rows": 7159,
+          "certificate_seconds": 133.10456050001085,
+          "early_failures": 131
+        },
+        "reduced": {
+          "requests": 98118,
+          "flows": 74914,
+          "formula_calls": 0,
+          "exact_hits": 343,
+          "primal_hits": 22861,
+          "cache_seconds": 3.1438018008338986,
+          "aggregation_seconds": 2.3118193998707284,
+          "graph_seconds": 10.561750599346851,
+          "flow_seconds": 82.52853199954188,
+          "cut_seconds": 31.41122190052556
+        },
+        "phases": {},
+        "formula_separations": 2032,
+        "profile_entry_hits": 0,
+        "row_queries": 0,
+        "retained_contracts": 7159,
+        "original_contracts": 107100
+      }
+    },
+    "original_verified_plans": 7,
+    "original_verification_requests": {
+      "topology_seconds": 0.007000800000241725,
+      "requests": 3675,
+      "flows": 3675,
+      "exact_hits": 0,
+      "primal_hits": 0,
+      "graph_seconds": 1.1375949000830587,
+      "flow_seconds": 17.36306279996279,
+      "cut_seconds": 0.004847299758694135,
+      "cache_seconds": 0.1492607998479798
+    }
+  },
+  "elapsed": 256.14615330000015,
+  "prep_seconds": 0.12274370000159252,
+  "source_sha256": "690afdf4ee1635a461aa70ccb9d0180a4f818e84387baa4e6f6bc248047931a2",
+  "training_periods": 525,
+  "holdout_periods": 233,
+  "complete": true,
+  "unlimited_milp_continuation": false,
+  "batch_time_limit_seconds": 1500,
+  "projection_mode": "joint"
+}

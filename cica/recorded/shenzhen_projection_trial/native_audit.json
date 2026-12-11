@@ -1,0 +1,10 @@
+{
+  "seed": 51,
+  "cases": 330,
+  "elapsed": 0.1783898000003319,
+  "results": {
+    "infeasible": 263,
+    "feasible": 67
+  },
+  "method": "independent exhaustive product of all original menu choices"
+}

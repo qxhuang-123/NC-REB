@@ -1,0 +1,234 @@
+{
+  "pressure_boundaries": [
+    {
+      "policy": "onsite",
+      "access_percent": 100,
+      "feasible_growth_percent": 10.0,
+      "infeasible_growth_percent": 10.15,
+      "steps": [
+        {
+          "pressure_bp": 11250,
+          "status": "infeasible",
+          "bound": null,
+          "seconds": 1.5511911999999999,
+          "cuts": 2,
+          "mode": "full",
+          "policy": "onsite",
+          "rho": 1.0,
+          "demand_sha256": "0785486d312a741319b846c24a6129f9580a32322a8b5292957e8e73f8c90170"
+        },
+        {
+          "pressure_bp": 11125,
+          "status": "infeasible",
+          "bound": null,
+          "seconds": 24.2650975,
+          "cuts": 37,
+          "mode": "full",
+          "policy": "onsite",
+          "rho": 1.0,
+          "demand_sha256": "3e18d7cdd8de01b33ef6e3e5e93e39fd741149238da674367e1ed179e3180786"
+        },
+        {
+          "pressure_bp": 11062,
+          "status": "infeasible",
+          "bound": null,
+          "seconds": 27.893424,
+          "cuts": 32,
+          "mode": "full",
+          "policy": "onsite",
+          "rho": 1.0,
+          "demand_sha256": "684d063ef8b031fa165c4bee8f1d0331b769259a9d60800a4387e2beec857018"
+        },
+        {
+          "pressure_bp": 11031,
+          "status": "infeasible",
+          "bound": null,
+          "seconds": 27.610535100000007,
+          "cuts": 31,
+          "mode": "full",
+          "policy": "onsite",
+          "rho": 1.0,
+          "demand_sha256": "ab96e7cf5e537e83f27f49c13451266517a9158dd70c1ca33024e8ac1412a2e9"
+        },
+        {
+          "pressure_bp": 11015,
+          "status": "infeasible",
+          "bound": null,
+          "seconds": 25.285959599999998,
+          "cuts": 31,
+          "mode": "full",
+          "policy": "onsite",
+          "rho": 1.0,
+          "demand_sha256": "dd04a707c795a63e9acf6de08ad9058a222b0a1d8702b46dc6a1f268aa56582f"
+        }
+      ]
+    },
+    {
+      "policy": "joint",
+      "access_percent": 100,
+      "feasible_growth_percent": 22.96,
+      "infeasible_growth_percent": 23.12,
+      "steps": [
+        {
+          "pressure_bp": 12250,
+          "status": "optimal",
+          "bound": 1168.0,
+          "seconds": 7.783874400000002,
+          "cuts": 124,
+          "mode": "full",
+          "policy": "joint",
+          "rho": 1.0,
+          "cost": 1168.0,
+          "expansions": 137,
+          "new_sites": 17,
+          "plan_sha256": "9a8ec1aa8178e59c8078230bd955d7925bcd42279dc3c1d80627792469242ddb",
+          "demand_sha256": "e3e850eed67edf5dc5aeb9139116a83f3ac5a9ad80912b89fd19e33e991e3feb",
+          "plan_file": "boundary_joint_12250.npy"
+        },
+        {
+          "pressure_bp": 12375,
+          "status": "infeasible",
+          "bound": null,
+          "seconds": 4.168977299999995,
+          "cuts": 105,
+          "mode": "full",
+          "policy": "joint",
+          "rho": 1.0,
+          "demand_sha256": "b3a843c8cc57724706bb0ccace9ebb6e5f8a6420d9d2d9cb449baa86cc3f47ac"
+        },
+        {
+          "pressure_bp": 12312,
+          "status": "infeasible",
+          "bound": null,
+          "seconds": 4.01606670000001,
+          "cuts": 106,
+          "mode": "full",
+          "policy": "joint",
+          "rho": 1.0,
+          "demand_sha256": "3657cf86053d199fce8ee5ac76ed3e51be813b4da6384c3872b18500c85735a5"
+        },
+        {
+          "pressure_bp": 12281,
+          "status": "optimal",
+          "bound": 1191.0,
+          "seconds": 10.09531059999999,
+          "cuts": 125,
+          "mode": "full",
+          "policy": "joint",
+          "rho": 1.0,
+          "cost": 1191.0,
+          "expansions": 138,
+          "new_sites": 17,
+          "plan_sha256": "f0f3c9c13371e11b6e040d04dd6a016ba8092ad62c58e4b7191978121cbaaaeb",
+          "demand_sha256": "5e9fb0c5b4f27b6595e26fd02815786583a95fa26c962764e26e1c0ca37b650e",
+          "plan_file": "boundary_joint_12281.npy"
+        },
+        {
+          "pressure_bp": 12296,
+          "status": "optimal",
+          "bound": 1191.0,
+          "seconds": 9.552551300000005,
+          "cuts": 126,
+          "mode": "full",
+          "policy": "joint",
+          "rho": 1.0,
+          "cost": 1191.0,
+          "expansions": 138,
+          "new_sites": 17,
+          "plan_sha256": "e01c7a811a550637b78efe1d2b4f49d892bd28c35c88f3d8c0e419b67c6c32c8",
+          "demand_sha256": "1db3b9d878944dd112d130f0b13851cad5a2947f6b985e25ba93b11ee9989342",
+          "plan_file": "boundary_joint_12296.npy"
+        }
+      ]
+    }
+  ],
+  "access_boundary": {
+    "growth_percent": 20,
+    "infeasible_multiplier": 0.4921,
+    "feasible_multiplier": 0.5,
+    "steps": [
+      {
+        "access_bp": 5000,
+        "status": "optimal",
+        "bound": 876.0,
+        "seconds": 3.042369899999983,
+        "cuts": 104,
+        "mode": "full",
+        "policy": "joint",
+        "rho": 1.0,
+        "cost": 876.0,
+        "expansions": 108,
+        "new_sites": 11,
+        "plan_sha256": "3e5f72466a60455aff4fb1e33db160c8786a6d84cba3b8dcf9be387669dfbe05",
+        "demand_sha256": "8b7d590b690f9c5518c8165fc4f80abebf3ab7c8d21ec0adbb37ceae73f77597",
+        "plan_file": "access_boundary_5000.npy"
+      },
+      {
+        "access_bp": 2500,
+        "status": "infeasible",
+        "bound": null,
+        "seconds": 2.7966246999999953,
+        "cuts": 48,
+        "mode": "full",
+        "policy": "joint",
+        "rho": 1.0,
+        "demand_sha256": "8b7d590b690f9c5518c8165fc4f80abebf3ab7c8d21ec0adbb37ceae73f77597"
+      },
+      {
+        "access_bp": 3750,
+        "status": "infeasible",
+        "bound": null,
+        "seconds": 2.9691136000000142,
+        "cuts": 49,
+        "mode": "full",
+        "policy": "joint",
+        "rho": 1.0,
+        "demand_sha256": "8b7d590b690f9c5518c8165fc4f80abebf3ab7c8d21ec0adbb37ceae73f77597"
+      },
+      {
+        "access_bp": 4375,
+        "status": "infeasible",
+        "bound": null,
+        "seconds": 2.998681299999987,
+        "cuts": 48,
+        "mode": "full",
+        "policy": "joint",
+        "rho": 1.0,
+        "demand_sha256": "8b7d590b690f9c5518c8165fc4f80abebf3ab7c8d21ec0adbb37ceae73f77597"
+      },
+      {
+        "access_bp": 4687,
+        "status": "infeasible",
+        "bound": null,
+        "seconds": 2.3430884,
+        "cuts": 0,
+        "mode": "full",
+        "policy": "joint",
+        "rho": 1.0,
+        "demand_sha256": "8b7d590b690f9c5518c8165fc4f80abebf3ab7c8d21ec0adbb37ceae73f77597"
+      },
+      {
+        "access_bp": 4843,
+        "status": "infeasible",
+        "bound": null,
+        "seconds": 2.3292603,
+        "cuts": 0,
+        "mode": "full",
+        "policy": "joint",
+        "rho": 1.0,
+        "demand_sha256": "8b7d590b690f9c5518c8165fc4f80abebf3ab7c8d21ec0adbb37ceae73f77597"
+      },
+      {
+        "access_bp": 4921,
+        "status": "infeasible",
+        "bound": null,
+        "seconds": 2.3098801,
+        "cuts": 0,
+        "mode": "full",
+        "policy": "joint",
+        "rho": 1.0,
+        "demand_sha256": "8b7d590b690f9c5518c8165fc4f80abebf3ab7c8d21ec0adbb37ceae73f77597"
+      }
+    ]
+  }
+}

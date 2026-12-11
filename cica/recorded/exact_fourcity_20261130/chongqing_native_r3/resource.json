@@ -1,0 +1,13 @@
+{
+  "city": "chongqing",
+  "method": "native",
+  "replica": 3,
+  "returncode": 0,
+  "process_wall_seconds": 60.56311760000244,
+  "peak_rss_mib": 169.46484375,
+  "peak_private_mib": 150.328125,
+  "minimum_available_gib": 10.181732177734375,
+  "guard_stop": null,
+  "algorithm_budget_seconds": 120.0,
+  "private_memory_limit_gib": 6
+}

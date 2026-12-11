@@ -1,0 +1,19 @@
+{
+  "status": "infeasible",
+  "solver_status": 3,
+  "seconds": 29.70129569999972,
+  "bound": null,
+  "objective": null,
+  "gap": null,
+  "nodes": 1.0,
+  "tag": "search_joint_W1393_11_10",
+  "seeded_cuts": 301,
+  "separated_supports": [],
+  "mode": "full",
+  "capital_budget": 1393,
+  "proof": "infeasible_integer_master_with_valid_original_graph_cuts",
+  "lambda_endpoint": "11/10",
+  "right_contract": true,
+  "demand_sha256": "d9a87cb97571330301481885be74bb27ec3a75cbe429b3381d7ec611d51031a3",
+  "contract_periods": 526
+}

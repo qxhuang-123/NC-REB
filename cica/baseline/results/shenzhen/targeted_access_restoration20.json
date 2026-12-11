@@ -1,0 +1,50 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 23.852347899999586,
+  "bound": 8.0,
+  "objective": 8.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "targeted_access_restoration20",
+  "seeded_cuts": 114,
+  "separated_supports": [
+    [
+      93,
+      113,
+      114
+    ]
+  ],
+  "mode": "full",
+  "capital_budget": null,
+  "quota_increment_by_group": {
+    "108": 1,
+    "184": 1,
+    "212": 1,
+    "248": 1,
+    "313": 1,
+    "342": 1,
+    "354": 1,
+    "356": 1
+  },
+  "feasible_quota_total": 8,
+  "access_floor_multiplier": "4921/10000",
+  "historical_upper_multiplier": "1/2",
+  "objective_definition": "Minimum total additional integer units of access proxy, excluding capital",
+  "demand_sha256": "8b7d590b690f9c5518c8165fc4f80abebf3ab7c8d21ec0adbb37ceae73f77597",
+  "contract_periods": 525,
+  "plan": "targeted_access_restoration20.npy",
+  "plan_sha256": "5e7eba8dd93c20049eec6978940ab6e86cf94c08bae27b0c354675f3291934b5",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 525,
+    "legal_access": true,
+    "total_cost": 1020.0,
+    "new_cost": 496.0,
+    "onsite_count": 85,
+    "new_count": 22,
+    "worst": null
+  }
+}

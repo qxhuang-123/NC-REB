@@ -1,0 +1,33 @@
+{
+  "status": "infeasible",
+  "proof": "policy_wide_spatial_cut",
+  "blockers": [
+    {
+      "cells": [
+        2563
+      ],
+      "sites": [
+        634,
+        1316,
+        2064,
+        2962,
+        6963
+      ],
+      "time_index": 240,
+      "demand": 181,
+      "capacity": 180,
+      "deficit": 1,
+      "no_access_capacity": 180,
+      "binding_groups": []
+    }
+  ],
+  "seconds": 0.20247359999939363,
+  "intervention": "radius1000",
+  "baseline_policy": "joint",
+  "ratio": "45/37",
+  "right_contract": true,
+  "edited_groups": {},
+  "intervention_cost_note": "Menu capital only; access and reachability change costs unpriced.",
+  "demand_sha256": "33db78e0f5a014dda648f54ff682b25202b0a7ab854447b51421dafea3e19b57",
+  "contract_periods": 526
+}

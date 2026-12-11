@@ -1,4 +1,2 @@
-numpy==2.0.2
-scipy==1.13.1
-networkx==3.2.1
-gurobipy==12.0.3
+# Current study. Original dependencies remain in the v0.1.0 tag.
+-r cica/requirements.txt

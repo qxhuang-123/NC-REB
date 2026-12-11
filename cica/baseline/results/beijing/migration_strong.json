@@ -1,0 +1,1437 @@
+{
+  "status": "infeasible",
+  "proof": "policy_wide_spatial_cut",
+  "blockers": [
+    {
+      "cells": [
+        326
+      ],
+      "sites": [
+        55,
+        2311,
+        4171
+      ],
+      "time_index": 252,
+      "demand": 60,
+      "capacity": 59,
+      "deficit": 1,
+      "no_access_capacity": 59,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        969
+      ],
+      "sites": [
+        2416,
+        4814
+      ],
+      "time_index": 25,
+      "demand": 51,
+      "capacity": 48,
+      "deficit": 3,
+      "no_access_capacity": 48,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        1283
+      ],
+      "sites": [
+        174,
+        358,
+        1615,
+        5103,
+        5128,
+        5161
+      ],
+      "time_index": 0,
+      "demand": 168,
+      "capacity": 166,
+      "deficit": 2,
+      "no_access_capacity": 166,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        2142
+      ],
+      "sites": [
+        553,
+        821,
+        969,
+        2622,
+        3118,
+        5970,
+        5987,
+        6001
+      ],
+      "time_index": 205,
+      "demand": 264,
+      "capacity": 242,
+      "deficit": 22,
+      "no_access_capacity": 248,
+      "binding_groups": [
+        740
+      ]
+    },
+    {
+      "cells": [
+        2196
+      ],
+      "sites": [
+        2654,
+        6041
+      ],
+      "time_index": 120,
+      "demand": 86,
+      "capacity": 84,
+      "deficit": 2,
+      "no_access_capacity": 84,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        2242
+      ],
+      "sites": [
+        1860,
+        6087
+      ],
+      "time_index": 152,
+      "demand": 41,
+      "capacity": 40,
+      "deficit": 1,
+      "no_access_capacity": 40,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        2372
+      ],
+      "sites": [
+        3467,
+        6217
+      ],
+      "time_index": 42,
+      "demand": 82,
+      "capacity": 68,
+      "deficit": 14,
+      "no_access_capacity": 68,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        2554
+      ],
+      "sites": [
+        235,
+        6399
+      ],
+      "time_index": 3,
+      "demand": 46,
+      "capacity": 44,
+      "deficit": 2,
+      "no_access_capacity": 44,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        206,
+        2372
+      ],
+      "sites": [
+        1785,
+        3467,
+        4051,
+        6217
+      ],
+      "time_index": 42,
+      "demand": 116,
+      "capacity": 104,
+      "deficit": 12,
+      "no_access_capacity": 104,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        49,
+        206,
+        2372
+      ],
+      "sites": [
+        1667,
+        1785,
+        3467,
+        3894,
+        4051,
+        6217
+      ],
+      "time_index": 264,
+      "demand": 146,
+      "capacity": 140,
+      "deficit": 6,
+      "no_access_capacity": 140,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        129,
+        206,
+        2372
+      ],
+      "sites": [
+        1440,
+        1785,
+        3467,
+        3974,
+        4051,
+        6217
+      ],
+      "time_index": 154,
+      "demand": 132,
+      "capacity": 128,
+      "deficit": 4,
+      "no_access_capacity": 132,
+      "binding_groups": [
+        84
+      ]
+    },
+    {
+      "cells": [
+        206,
+        1057,
+        2372
+      ],
+      "sites": [
+        1785,
+        3467,
+        3716,
+        4051,
+        4902,
+        6217
+      ],
+      "time_index": 67,
+      "demand": 132,
+      "capacity": 130,
+      "deficit": 2,
+      "no_access_capacity": 132,
+      "binding_groups": [
+        415
+      ]
+    },
+    {
+      "cells": [
+        206,
+        1382,
+        2372
+      ],
+      "sites": [
+        1785,
+        3467,
+        3783,
+        4051,
+        5227,
+        6217
+      ],
+      "time_index": 305,
+      "demand": 142,
+      "capacity": 134,
+      "deficit": 8,
+      "no_access_capacity": 136,
+      "binding_groups": [
+        482
+      ]
+    },
+    {
+      "cells": [
+        206,
+        2061,
+        2372
+      ],
+      "sites": [
+        1361,
+        1785,
+        3467,
+        4051,
+        5906,
+        6217
+      ],
+      "time_index": 272,
+      "demand": 148,
+      "capacity": 140,
+      "deficit": 8,
+      "no_access_capacity": 140,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        206,
+        2152,
+        2372
+      ],
+      "sites": [
+        1472,
+        1785,
+        3467,
+        4051,
+        5977,
+        5997,
+        6217
+      ],
+      "time_index": 418,
+      "demand": 132,
+      "capacity": 130,
+      "deficit": 2,
+      "no_access_capacity": 140,
+      "binding_groups": [
+        729
+      ]
+    },
+    {
+      "cells": [
+        206,
+        2154,
+        2372
+      ],
+      "sites": [
+        1785,
+        2070,
+        3467,
+        4051,
+        5999,
+        6217
+      ],
+      "time_index": 70,
+      "demand": 134,
+      "capacity": 130,
+      "deficit": 4,
+      "no_access_capacity": 134,
+      "binding_groups": [
+        734
+      ]
+    },
+    {
+      "cells": [
+        206,
+        2242,
+        2372
+      ],
+      "sites": [
+        1785,
+        1860,
+        3467,
+        4051,
+        6087,
+        6217
+      ],
+      "time_index": 114,
+      "demand": 156,
+      "capacity": 144,
+      "deficit": 12,
+      "no_access_capacity": 144,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        206,
+        2372,
+        2536
+      ],
+      "sites": [
+        596,
+        1785,
+        3467,
+        4051,
+        6217,
+        6381
+      ],
+      "time_index": 234,
+      "demand": 140,
+      "capacity": 130,
+      "deficit": 10,
+      "no_access_capacity": 134,
+      "binding_groups": [
+        929
+      ]
+    },
+    {
+      "cells": [
+        206,
+        2372,
+        2538
+      ],
+      "sites": [
+        1785,
+        2108,
+        3002,
+        3467,
+        4051,
+        6217,
+        6383
+      ],
+      "time_index": 53,
+      "demand": 167,
+      "capacity": 158,
+      "deficit": 9,
+      "no_access_capacity": 158,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        206,
+        2372,
+        2554
+      ],
+      "sites": [
+        235,
+        1785,
+        3467,
+        4051,
+        6217,
+        6399
+      ],
+      "time_index": 69,
+      "demand": 160,
+      "capacity": 148,
+      "deficit": 12,
+      "no_access_capacity": 148,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        206,
+        2372,
+        2567
+      ],
+      "sites": [
+        544,
+        1785,
+        3467,
+        4051,
+        6217,
+        6412
+      ],
+      "time_index": 213,
+      "demand": 132,
+      "capacity": 128,
+      "deficit": 4,
+      "no_access_capacity": 132,
+      "binding_groups": [
+        954
+      ]
+    },
+    {
+      "cells": [
+        2109,
+        2125,
+        2142
+      ],
+      "sites": [
+        553,
+        821,
+        969,
+        2622,
+        3118,
+        3369,
+        5954,
+        5970,
+        5987,
+        6001
+      ],
+      "time_index": 0,
+      "demand": 331,
+      "capacity": 302,
+      "deficit": 29,
+      "no_access_capacity": 308,
+      "binding_groups": [
+        740
+      ]
+    },
+    {
+      "cells": [
+        49,
+        206,
+        2242,
+        2372
+      ],
+      "sites": [
+        1667,
+        1785,
+        1860,
+        3467,
+        3894,
+        4051,
+        6087,
+        6217
+      ],
+      "time_index": 264,
+      "demand": 184,
+      "capacity": 180,
+      "deficit": 4,
+      "no_access_capacity": 180,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        129,
+        206,
+        2242,
+        2372
+      ],
+      "sites": [
+        1440,
+        1785,
+        1860,
+        3467,
+        3974,
+        4051,
+        6087,
+        6217
+      ],
+      "time_index": 154,
+      "demand": 171,
+      "capacity": 168,
+      "deficit": 3,
+      "no_access_capacity": 172,
+      "binding_groups": [
+        84
+      ]
+    },
+    {
+      "cells": [
+        206,
+        969,
+        2242,
+        2372
+      ],
+      "sites": [
+        1785,
+        1860,
+        2416,
+        3467,
+        4051,
+        4814,
+        6087,
+        6217
+      ],
+      "time_index": 25,
+      "demand": 201,
+      "capacity": 192,
+      "deficit": 9,
+      "no_access_capacity": 192,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        206,
+        1057,
+        2242,
+        2372
+      ],
+      "sites": [
+        1785,
+        1860,
+        3467,
+        3716,
+        4051,
+        4902,
+        6087,
+        6217
+      ],
+      "time_index": 378,
+      "demand": 172,
+      "capacity": 170,
+      "deficit": 2,
+      "no_access_capacity": 172,
+      "binding_groups": [
+        415
+      ]
+    },
+    {
+      "cells": [
+        206,
+        1266,
+        2242,
+        2372
+      ],
+      "sites": [
+        1785,
+        1860,
+        2914,
+        3467,
+        4051,
+        5111,
+        6087,
+        6217
+      ],
+      "time_index": 25,
+      "demand": 187,
+      "capacity": 182,
+      "deficit": 5,
+      "no_access_capacity": 182,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        206,
+        1355,
+        2242,
+        2372
+      ],
+      "sites": [
+        1785,
+        1860,
+        2076,
+        3467,
+        4051,
+        5200,
+        6087,
+        6217
+      ],
+      "time_index": 287,
+      "demand": 170,
+      "capacity": 168,
+      "deficit": 2,
+      "no_access_capacity": 172,
+      "binding_groups": [
+        484
+      ]
+    },
+    {
+      "cells": [
+        206,
+        1382,
+        2242,
+        2372
+      ],
+      "sites": [
+        1785,
+        1860,
+        3467,
+        3783,
+        4051,
+        5227,
+        6087,
+        6217
+      ],
+      "time_index": 232,
+      "demand": 180,
+      "capacity": 174,
+      "deficit": 6,
+      "no_access_capacity": 176,
+      "binding_groups": [
+        482
+      ]
+    },
+    {
+      "cells": [
+        206,
+        2061,
+        2242,
+        2372
+      ],
+      "sites": [
+        1361,
+        1785,
+        1860,
+        3467,
+        4051,
+        5906,
+        6087,
+        6217
+      ],
+      "time_index": 272,
+      "demand": 188,
+      "capacity": 180,
+      "deficit": 8,
+      "no_access_capacity": 180,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        206,
+        2152,
+        2242,
+        2372
+      ],
+      "sites": [
+        1472,
+        1785,
+        1860,
+        3467,
+        4051,
+        5977,
+        5997,
+        6087,
+        6217
+      ],
+      "time_index": 255,
+      "demand": 171,
+      "capacity": 170,
+      "deficit": 1,
+      "no_access_capacity": 180,
+      "binding_groups": [
+        729
+      ]
+    },
+    {
+      "cells": [
+        206,
+        2154,
+        2242,
+        2372
+      ],
+      "sites": [
+        1785,
+        1860,
+        2070,
+        3467,
+        4051,
+        5999,
+        6087,
+        6217
+      ],
+      "time_index": 403,
+      "demand": 172,
+      "capacity": 170,
+      "deficit": 2,
+      "no_access_capacity": 174,
+      "binding_groups": [
+        734
+      ]
+    },
+    {
+      "cells": [
+        206,
+        2154,
+        2372,
+        2554
+      ],
+      "sites": [
+        235,
+        1785,
+        2070,
+        3467,
+        4051,
+        5999,
+        6217,
+        6399
+      ],
+      "time_index": 70,
+      "demand": 179,
+      "capacity": 174,
+      "deficit": 5,
+      "no_access_capacity": 178,
+      "binding_groups": [
+        734
+      ]
+    },
+    {
+      "cells": [
+        206,
+        2242,
+        2372,
+        2536
+      ],
+      "sites": [
+        596,
+        1785,
+        1860,
+        3467,
+        4051,
+        6087,
+        6217,
+        6381
+      ],
+      "time_index": 234,
+      "demand": 180,
+      "capacity": 170,
+      "deficit": 10,
+      "no_access_capacity": 174,
+      "binding_groups": [
+        929
+      ]
+    },
+    {
+      "cells": [
+        206,
+        2242,
+        2372,
+        2538
+      ],
+      "sites": [
+        1785,
+        1860,
+        2108,
+        3002,
+        3467,
+        4051,
+        6087,
+        6217,
+        6383
+      ],
+      "time_index": 287,
+      "demand": 206,
+      "capacity": 198,
+      "deficit": 8,
+      "no_access_capacity": 198,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        206,
+        2242,
+        2372,
+        2554
+      ],
+      "sites": [
+        235,
+        1785,
+        1860,
+        3467,
+        4051,
+        6087,
+        6217,
+        6399
+      ],
+      "time_index": 23,
+      "demand": 198,
+      "capacity": 188,
+      "deficit": 10,
+      "no_access_capacity": 188,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        206,
+        2242,
+        2372,
+        2567
+      ],
+      "sites": [
+        544,
+        1785,
+        1860,
+        3467,
+        4051,
+        6087,
+        6217,
+        6412
+      ],
+      "time_index": 63,
+      "demand": 170,
+      "capacity": 168,
+      "deficit": 2,
+      "no_access_capacity": 172,
+      "binding_groups": [
+        954
+      ]
+    },
+    {
+      "cells": [
+        49,
+        206,
+        2242,
+        2372,
+        2554
+      ],
+      "sites": [
+        235,
+        1667,
+        1785,
+        1860,
+        3467,
+        3894,
+        4051,
+        6087,
+        6217,
+        6399
+      ],
+      "time_index": 264,
+      "demand": 226,
+      "capacity": 224,
+      "deficit": 2,
+      "no_access_capacity": 224,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        206,
+        1283,
+        1858,
+        2372,
+        2554
+      ],
+      "sites": [
+        174,
+        235,
+        358,
+        1615,
+        1785,
+        3467,
+        3663,
+        4051,
+        5103,
+        5128,
+        5161,
+        5703,
+        6217,
+        6399
+      ],
+      "time_index": 0,
+      "demand": 357,
+      "capacity": 356,
+      "deficit": 1,
+      "no_access_capacity": 356,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        206,
+        1560,
+        1584,
+        2242,
+        2372
+      ],
+      "sites": [
+        954,
+        1785,
+        1860,
+        3237,
+        3467,
+        3600,
+        4051,
+        5405,
+        5429,
+        6087,
+        6217
+      ],
+      "time_index": 321,
+      "demand": 235,
+      "capacity": 228,
+      "deficit": 7,
+      "no_access_capacity": 230,
+      "binding_groups": [
+        541
+      ]
+    },
+    {
+      "cells": [
+        206,
+        2061,
+        2242,
+        2372,
+        2554
+      ],
+      "sites": [
+        235,
+        1361,
+        1785,
+        1860,
+        3467,
+        4051,
+        5906,
+        6087,
+        6217,
+        6399
+      ],
+      "time_index": 61,
+      "demand": 230,
+      "capacity": 224,
+      "deficit": 6,
+      "no_access_capacity": 224,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        206,
+        1293,
+        2109,
+        2125,
+        2142,
+        2372
+      ],
+      "sites": [
+        553,
+        821,
+        969,
+        1785,
+        2082,
+        2622,
+        3118,
+        3369,
+        3467,
+        4051,
+        5138,
+        5954,
+        5970,
+        5987,
+        6001,
+        6217
+      ],
+      "time_index": 205,
+      "demand": 467,
+      "capacity": 442,
+      "deficit": 25,
+      "no_access_capacity": 448,
+      "binding_groups": [
+        740
+      ]
+    },
+    {
+      "cells": [
+        195,
+        206,
+        1506,
+        2109,
+        2125,
+        2142,
+        2372
+      ],
+      "sites": [
+        553,
+        821,
+        969,
+        1785,
+        2266,
+        2622,
+        3088,
+        3118,
+        3369,
+        3467,
+        4040,
+        4051,
+        5351,
+        5954,
+        5970,
+        5987,
+        6001,
+        6217
+      ],
+      "time_index": 0,
+      "demand": 492,
+      "capacity": 478,
+      "deficit": 14,
+      "no_access_capacity": 484,
+      "binding_groups": [
+        740
+      ]
+    },
+    {
+      "cells": [
+        206,
+        1506,
+        2109,
+        2125,
+        2142,
+        2372,
+        2554
+      ],
+      "sites": [
+        235,
+        553,
+        821,
+        969,
+        1785,
+        2266,
+        2622,
+        3118,
+        3369,
+        3467,
+        4051,
+        5351,
+        5954,
+        5970,
+        5987,
+        6001,
+        6217,
+        6399
+      ],
+      "time_index": 0,
+      "demand": 513,
+      "capacity": 486,
+      "deficit": 27,
+      "no_access_capacity": 492,
+      "binding_groups": [
+        740
+      ]
+    },
+    {
+      "cells": [
+        206,
+        691,
+        1266,
+        1293,
+        2109,
+        2125,
+        2142,
+        2372
+      ],
+      "sites": [
+        553,
+        821,
+        969,
+        1608,
+        1785,
+        2082,
+        2622,
+        2914,
+        3118,
+        3369,
+        3467,
+        4051,
+        4536,
+        5111,
+        5138,
+        5954,
+        5970,
+        5987,
+        6001,
+        6217
+      ],
+      "time_index": 0,
+      "demand": 530,
+      "capacity": 522,
+      "deficit": 8,
+      "no_access_capacity": 528,
+      "binding_groups": [
+        740
+      ]
+    },
+    {
+      "cells": [
+        195,
+        206,
+        969,
+        1266,
+        2109,
+        2125,
+        2142,
+        2154,
+        2372
+      ],
+      "sites": [
+        553,
+        821,
+        969,
+        1785,
+        2070,
+        2416,
+        2622,
+        2914,
+        3088,
+        3118,
+        3369,
+        3467,
+        4040,
+        4051,
+        4814,
+        5111,
+        5954,
+        5970,
+        5987,
+        5999,
+        6001,
+        6217
+      ],
+      "time_index": 25,
+      "demand": 567,
+      "capacity": 554,
+      "deficit": 13,
+      "no_access_capacity": 564,
+      "binding_groups": [
+        740,
+        734
+      ]
+    },
+    {
+      "cells": [
+        206,
+        691,
+        969,
+        1266,
+        2109,
+        2125,
+        2142,
+        2242,
+        2372
+      ],
+      "sites": [
+        553,
+        821,
+        969,
+        1608,
+        1785,
+        1860,
+        2416,
+        2622,
+        2914,
+        3118,
+        3369,
+        3467,
+        4051,
+        4536,
+        4814,
+        5111,
+        5954,
+        5970,
+        5987,
+        6001,
+        6087,
+        6217
+      ],
+      "time_index": 25,
+      "demand": 598,
+      "capacity": 574,
+      "deficit": 24,
+      "no_access_capacity": 580,
+      "binding_groups": [
+        740
+      ]
+    },
+    {
+      "cells": [
+        206,
+        1293,
+        1715,
+        2061,
+        2109,
+        2125,
+        2142,
+        2242,
+        2372
+      ],
+      "sites": [
+        553,
+        821,
+        969,
+        1361,
+        1785,
+        1860,
+        1885,
+        2082,
+        2622,
+        3118,
+        3369,
+        3467,
+        4051,
+        5138,
+        5539,
+        5560,
+        5906,
+        5954,
+        5970,
+        5987,
+        6001,
+        6087,
+        6217
+      ],
+      "time_index": 205,
+      "demand": 560,
+      "capacity": 558,
+      "deficit": 2,
+      "no_access_capacity": 564,
+      "binding_groups": [
+        740
+      ]
+    },
+    {
+      "cells": [
+        206,
+        1506,
+        2109,
+        2125,
+        2142,
+        2242,
+        2372,
+        2554,
+        2567
+      ],
+      "sites": [
+        235,
+        544,
+        553,
+        821,
+        969,
+        1785,
+        1860,
+        2266,
+        2622,
+        3118,
+        3369,
+        3467,
+        4051,
+        5351,
+        5954,
+        5970,
+        5987,
+        6001,
+        6087,
+        6217,
+        6399,
+        6412
+      ],
+      "time_index": 0,
+      "demand": 561,
+      "capacity": 550,
+      "deficit": 11,
+      "no_access_capacity": 560,
+      "binding_groups": [
+        954,
+        740
+      ]
+    },
+    {
+      "cells": [
+        49,
+        206,
+        1196,
+        1506,
+        1858,
+        2109,
+        2125,
+        2142,
+        2372,
+        2554
+      ],
+      "sites": [
+        235,
+        553,
+        821,
+        969,
+        1667,
+        1785,
+        1993,
+        2266,
+        2622,
+        3118,
+        3369,
+        3467,
+        3663,
+        3894,
+        4051,
+        5041,
+        5351,
+        5703,
+        5954,
+        5970,
+        5987,
+        6001,
+        6217,
+        6399
+      ],
+      "time_index": 0,
+      "demand": 619,
+      "capacity": 616,
+      "deficit": 3,
+      "no_access_capacity": 622,
+      "binding_groups": [
+        740
+      ]
+    },
+    {
+      "cells": [
+        206,
+        969,
+        1196,
+        2061,
+        2109,
+        2125,
+        2142,
+        2242,
+        2372,
+        2554
+      ],
+      "sites": [
+        235,
+        553,
+        821,
+        969,
+        1361,
+        1785,
+        1860,
+        1993,
+        2416,
+        2622,
+        3118,
+        3369,
+        3467,
+        4051,
+        4814,
+        5041,
+        5906,
+        5954,
+        5970,
+        5987,
+        6001,
+        6087,
+        6217,
+        6399
+      ],
+      "time_index": 0,
+      "demand": 642,
+      "capacity": 626,
+      "deficit": 16,
+      "no_access_capacity": 632,
+      "binding_groups": [
+        740
+      ]
+    },
+    {
+      "cells": [
+        206,
+        1283,
+        1506,
+        1858,
+        2061,
+        2109,
+        2125,
+        2142,
+        2242,
+        2372
+      ],
+      "sites": [
+        174,
+        358,
+        553,
+        821,
+        969,
+        1361,
+        1615,
+        1785,
+        1860,
+        2266,
+        2622,
+        3118,
+        3369,
+        3467,
+        3663,
+        4051,
+        5103,
+        5128,
+        5161,
+        5351,
+        5703,
+        5906,
+        5954,
+        5970,
+        5987,
+        6001,
+        6087,
+        6217
+      ],
+      "time_index": 0,
+      "demand": 736,
+      "capacity": 726,
+      "deficit": 10,
+      "no_access_capacity": 732,
+      "binding_groups": [
+        740
+      ]
+    }
+  ],
+  "seconds": 0.18319079999946553,
+  "demand_sha256": "662acb9207baec0e160e4c485b3800f3a71bcf94903c222cc1e1e8d6e7cf2b5d",
+  "contract_periods": 527
+}

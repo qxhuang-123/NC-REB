@@ -1,0 +1,30 @@
+{
+  "status": "infeasible",
+  "proof": "policy_wide_spatial_cut",
+  "blockers": [
+    {
+      "cells": [
+        2125,
+        2142
+      ],
+      "sites": [
+        553,
+        821,
+        969,
+        2622,
+        3118,
+        5970,
+        5987
+      ],
+      "time_index": 0,
+      "demand": 244,
+      "capacity": 240,
+      "deficit": 4,
+      "no_access_capacity": 240,
+      "binding_groups": []
+    }
+  ],
+  "seconds": 0.17024419999961538,
+  "demand_sha256": "42ef753374a66dcb27bb433073770aef657dda4fef6a7cd3b446bddd1907254a",
+  "contract_periods": 527
+}

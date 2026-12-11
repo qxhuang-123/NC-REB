@@ -1,0 +1,65 @@
+{
+  "status": "two_site_local_optimum_for_current_certificate_pool",
+  "initial_capital": 894,
+  "cost": 876,
+  "seconds": 6.939333100000113,
+  "attempts": 6,
+  "accepted": [
+    {
+      "capital": 891,
+      "lowered_site": 2145,
+      "lower_capacity": 2,
+      "raised_site": -1,
+      "higher_capacity": 0
+    },
+    {
+      "capital": 888,
+      "lowered_site": 1968,
+      "lower_capacity": 2,
+      "raised_site": -1,
+      "higher_capacity": 0
+    },
+    {
+      "capital": 885,
+      "lowered_site": 1111,
+      "lower_capacity": 2,
+      "raised_site": -1,
+      "higher_capacity": 0
+    },
+    {
+      "capital": 882,
+      "lowered_site": 340,
+      "lower_capacity": 2,
+      "raised_site": -1,
+      "higher_capacity": 0
+    },
+    {
+      "capital": 879,
+      "lowered_site": 154,
+      "lower_capacity": 2,
+      "raised_site": -1,
+      "higher_capacity": 0
+    },
+    {
+      "capital": 876,
+      "lowered_site": 43,
+      "lower_capacity": 2,
+      "raised_site": -1,
+      "higher_capacity": 0
+    }
+  ],
+  "plan_hash": "0e622cd9679e3f78f67db36c8162c4f51e81ead62727a1202ef204d5bed6ba83",
+  "validation": {
+    "capital": 876,
+    "shared_access_feasible": true,
+    "excess_access": 0,
+    "access_violations": [],
+    "service_feasible": true,
+    "violating_periods": 0,
+    "total_unserved": 0,
+    "worst_unserved": 0,
+    "verified_periods": 525,
+    "original_flows": 525
+  },
+  "guarantee": "feasible upper bound; no global optimality claim"
+}

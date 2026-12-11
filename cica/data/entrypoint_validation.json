@@ -1,0 +1,54 @@
+{
+  "entrypoints": [
+    "cica\\methods\\CICA\\shenzhen.py",
+    "cica\\methods\\CICA\\beijing.py",
+    "cica\\methods\\CICA\\shanghai.py",
+    "cica\\methods\\CICA\\chongqing.py",
+    "cica\\methods\\Gurobi-MIP\\shenzhen.py",
+    "cica\\methods\\Gurobi-MIP\\beijing.py",
+    "cica\\methods\\Gurobi-MIP\\shanghai.py",
+    "cica\\methods\\Gurobi-MIP\\chongqing.py",
+    "cica\\methods\\Benders\\shenzhen.py",
+    "cica\\methods\\Benders\\beijing.py",
+    "cica\\methods\\Benders\\shanghai.py",
+    "cica\\methods\\Benders\\chongqing.py",
+    "cica\\methods\\Benders-plus\\shenzhen.py",
+    "cica\\methods\\Benders-plus\\beijing.py",
+    "cica\\methods\\Benders-plus\\shanghai.py",
+    "cica\\methods\\Benders-plus\\chongqing.py"
+  ],
+  "management_inputs": [
+    {
+      "city": "shenzhen",
+      "capital": 876,
+      "periods": 525,
+      "reference_plan_shape": [
+        3870
+      ]
+    },
+    {
+      "city": "beijing",
+      "capital": 3354,
+      "periods": 527,
+      "reference_plan_shape": [
+        6499
+      ]
+    },
+    {
+      "city": "shanghai",
+      "capital": 2456,
+      "periods": 526,
+      "reference_plan_shape": [
+        7184
+      ]
+    },
+    {
+      "city": "chongqing",
+      "capital": 5889,
+      "periods": 525,
+      "reference_plan_shape": [
+        7479
+      ]
+    }
+  ]
+}

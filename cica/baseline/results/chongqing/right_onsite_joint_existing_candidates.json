@@ -1,0 +1,33 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 52.549802100000306,
+  "bound": 4928.0,
+  "objective": 4928.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "right_onsite_joint_existing_candidates",
+  "seeded_cuts": 970,
+  "separated_supports": [],
+  "mode": "full",
+  "capital_budget": null,
+  "intervention": "joint_existing_candidates",
+  "baseline_policy": "onsite",
+  "ratio": "42/37",
+  "right_contract": true,
+  "edited_groups": {},
+  "intervention_cost_note": "Menu capital only; access and reachability change costs unpriced.",
+  "plan": "right_onsite_joint_existing_candidates.npy",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 525,
+    "legal_access": true,
+    "total_cost": 4928.0,
+    "new_cost": 13.0,
+    "onsite_count": 932,
+    "new_count": 1,
+    "worst": null
+  }
+}

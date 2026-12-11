@@ -1,0 +1,79 @@
+{
+  "status": "certified_saved_optimum",
+  "objective": 876,
+  "source": "E:\\PythonProject\\NCREB-四城完整实验-20261102\\research\\four_methods_batch_20261109\\jobs\\shenzhen_CR-BBC\\result.json",
+  "source_record": {
+    "policy": "joint",
+    "pressure_percent": 120,
+    "access_percent": 100,
+    "bound": 876.0,
+    "status": "optimal",
+    "cost": 876,
+    "origin": "optimizer",
+    "seconds": 0.0769151000000079,
+    "pool_size": 103,
+    "plan_hash": "e04a230d33fc8b9762b52b2492f9160e33bc04c90d20b7c4519c80e3cc52cc98",
+    "plan": "joint_120_100_e04a230d33fc8b9762b52b2492f9160e33bc04c90d20b7c4519c80e3cc52cc98.npy",
+    "new_sites": 11,
+    "expansions": 108,
+    "access_used": 378,
+    "original_graph_verified": true
+  },
+  "holdout_audit": {
+    "total_deficit": 56,
+    "worst_period_deficit": 12,
+    "unmet_periods": 20,
+    "periods": 233,
+    "legal_access": true,
+    "total_cost": 876.0,
+    "new_cost": 183.0,
+    "onsite_count": 108,
+    "new_count": 11,
+    "worst": {
+      "demand_cells": [
+        199,
+        710,
+        711,
+        1426
+      ],
+      "supply_indices": [
+        81,
+        218,
+        255,
+        378,
+        463,
+        533,
+        579,
+        583,
+        760,
+        1371,
+        1551,
+        2115,
+        2159,
+        2581,
+        2594,
+        3105,
+        3106,
+        3821
+      ],
+      "demand": 322,
+      "capacity": 310,
+      "deficit": 12,
+      "rhs": 24,
+      "period": 185
+    }
+  },
+  "plan": "reference20.npy",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 525,
+    "legal_access": true,
+    "total_cost": 876.0,
+    "new_cost": 183.0,
+    "onsite_count": 108,
+    "new_count": 11,
+    "worst": null
+  }
+}

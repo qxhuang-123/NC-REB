@@ -1,0 +1,100 @@
+{
+  "radius": 1000,
+  "edges": 34321,
+  "positive_supports": [
+    {
+      "cells": [
+        126
+      ],
+      "time_index": 118,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        296
+      ],
+      "time_index": 1,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        395
+      ],
+      "time_index": 0,
+      "deficit": 4
+    },
+    {
+      "cells": [
+        1172
+      ],
+      "time_index": 47,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        2244
+      ],
+      "time_index": 119,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        2428
+      ],
+      "time_index": 1,
+      "deficit": 6
+    },
+    {
+      "cells": [
+        2479
+      ],
+      "time_index": 47,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        2535
+      ],
+      "time_index": 240,
+      "deficit": 4
+    },
+    {
+      "cells": [
+        2542
+      ],
+      "time_index": 48,
+      "deficit": 4
+    },
+    {
+      "cells": [
+        2563
+      ],
+      "time_index": 240,
+      "deficit": 6
+    },
+    {
+      "cells": [
+        1667,
+        1697
+      ],
+      "time_index": 215,
+      "deficit": 3
+    },
+    {
+      "cells": [
+        2159,
+        2542
+      ],
+      "time_index": 145,
+      "deficit": 3
+    },
+    {
+      "cells": [
+        2535,
+        2563
+      ],
+      "time_index": 240,
+      "deficit": 10
+    }
+  ]
+}

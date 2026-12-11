@@ -1,0 +1,10 @@
+{
+  "guard_stop": null,
+  "process_wall_seconds": 122.41996049880981,
+  "peak_rss_mib": 134.7421875,
+  "peak_private_mib": 117.421875,
+  "min_available_gib": 4.457313537597656,
+  "returncode": null,
+  "stopped": "2026-12-07T14:49:47",
+  "handoff_sampling": true
+}

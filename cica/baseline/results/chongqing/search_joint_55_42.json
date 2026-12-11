@@ -1,0 +1,25 @@
+{
+  "status": "infeasible",
+  "proof": "policy_wide_spatial_cut",
+  "blockers": [
+    {
+      "cells": [
+        41
+      ],
+      "sites": [
+        276,
+        4191,
+        4383
+      ],
+      "time_index": 0,
+      "demand": 111,
+      "capacity": 110,
+      "deficit": 1,
+      "no_access_capacity": 110,
+      "binding_groups": []
+    }
+  ],
+  "seconds": 0.2604438999997001,
+  "lambda_endpoint": "55/42",
+  "right_contract": true
+}

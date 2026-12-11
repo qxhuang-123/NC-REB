@@ -1,0 +1,17 @@
+{
+  "status": "infeasible",
+  "solver_status": 3,
+  "seconds": 22.76024680000046,
+  "bound": null,
+  "objective": null,
+  "gap": null,
+  "nodes": 1.0,
+  "tag": "support600_joint_singleton_endpoint",
+  "seeded_cuts": 1370,
+  "separated_supports": [],
+  "mode": "full",
+  "capital_budget": null,
+  "proof": "infeasible_integer_master_with_valid_original_graph_cuts",
+  "demand_sha256": "e6f0a6e5b86aa018fa94b66ab57ee141340ba6c594058c47f0b8a7c46bc43b87",
+  "contract_periods": 525
+}

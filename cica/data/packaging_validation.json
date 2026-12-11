@@ -1,0 +1,108 @@
+{
+  "small_cases": [
+    {
+      "case": 0,
+      "exact_capital": null,
+      "status": "infeasible"
+    },
+    {
+      "case": 1,
+      "exact_capital": null,
+      "status": "infeasible"
+    },
+    {
+      "case": 2,
+      "exact_capital": 16,
+      "status": "optimal"
+    },
+    {
+      "case": 3,
+      "exact_capital": null,
+      "status": "infeasible"
+    },
+    {
+      "case": 4,
+      "exact_capital": null,
+      "status": "infeasible"
+    },
+    {
+      "case": 5,
+      "exact_capital": null,
+      "status": "infeasible"
+    },
+    {
+      "case": 6,
+      "exact_capital": null,
+      "status": "infeasible"
+    },
+    {
+      "case": 7,
+      "exact_capital": 16,
+      "status": "optimal"
+    },
+    {
+      "case": 8,
+      "exact_capital": null,
+      "status": "infeasible"
+    },
+    {
+      "case": 9,
+      "exact_capital": 16,
+      "status": "optimal"
+    },
+    {
+      "case": 10,
+      "exact_capital": null,
+      "status": "infeasible"
+    },
+    {
+      "case": 11,
+      "exact_capital": 13,
+      "status": "optimal"
+    }
+  ],
+  "full_plan_checks": [
+    {
+      "city": "shenzhen",
+      "periods": 525,
+      "capital": 876,
+      "verified_periods": 525,
+      "source_sha256": "690afdf4ee1635a461aa70ccb9d0180a4f818e84387baa4e6f6bc248047931a2"
+    },
+    {
+      "city": "beijing",
+      "periods": 527,
+      "capital": 3354,
+      "verified_periods": 527,
+      "source_sha256": "1ed6f34eeadd39930135d3bdf5e7732cbb6b33d76c7647c2809b64ebeadbaca7"
+    },
+    {
+      "city": "shanghai",
+      "periods": 526,
+      "capital": 2456,
+      "verified_periods": 526,
+      "source_sha256": "3075c9e3a4e565f43db42b3953f7e804e6cd4802dc677ac5b64a1887de4c978a"
+    },
+    {
+      "city": "chongqing",
+      "periods": 525,
+      "capital": 5889,
+      "verified_periods": 525,
+      "source_sha256": "eb17c24f05f5dc3b48a4a08634af045fed791ede425fd38358b4ed32ecdd19fa"
+    }
+  ],
+  "classical_small_checks": [
+    {
+      "method": "Benders",
+      "capital": 13
+    },
+    {
+      "method": "Benders-plus",
+      "capital": 13
+    },
+    {
+      "method": "Gurobi-MIP",
+      "capital": 13
+    }
+  ]
+}

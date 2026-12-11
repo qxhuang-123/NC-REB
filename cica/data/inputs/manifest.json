@@ -1,0 +1,26 @@
+{
+  "shenzhen": {
+    "file": "shenzhen.npz",
+    "sha256": "690afdf4ee1635a461aa70ccb9d0180a4f818e84387baa4e6f6bc248047931a2",
+    "license": "CC BY 4.0",
+    "original_source_doi": "10.6084/m9.figshare.32917595.v1"
+  },
+  "beijing": {
+    "file": "beijing.npz",
+    "sha256": "1ed6f34eeadd39930135d3bdf5e7732cbb6b33d76c7647c2809b64ebeadbaca7",
+    "license": "CC BY 4.0",
+    "original_source_doi": "10.6084/m9.figshare.32917595.v1"
+  },
+  "shanghai": {
+    "file": "shanghai.npz",
+    "sha256": "3075c9e3a4e565f43db42b3953f7e804e6cd4802dc677ac5b64a1887de4c978a",
+    "license": "CC BY 4.0",
+    "original_source_doi": "10.6084/m9.figshare.32917595.v1"
+  },
+  "chongqing": {
+    "file": "chongqing.npz",
+    "sha256": "eb17c24f05f5dc3b48a4a08634af045fed791ede425fd38358b4ed32ecdd19fa",
+    "license": "CC BY 4.0",
+    "original_source_doi": "10.6084/m9.figshare.32917595.v1"
+  }
+}

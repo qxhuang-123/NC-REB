@@ -1,0 +1,909 @@
+{
+  "phase_access_35_0": {
+    "case": "access_35",
+    "ratio": "11/10",
+    "right": false,
+    "radius": 800,
+    "percent": 35,
+    "budget": 2456,
+    "unsupported": [],
+    "onsite_menu_unmet_periods": 0,
+    "joint_menu_unmet_periods": 0,
+    "joint": {
+      "status": "mathematical_infeasible",
+      "witness": {
+        "cells": [
+          130,
+          146,
+          147
+        ],
+        "sites": [
+          122,
+          2217,
+          2709,
+          4522,
+          4530,
+          4546,
+          4547
+        ],
+        "time": 31,
+        "demand": 10,
+        "capacity": 9,
+        "free_menu_capacity": 51
+      },
+      "seconds": 0.16739009999946575
+    },
+    "classification": "access_single_period"
+  },
+  "phase_access_35_1": {
+    "case": "access_35",
+    "ratio": "6/5",
+    "right": false,
+    "radius": 800,
+    "percent": 35,
+    "budget": 2456,
+    "unsupported": [],
+    "onsite_menu_unmet_periods": 38,
+    "joint_menu_unmet_periods": 0,
+    "joint": {
+      "status": "mathematical_infeasible",
+      "witness": {
+        "cells": [
+          13
+        ],
+        "sites": [
+          1515,
+          2447,
+          4413
+        ],
+        "time": 0,
+        "demand": 20,
+        "capacity": 18,
+        "free_menu_capacity": 32
+      },
+      "seconds": 0.17075280000062776
+    },
+    "classification": "access_single_period"
+  },
+  "phase_access_35_2": {
+    "case": "access_35",
+    "ratio": "45/37",
+    "right": true,
+    "radius": 800,
+    "percent": 35,
+    "budget": 2456,
+    "unsupported": [],
+    "onsite_menu_unmet_periods": 63,
+    "joint_menu_unmet_periods": 1,
+    "classification": "joint_menu"
+  },
+  "phase_access_35_3": {
+    "case": "access_35",
+    "ratio": "3/2",
+    "right": false,
+    "radius": 800,
+    "percent": 35,
+    "budget": 2456,
+    "unsupported": [],
+    "onsite_menu_unmet_periods": 526,
+    "joint_menu_unmet_periods": 105,
+    "classification": "joint_menu"
+  },
+  "phase_access_65_0": {
+    "case": "access_65",
+    "ratio": "11/10",
+    "right": false,
+    "radius": 800,
+    "percent": 65,
+    "budget": 2456,
+    "unsupported": [],
+    "onsite_menu_unmet_periods": 0,
+    "joint_menu_unmet_periods": 0,
+    "joint": {
+      "status": "time_limit",
+      "solver_status": 9,
+      "seconds": 46.62475839999752,
+      "bound": null,
+      "objective": 2711.0,
+      "gap": null,
+      "nodes": 0.0,
+      "mode": "full",
+      "n_pool": 298,
+      "n_laminar": null,
+      "lazy_supports": [],
+      "minutes_limit": 0.36666666666666664,
+      "new_capital": 1778.0,
+      "original_capital": 933.0,
+      "access_units": 0,
+      "access_groups": {},
+      "original_graph": {
+        "total_deficit": 0,
+        "worst_period_deficit": 0,
+        "unmet_periods": 0,
+        "periods": 526,
+        "legal_access": true,
+        "total_cost": 2711.0,
+        "new_cost": 1778.0,
+        "onsite_count": 147,
+        "new_count": 116,
+        "worst": null
+      },
+      "plan": "phase_access_65_0.npy"
+    },
+    "classification": "unresolved"
+  },
+  "phase_access_65_1": {
+    "case": "access_65",
+    "ratio": "6/5",
+    "right": false,
+    "radius": 800,
+    "percent": 65,
+    "budget": 2456,
+    "unsupported": [],
+    "onsite_menu_fails": true,
+    "joint_menu_fails": false,
+    "menu_witness": [],
+    "onsite_menu_witness": [
+      {
+        "demand_cells": [
+          1241
+        ],
+        "supply_indices": [
+          2579,
+          5641
+        ],
+        "demand": 47,
+        "capacity": 46,
+        "deficit": 1,
+        "rhs": 5,
+        "period": 215
+      }
+    ],
+    "joint": {
+      "status": "infeasible",
+      "solver_status": 3,
+      "seconds": 34.107497000000876,
+      "bound": null,
+      "objective": null,
+      "gap": null,
+      "nodes": 0.0,
+      "mode": "full",
+      "n_pool": 385,
+      "n_laminar": null,
+      "lazy_supports": [],
+      "minutes_limit": 0.36666666666666664
+    },
+    "single_periods_proven": 10,
+    "single_period_unknown": true,
+    "classification": "access_confirmed"
+  },
+  "phase_access_65_2": {
+    "case": "access_65",
+    "ratio": "45/37",
+    "right": true,
+    "radius": 800,
+    "percent": 65,
+    "budget": 2456,
+    "unsupported": [],
+    "onsite_menu_fails": true,
+    "joint_menu_fails": true,
+    "menu_witness": [
+      {
+        "demand_cells": [
+          2563
+        ],
+        "supply_indices": [
+          634,
+          1316,
+          2064,
+          2962,
+          6963
+        ],
+        "demand": 181,
+        "capacity": 180,
+        "deficit": 1,
+        "rhs": 25,
+        "period": 240
+      }
+    ],
+    "onsite_menu_witness": [
+      {
+        "demand_cells": [
+          1241
+        ],
+        "supply_indices": [
+          2579,
+          5641
+        ],
+        "demand": 48,
+        "capacity": 46,
+        "deficit": 2,
+        "rhs": 6,
+        "period": 215
+      }
+    ],
+    "classification": "joint_menu"
+  },
+  "phase_access_65_3": {
+    "case": "access_65",
+    "ratio": "3/2",
+    "right": false,
+    "radius": 800,
+    "percent": 65,
+    "budget": 2456,
+    "unsupported": [],
+    "onsite_menu_fails": true,
+    "joint_menu_fails": true,
+    "menu_witness": [
+      {
+        "demand_cells": [
+          1241
+        ],
+        "supply_indices": [
+          2579,
+          5641
+        ],
+        "demand": 56,
+        "capacity": 54,
+        "deficit": 2,
+        "rhs": 14,
+        "period": 47
+      }
+    ],
+    "onsite_menu_witness": [
+      {
+        "demand_cells": [
+          1155,
+          1188
+        ],
+        "supply_indices": [
+          508,
+          1422,
+          5555,
+          5588,
+          5625
+        ],
+        "demand": 47,
+        "capacity": 42,
+        "deficit": 5,
+        "rhs": 13,
+        "period": 39
+      }
+    ],
+    "classification": "joint_menu"
+  },
+  "phase_access_100_0": {
+    "case": "access_100",
+    "ratio": "11/10",
+    "right": false,
+    "radius": 800,
+    "percent": 100,
+    "budget": 2456,
+    "unsupported": [],
+    "onsite_menu_fails": false,
+    "joint_menu_fails": false,
+    "menu_witness": [],
+    "onsite_menu_witness": [],
+    "joint": {
+      "status": "time_limit",
+      "solver_status": 9,
+      "seconds": 59.18795209999735,
+      "bound": null,
+      "objective": 2456.0,
+      "gap": null,
+      "nodes": 0.0,
+      "mode": "full",
+      "n_pool": 298,
+      "n_laminar": null,
+      "lazy_supports": [],
+      "minutes_limit": 0.36666666666666664,
+      "new_capital": 277.0,
+      "original_capital": 2179.0,
+      "access_units": 0,
+      "access_groups": {},
+      "original_graph": {
+        "total_deficit": 0,
+        "worst_period_deficit": 0,
+        "unmet_periods": 0,
+        "periods": 526,
+        "legal_access": true,
+        "total_cost": 2456.0,
+        "new_cost": 277.0,
+        "onsite_count": 368,
+        "new_count": 19,
+        "worst": null
+      },
+      "plan": "phase_access_100_0.npy"
+    },
+    "classification": "within_budget"
+  },
+  "phase_access_100_1": {
+    "case": "access_100",
+    "ratio": "6/5",
+    "right": false,
+    "radius": 800,
+    "percent": 100,
+    "budget": 2456,
+    "unsupported": [],
+    "onsite_menu_fails": true,
+    "joint_menu_fails": false,
+    "menu_witness": [],
+    "onsite_menu_witness": [
+      {
+        "demand_cells": [
+          1241
+        ],
+        "supply_indices": [
+          2579,
+          5641
+        ],
+        "demand": 47,
+        "capacity": 46,
+        "deficit": 1,
+        "rhs": 5,
+        "period": 215
+      }
+    ],
+    "joint": {
+      "status": "time_limit",
+      "solver_status": 9,
+      "seconds": 54.870148699999845,
+      "bound": null,
+      "objective": 2456.0,
+      "gap": null,
+      "nodes": 0.0,
+      "mode": "full",
+      "n_pool": 385,
+      "n_laminar": null,
+      "lazy_supports": [],
+      "minutes_limit": 0.36666666666666664,
+      "new_capital": 277.0,
+      "original_capital": 2179.0,
+      "access_units": 0,
+      "access_groups": {},
+      "original_graph": {
+        "total_deficit": 0,
+        "worst_period_deficit": 0,
+        "unmet_periods": 0,
+        "periods": 526,
+        "legal_access": true,
+        "total_cost": 2456.0,
+        "new_cost": 277.0,
+        "onsite_count": 368,
+        "new_count": 19,
+        "worst": null
+      },
+      "plan": "phase_access_100_1.npy"
+    },
+    "classification": "within_budget"
+  },
+  "phase_access_100_2": {
+    "case": "access_100",
+    "ratio": "45/37",
+    "right": true,
+    "radius": 800,
+    "percent": 100,
+    "budget": 2456,
+    "unsupported": [],
+    "onsite_menu_fails": true,
+    "joint_menu_fails": true,
+    "menu_witness": [
+      {
+        "demand_cells": [
+          2563
+        ],
+        "supply_indices": [
+          634,
+          1316,
+          2064,
+          2962,
+          6963
+        ],
+        "demand": 181,
+        "capacity": 180,
+        "deficit": 1,
+        "rhs": 25,
+        "period": 240
+      }
+    ],
+    "onsite_menu_witness": [
+      {
+        "demand_cells": [
+          1241
+        ],
+        "supply_indices": [
+          2579,
+          5641
+        ],
+        "demand": 48,
+        "capacity": 46,
+        "deficit": 2,
+        "rhs": 6,
+        "period": 215
+      }
+    ],
+    "classification": "joint_menu"
+  },
+  "phase_access_100_3": {
+    "case": "access_100",
+    "ratio": "3/2",
+    "right": false,
+    "radius": 800,
+    "percent": 100,
+    "budget": 2456,
+    "unsupported": [],
+    "onsite_menu_fails": true,
+    "joint_menu_fails": true,
+    "menu_witness": [
+      {
+        "demand_cells": [
+          1241
+        ],
+        "supply_indices": [
+          2579,
+          5641
+        ],
+        "demand": 56,
+        "capacity": 54,
+        "deficit": 2,
+        "rhs": 14,
+        "period": 47
+      }
+    ],
+    "onsite_menu_witness": [
+      {
+        "demand_cells": [
+          1155,
+          1188
+        ],
+        "supply_indices": [
+          508,
+          1422,
+          5555,
+          5588,
+          5625
+        ],
+        "demand": 47,
+        "capacity": 42,
+        "deficit": 5,
+        "rhs": 13,
+        "period": 39
+      }
+    ],
+    "classification": "joint_menu"
+  },
+  "phase_access_150_0": {
+    "case": "access_150",
+    "ratio": "11/10",
+    "right": false,
+    "radius": 800,
+    "percent": 150,
+    "budget": 2456,
+    "unsupported": [],
+    "onsite_menu_fails": false,
+    "joint_menu_fails": false,
+    "menu_witness": [],
+    "onsite_menu_witness": [],
+    "joint": {
+      "status": "time_limit",
+      "solver_status": 9,
+      "seconds": 54.48605620000308,
+      "bound": null,
+      "objective": 2456.0,
+      "gap": null,
+      "nodes": 0.0,
+      "mode": "full",
+      "n_pool": 298,
+      "n_laminar": null,
+      "lazy_supports": [],
+      "minutes_limit": 0.36666666666666664,
+      "new_capital": 277.0,
+      "original_capital": 2179.0,
+      "access_units": 0,
+      "access_groups": {},
+      "original_graph": {
+        "total_deficit": 0,
+        "worst_period_deficit": 0,
+        "unmet_periods": 0,
+        "periods": 526,
+        "legal_access": true,
+        "total_cost": 2456.0,
+        "new_cost": 277.0,
+        "onsite_count": 368,
+        "new_count": 19,
+        "worst": null
+      },
+      "plan": "phase_access_150_0.npy"
+    },
+    "classification": "within_budget"
+  },
+  "phase_access_150_1": {
+    "case": "access_150",
+    "ratio": "6/5",
+    "right": false,
+    "radius": 800,
+    "percent": 150,
+    "budget": 2456,
+    "unsupported": [],
+    "classification": "within_budget",
+    "proof": "v12_reference20_monotonicity"
+  },
+  "phase_access_150_2": {
+    "case": "access_150",
+    "ratio": "45/37",
+    "right": true,
+    "radius": 800,
+    "percent": 150,
+    "budget": 2456,
+    "unsupported": [],
+    "classification": "joint_menu",
+    "proof": "highest_menu_spatial_cut",
+    "menu_witness": [
+      {
+        "cells": [
+          2563
+        ],
+        "period": 240,
+        "demand": 181,
+        "capacity": 180
+      }
+    ]
+  },
+  "phase_access_150_3": {
+    "case": "access_150",
+    "ratio": "3/2",
+    "right": false,
+    "radius": 800,
+    "percent": 150,
+    "budget": 2456,
+    "unsupported": [],
+    "classification": "joint_menu",
+    "proof": "highest_menu_spatial_cut",
+    "menu_witness": [
+      {
+        "cells": [
+          18
+        ],
+        "period": 493,
+        "demand": 63,
+        "capacity": 60
+      }
+    ]
+  },
+  "phase_radius_500_1": {
+    "case": "radius_500",
+    "ratio": "6/5",
+    "right": false,
+    "radius": 500,
+    "percent": 100,
+    "budget": 2456,
+    "unsupported": [],
+    "onsite_menu_fails": true,
+    "joint_menu_fails": false,
+    "menu_witness": [],
+    "onsite_menu_witness": [
+      {
+        "demand_cells": [
+          795
+        ],
+        "supply_indices": [
+          1619,
+          5168,
+          5195,
+          5196,
+          5227
+        ],
+        "demand": 125,
+        "capacity": 118,
+        "deficit": 7,
+        "rhs": 11,
+        "period": 40
+      }
+    ],
+    "joint": {
+      "status": "time_limit",
+      "solver_status": 9,
+      "seconds": 30.9199351999996,
+      "bound": null,
+      "objective": null,
+      "gap": null,
+      "nodes": 0.0,
+      "mode": "full",
+      "n_pool": 790,
+      "n_laminar": null,
+      "lazy_supports": [
+        [
+          668,
+          699
+        ]
+      ],
+      "minutes_limit": 0.36666666666666664
+    },
+    "classification": "unresolved"
+  },
+  "phase_radius_650_1": {
+    "case": "radius_650",
+    "ratio": "6/5",
+    "right": false,
+    "radius": 650,
+    "percent": 100,
+    "budget": 2456,
+    "unsupported": [],
+    "onsite_menu_fails": true,
+    "joint_menu_fails": false,
+    "menu_witness": [],
+    "onsite_menu_witness": [
+      {
+        "demand_cells": [
+          877
+        ],
+        "supply_indices": [
+          1662,
+          5277
+        ],
+        "demand": 29,
+        "capacity": 28,
+        "deficit": 1,
+        "rhs": 5,
+        "period": 216
+      }
+    ],
+    "joint": {
+      "status": "time_limit",
+      "solver_status": 9,
+      "seconds": 30.314694699998654,
+      "bound": null,
+      "objective": null,
+      "gap": null,
+      "nodes": 0.0,
+      "mode": "full",
+      "n_pool": 546,
+      "n_laminar": null,
+      "lazy_supports": [
+        [
+          1511,
+          1512,
+          1559,
+          1882
+        ]
+      ],
+      "minutes_limit": 0.36666666666666664
+    },
+    "classification": "unresolved"
+  },
+  "phase_radius_1000_1": {
+    "case": "radius_1000",
+    "ratio": "6/5",
+    "right": false,
+    "radius": 1000,
+    "percent": 100,
+    "budget": 2456,
+    "unsupported": [],
+    "onsite_menu_fails": true,
+    "joint_menu_fails": false,
+    "menu_witness": [],
+    "onsite_menu_witness": [
+      {
+        "demand_cells": [
+          1172,
+          2479
+        ],
+        "supply_indices": [
+          323,
+          2181,
+          3088,
+          5572,
+          6878,
+          6879,
+          6893
+        ],
+        "demand": 119,
+        "capacity": 117,
+        "deficit": 2,
+        "rhs": 14,
+        "period": 47
+      }
+    ],
+    "joint": {
+      "status": "time_limit",
+      "solver_status": 9,
+      "seconds": 56.22211299999981,
+      "bound": null,
+      "objective": 2456.0,
+      "gap": null,
+      "nodes": 0.0,
+      "mode": "full",
+      "n_pool": 222,
+      "n_laminar": null,
+      "lazy_supports": [],
+      "minutes_limit": 0.36666666666666664,
+      "new_capital": 277.0,
+      "original_capital": 2179.0,
+      "access_units": 0,
+      "access_groups": {},
+      "original_graph": {
+        "total_deficit": 0,
+        "worst_period_deficit": 0,
+        "unmet_periods": 0,
+        "periods": 526,
+        "legal_access": true,
+        "total_cost": 2456.0,
+        "new_cost": 277.0,
+        "onsite_count": 368,
+        "new_count": 19,
+        "worst": null
+      },
+      "plan": "phase_radius_1000_1.npy"
+    },
+    "classification": "within_budget"
+  },
+  "phase_onsite_2_1": {
+    "case": "onsite_2",
+    "ratio": "6/5",
+    "right": false,
+    "radius": 800,
+    "percent": 100,
+    "budget": 2456,
+    "unsupported": [],
+    "onsite_menu_fails": true,
+    "joint_menu_fails": true,
+    "menu_witness": [
+      {
+        "demand_cells": [
+          2563
+        ],
+        "supply_indices": [
+          634,
+          1316,
+          2064,
+          2962,
+          6963
+        ],
+        "demand": 178,
+        "capacity": 172,
+        "deficit": 6,
+        "rhs": 22,
+        "period": 240
+      }
+    ],
+    "onsite_menu_witness": [
+      {
+        "demand_cells": [
+          1084
+        ],
+        "supply_indices": [
+          2528,
+          5484,
+          5508
+        ],
+        "demand": 32,
+        "capacity": 30,
+        "deficit": 2,
+        "rhs": 4,
+        "period": 207
+      }
+    ],
+    "classification": "joint_menu"
+  },
+  "phase_new_4_1": {
+    "case": "new_4",
+    "ratio": "6/5",
+    "right": false,
+    "radius": 800,
+    "percent": 100,
+    "budget": 2456,
+    "unsupported": [],
+    "onsite_menu_fails": true,
+    "joint_menu_fails": true,
+    "menu_witness": [
+      {
+        "demand_cells": [
+          2563
+        ],
+        "supply_indices": [
+          634,
+          1316,
+          2064,
+          2962,
+          6963
+        ],
+        "demand": 178,
+        "capacity": 176,
+        "deficit": 2,
+        "rhs": 22,
+        "period": 240
+      }
+    ],
+    "onsite_menu_witness": [
+      {
+        "demand_cells": [
+          1241
+        ],
+        "supply_indices": [
+          2579,
+          5641
+        ],
+        "demand": 47,
+        "capacity": 46,
+        "deficit": 1,
+        "rhs": 5,
+        "period": 215
+      }
+    ],
+    "classification": "joint_menu"
+  },
+  "phase_thin_1": {
+    "case": "thin",
+    "ratio": "6/5",
+    "right": false,
+    "radius": 800,
+    "percent": 100,
+    "budget": 2456,
+    "unsupported": [],
+    "onsite_menu_fails": true,
+    "joint_menu_fails": true,
+    "menu_witness": [
+      {
+        "demand_cells": [
+          1241
+        ],
+        "supply_indices": [
+          2579,
+          5641
+        ],
+        "demand": 47,
+        "capacity": 46,
+        "deficit": 1,
+        "rhs": 5,
+        "period": 215
+      }
+    ],
+    "onsite_menu_witness": [
+      {
+        "demand_cells": [
+          1241
+        ],
+        "supply_indices": [
+          2579,
+          5641
+        ],
+        "demand": 47,
+        "capacity": 46,
+        "deficit": 1,
+        "rhs": 5,
+        "period": 215
+      }
+    ],
+    "classification": "joint_menu"
+  },
+  "phase_price_2_1": {
+    "case": "price_2",
+    "ratio": "6/5",
+    "right": false,
+    "radius": 800,
+    "percent": 100,
+    "budget": 2456,
+    "unsupported": [],
+    "onsite_menu_fails": true,
+    "joint_menu_fails": false,
+    "menu_witness": [],
+    "onsite_menu_witness": [
+      {
+        "demand_cells": [
+          1241
+        ],
+        "supply_indices": [
+          2579,
+          5641
+        ],
+        "demand": 47,
+        "capacity": 46,
+        "deficit": 1,
+        "rhs": 5,
+        "period": 215
+      }
+    ],
+    "analytic_budget_bound": 2733,
+    "classification": "budget"
+  }
+}

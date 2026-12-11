@@ -1,0 +1,163 @@
+{
+  "status": "unfinished_interval",
+  "feasible_lower_multiplier": "164/137",
+  "structural_upper": {
+    "cell": 283,
+    "raw_peak": 65,
+    "maximum_reachable_capacity": 80,
+    "groups": [
+      57
+    ],
+    "bound": "16/13"
+  },
+  "queries": [
+    {
+      "method": "native",
+      "status": "optimal",
+      "cost": 1199,
+      "rounds": 26,
+      "lower_bound": 1199,
+      "seconds": 5.378906900001311,
+      "search": {
+        "largest_frontier": 198
+      },
+      "multiplier": "16/13",
+      "admissible_under_budget": false
+    },
+    {
+      "method": "native",
+      "status": "optimal",
+      "cost": 0,
+      "rounds": 1,
+      "lower_bound": 0,
+      "seconds": 14.436949299999469,
+      "search": {
+        "largest_frontier": 0
+      },
+      "multiplier": "157/255",
+      "admissible_under_budget": true
+    },
+    {
+      "method": "native",
+      "status": "optimal",
+      "cost": 0,
+      "rounds": 1,
+      "lower_bound": 0,
+      "seconds": 15.794073700000808,
+      "search": {
+        "largest_frontier": 0
+      },
+      "multiplier": "12/13",
+      "admissible_under_budget": true
+    },
+    {
+      "method": "native",
+      "status": "optimal",
+      "cost": 316,
+      "rounds": 1,
+      "lower_bound": 316,
+      "seconds": 15.0847743000013,
+      "search": {
+        "largest_frontier": 8
+      },
+      "multiplier": "14/13",
+      "admissible_under_budget": true
+    },
+    {
+      "method": "native",
+      "status": "optimal",
+      "cost": 656,
+      "rounds": 1,
+      "lower_bound": 656,
+      "seconds": 16.114784999999756,
+      "search": {
+        "largest_frontier": 9
+      },
+      "multiplier": "262/227",
+      "admissible_under_budget": true
+    },
+    {
+      "method": "native",
+      "status": "optimal",
+      "cost": 858,
+      "rounds": 2,
+      "lower_bound": 858,
+      "seconds": 15.929013900000427,
+      "search": {
+        "largest_frontier": 54
+      },
+      "multiplier": "31/26",
+      "admissible_under_budget": true
+    },
+    {
+      "method": "native",
+      "status": "optimal",
+      "cost": 1022,
+      "rounds": 2,
+      "lower_bound": 1022,
+      "seconds": 15.295892599999206,
+      "search": {
+        "largest_frontier": 164
+      },
+      "multiplier": "292/241",
+      "admissible_under_budget": false
+    },
+    {
+      "method": "native",
+      "status": "optimal",
+      "cost": 974,
+      "rounds": 1,
+      "lower_bound": 974,
+      "seconds": 14.055104900000515,
+      "search": {
+        "largest_frontier": 164
+      },
+      "multiplier": "113/94",
+      "admissible_under_budget": false
+    },
+    {
+      "method": "native",
+      "status": "optimal",
+      "cost": 876,
+      "rounds": 1,
+      "lower_bound": 876,
+      "seconds": 11.935134999999718,
+      "search": {
+        "largest_frontier": 54
+      },
+      "multiplier": "164/137",
+      "admissible_under_budget": true
+    }
+  ],
+  "budget": 876,
+  "algorithm_seconds": 124.3380146999989,
+  "source_sha256": "690afdf4ee1635a461aa70ccb9d0180a4f818e84387baa4e6f6bc248047931a2",
+  "original_request": {
+    "method": "native",
+    "status": "infeasible",
+    "cost": null,
+    "rounds": 0,
+    "origin": "spatial_proof",
+    "proof": {
+      "kind": "spatial_policy_cut",
+      "cells": [
+        283
+      ],
+      "period": 55,
+      "demand": 85,
+      "upper": 80,
+      "free_access_upper": 80,
+      "deficit": 5,
+      "bottleneck": "menu_or_support",
+      "groups": [],
+      "certificates_refuted": 4
+    },
+    "seconds": 0.002025800000410527,
+    "search": {},
+    "multiplier": "13/10"
+  },
+  "historical_pool_used": false,
+  "optimization_backends_imported": [],
+  "requested_multiplier": "13/10",
+  "total_seconds": 124.38233330000003
+}

@@ -1,0 +1,69 @@
+{
+  "status": "certified_saved_optimum",
+  "objective": 2456,
+  "source": "E:\\PythonProject\\NCREB-四城完整实验-20261102\\research\\four_methods_batch_20261109\\jobs\\shanghai_CR-BBC\\result.json",
+  "source_record": {
+    "policy": "joint",
+    "pressure_percent": 120,
+    "access_percent": 100,
+    "bound": 2456.0,
+    "status": "optimal",
+    "cost": 2456,
+    "origin": "optimizer",
+    "seconds": 0.16460779999999886,
+    "pool_size": 351,
+    "plan_hash": "c336dbe25a8914c3cd2e79b796926478899aca0862d2696bf23a5749ca16e18b",
+    "plan": "joint_120_100_c336dbe25a8914c3cd2e79b796926478899aca0862d2696bf23a5749ca16e18b.npy",
+    "new_sites": 19,
+    "expansions": 368,
+    "access_used": 1050,
+    "original_graph_verified": true
+  },
+  "holdout_audit": {
+    "total_deficit": 51,
+    "worst_period_deficit": 3,
+    "unmet_periods": 36,
+    "periods": 233,
+    "legal_access": true,
+    "total_cost": 2456.0,
+    "new_cost": 277.0,
+    "onsite_count": 368,
+    "new_count": 19,
+    "worst": {
+      "demand_cells": [
+        356,
+        417,
+        605,
+        2693
+      ],
+      "supply_indices": [
+        794,
+        2012,
+        2110,
+        2942,
+        4756,
+        4817,
+        5005,
+        7093
+      ],
+      "demand": 23,
+      "capacity": 20,
+      "deficit": 3,
+      "rhs": 3,
+      "period": 221
+    }
+  },
+  "plan": "reference20.npy",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 526,
+    "legal_access": true,
+    "total_cost": 2456.0,
+    "new_cost": 277.0,
+    "onsite_count": 368,
+    "new_count": 19,
+    "worst": null
+  }
+}

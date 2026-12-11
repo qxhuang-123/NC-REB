@@ -1,0 +1,78 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 36.27234789999966,
+  "bound": 4975.0,
+  "objective": 4975.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "rolling_first_2_against_next20",
+  "seeded_cuts": 857,
+  "separated_supports": [
+    [
+      2902,
+      2905,
+      2906,
+      2908,
+      2909,
+      2912,
+      2913,
+      2914,
+      2915,
+      2916,
+      2918
+    ],
+    [
+      2256,
+      2259,
+      2260,
+      2264,
+      2265,
+      2273
+    ],
+    [
+      2890,
+      2891,
+      2895,
+      2896
+    ],
+    [
+      539,
+      554
+    ],
+    [
+      1992,
+      1993
+    ],
+    [
+      3123,
+      3124
+    ],
+    [
+      2815,
+      2816
+    ],
+    [
+      132,
+      135
+    ]
+  ],
+  "mode": "full",
+  "capital_budget": null,
+  "demand_sha256": "85e9d84407c50f89e94a1c17a935c24c9ccc02d2f45edf01c68d7a68b9969e4e",
+  "contract_periods": 350,
+  "plan": "rolling_first_2_against_next20.npy",
+  "plan_sha256": "53f6e65c64b825f2260d64e8d15aaa71b396b6fd6ce7a61d47dad768239bc295",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 350,
+    "legal_access": true,
+    "total_cost": 4975.0,
+    "new_cost": 104.0,
+    "onsite_count": 886,
+    "new_count": 8,
+    "worst": null
+  }
+}

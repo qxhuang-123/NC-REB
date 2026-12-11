@@ -1,0 +1,2673 @@
+{
+  "seconds": 0.7705075999983819,
+  "source_sha256": "690afdf4ee1635a461aa70ccb9d0180a4f818e84387baa4e6f6bc248047931a2",
+  "stats": {
+    "optimal": 14,
+    "needs_integer_search": 42,
+    "infeasible": 98
+  },
+  "records": [
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 200,
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_plan",
+      "witness": null
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 175,
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_plan",
+      "witness": null
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 150,
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_plan",
+      "witness": null
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 125,
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_plan",
+      "witness": null
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 100,
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_plan",
+      "witness": null
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 75,
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_plan",
+      "witness": null
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 50,
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_plan",
+      "witness": null
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 105,
+      "access_percent": 200,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 105,
+      "access_percent": 175,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 105,
+      "access_percent": 150,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 105,
+      "access_percent": 125,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 105,
+      "access_percent": 100,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 105,
+      "access_percent": 75,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 105,
+      "access_percent": 50,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 110,
+      "access_percent": 200,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 110,
+      "access_percent": 175,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 110,
+      "access_percent": 150,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 110,
+      "access_percent": 125,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 110,
+      "access_percent": 100,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 110,
+      "access_percent": 75,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 110,
+      "access_percent": 50,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 115,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 75,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 3,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 4
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 115,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 75,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 3,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 4
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 115,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 75,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 3,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 4
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 115,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 75,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 3,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 4
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 115,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 75,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 3,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 4
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 115,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 75,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 3,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 4
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 115,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 75,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 3,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 4
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 120,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 78,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 6,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 8
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 120,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 78,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 6,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 8
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 120,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 78,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 6,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 8
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 120,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 78,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 6,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 8
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 120,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 78,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 6,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 8
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 120,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 78,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 6,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 8
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 120,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 78,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 6,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 8
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 125,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 82,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 10,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 14
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 125,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 82,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 10,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 14
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 125,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 82,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 10,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 14
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 125,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 82,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 10,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 14
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 125,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 82,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 10,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 14
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 125,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 82,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 10,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 14
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 125,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 82,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 10,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 14
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 130,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 85,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 13,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 20
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 130,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 85,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 13,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 20
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 130,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 85,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 13,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 20
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 130,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 85,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 13,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 20
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 130,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 85,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 13,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 20
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 130,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 85,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 13,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 20
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 130,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 85,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 13,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 20
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 135,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 88,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 16,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 30
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 135,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 88,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 16,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 30
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 135,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 88,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 16,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 30
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 135,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 88,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 16,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 30
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 135,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 88,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 16,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 30
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 135,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 88,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 16,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 30
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 135,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 88,
+        "upper": 72,
+        "free_access_upper": 72,
+        "deficit": 16,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 31
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 140,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 357,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 23,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 36
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 140,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 357,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 23,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 36
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 140,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 357,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 23,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 36
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 140,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 357,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 23,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 36
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 140,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 357,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 23,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 36
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 140,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 357,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 23,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 36
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 140,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 357,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 23,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 37
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 145,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 36,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 46
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 145,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 36,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 46
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 145,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 36,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 46
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 145,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 36,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 46
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 145,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 36,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 46
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 145,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 36,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 46
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 145,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 36,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 48
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 150,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 49,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 56
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 150,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 49,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 56
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 150,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 49,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 56
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 150,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 49,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 56
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 150,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 49,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 56
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 150,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 49,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 57
+      }
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 150,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 49,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 58
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 100,
+      "access_percent": 200,
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_plan",
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 100,
+      "access_percent": 175,
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_plan",
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 100,
+      "access_percent": 150,
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_plan",
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 100,
+      "access_percent": 125,
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_plan",
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 100,
+      "access_percent": 100,
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_plan",
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 100,
+      "access_percent": 75,
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_plan",
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 100,
+      "access_percent": 50,
+      "status": "optimal",
+      "cost": 0,
+      "origin": "zero_plan",
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 105,
+      "access_percent": 200,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 105,
+      "access_percent": 175,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 105,
+      "access_percent": 150,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 105,
+      "access_percent": 125,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 105,
+      "access_percent": 100,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 105,
+      "access_percent": 75,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 105,
+      "access_percent": 50,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 110,
+      "access_percent": 200,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 110,
+      "access_percent": 175,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 110,
+      "access_percent": 150,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 110,
+      "access_percent": 125,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 110,
+      "access_percent": 100,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 110,
+      "access_percent": 75,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 110,
+      "access_percent": 50,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 115,
+      "access_percent": 200,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 115,
+      "access_percent": 175,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 115,
+      "access_percent": 150,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 115,
+      "access_percent": 125,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 115,
+      "access_percent": 100,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 115,
+      "access_percent": 75,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 115,
+      "access_percent": 50,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 120,
+      "access_percent": 200,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 120,
+      "access_percent": 175,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 120,
+      "access_percent": 150,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 120,
+      "access_percent": 125,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 120,
+      "access_percent": 100,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 120,
+      "access_percent": 75,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 120,
+      "access_percent": 50,
+      "status": "needs_integer_search",
+      "cost": null,
+      "origin": null,
+      "witness": null
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 125,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 82,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 2,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 2
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 125,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 82,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 2,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 2
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 125,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 82,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 2,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 2
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 125,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 82,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 2,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 2
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 125,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 82,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 2,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 2
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 125,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 82,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 2,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 2
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 125,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 82,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 2,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 2
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 130,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 85,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 5,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 4
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 130,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 85,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 5,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 4
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 130,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 85,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 5,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 4
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 130,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 85,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 5,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 4
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 130,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 85,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 5,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 4
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 130,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 85,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 5,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 4
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 130,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 85,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 5,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 8
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 135,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 88,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 8,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 6
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 135,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 88,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 8,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 6
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 135,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 88,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 8,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 6
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 135,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 88,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 8,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 6
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 135,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 88,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 8,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 6
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 135,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 88,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 8,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 6
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 135,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 88,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 8,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 16
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 140,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 91,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 11,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 9
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 140,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 91,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 11,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 9
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 140,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 91,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 11,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 9
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 140,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 91,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 11,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 9
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 140,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 91,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 11,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 9
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 140,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 91,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 11,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 11
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 140,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 91,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 11,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 21
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 145,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 20,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 11
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 145,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 20,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 11
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 145,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 20,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 11
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 145,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 20,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 11
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 145,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 20,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 11
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 145,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 20,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 15
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 145,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 20,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 25
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 150,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 33,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 13
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 150,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 33,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 13
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 150,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 33,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 13
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 150,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 33,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 13
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 150,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 33,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 13
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 150,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 33,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 18
+      }
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 150,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "origin": "direct_spatial_cut",
+      "witness": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 33,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 29
+      }
+    }
+  ],
+  "original_graph_flows": 525,
+  "optimization_backends_imported": []
+}

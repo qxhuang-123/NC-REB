@@ -1,0 +1,49 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 30.45341449999978,
+  "bound": 1124.0,
+  "objective": 1124.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "right_joint_onsite_menu_plus6_plus8",
+  "seeded_cuts": 134,
+  "separated_supports": [
+    [
+      1102,
+      1105,
+      1106,
+      1107,
+      1109,
+      1116,
+      1121,
+      1122,
+      1124
+    ],
+    [
+      737,
+      738
+    ]
+  ],
+  "mode": "full",
+  "capital_budget": null,
+  "intervention": "onsite_menu_plus6_plus8",
+  "baseline_policy": "joint",
+  "ratio": "16/13",
+  "right_contract": true,
+  "edited_groups": {},
+  "intervention_cost_note": "Menu capital only; access and reachability change costs unpriced.",
+  "plan": "right_joint_onsite_menu_plus6_plus8.npy",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 525,
+    "legal_access": true,
+    "total_cost": 1124.0,
+    "new_cost": 75.0,
+    "onsite_count": 129,
+    "new_count": 5,
+    "worst": null
+  }
+}

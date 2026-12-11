@@ -1,7 +1,7 @@
 {
-  "title": "NC-REB reproducibility code for common-capital EV charging infrastructure planning",
+  "title": "NC-REB: common-investment planning and exact CICA certification",
   "upload_type": "software",
-  "description": "Exact formulations and CR-BBC implementation, frozen four-city results and resource protocol. Source data is distributed separately.",
+  "description": "Code, four-city planning inputs and recorded results for CICA, explicit-flow Gurobi-MIP, ordinary Benders and component Benders. Original historical release remains v0.1.0. Manuscript PDF and LaTeX are excluded.",
   "creators": [
     {
       "name": "qxhuang-123"

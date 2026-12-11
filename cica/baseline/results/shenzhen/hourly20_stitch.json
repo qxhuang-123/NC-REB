@@ -1,0 +1,24 @@
+{
+  "status": "constructed",
+  "optimum_hours": 525,
+  "distinct_rows": 525,
+  "seconds": 259.6219890000002,
+  "quota_excess": 0,
+  "exceeding_groups": 0,
+  "demand_sha256": "8b7d590b690f9c5518c8165fc4f80abebf3ab7c8d21ec0adbb37ceae73f77597",
+  "contract_periods": 525,
+  "plan": "hourly20_stitch.npy",
+  "plan_sha256": "29fd065ff633b6ce4131f97cacbed176540a0cac66e7601eefec2ed21d41d181",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 525,
+    "legal_access": true,
+    "total_cost": 1089.0,
+    "new_cost": 193.0,
+    "onsite_count": 139,
+    "new_count": 11,
+    "worst": null
+  }
+}

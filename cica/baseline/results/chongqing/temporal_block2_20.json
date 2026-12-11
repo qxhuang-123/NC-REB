@@ -1,0 +1,39 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 21.96836340000118,
+  "bound": 4266.0,
+  "objective": 4266.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "temporal_block2_20",
+  "seeded_cuts": 802,
+  "separated_supports": [
+    [
+      2256,
+      2259,
+      2260,
+      2264,
+      2265,
+      2273
+    ]
+  ],
+  "mode": "full",
+  "capital_budget": null,
+  "demand_sha256": "89cceb0e7b8e3fe5973cb498320fa1305e4aafe3bb4e343673fa4349ed4d501a",
+  "contract_periods": 175,
+  "plan": "temporal_block2_20.npy",
+  "plan_sha256": "d16bfbc7207a68c80825e876f1bee3b330b89b853c36a150cab35dc06b727e8c",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 175,
+    "legal_access": true,
+    "total_cost": 4266.0,
+    "new_cost": 104.0,
+    "onsite_count": 764,
+    "new_count": 8,
+    "worst": null
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 40.845913299999665,
+  "bound": 1852.0,
+  "objective": 1852.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "support600_onsite_singleton_endpoint",
+  "seeded_cuts": 386,
+  "separated_supports": [
+    [
+      1216,
+      1249
+    ],
+    [
+      1848,
+      1849
+    ],
+    [
+      2366,
+      2381
+    ],
+    [
+      2493,
+      2494
+    ],
+    [
+      2290,
+      2330
+    ],
+    [
+      2253,
+      2269,
+      2270,
+      2291
+    ],
+    [
+      1622,
+      1623,
+      1661
+    ],
+    [
+      2254,
+      2271
+    ],
+    [
+      283,
+      302
+    ],
+    [
+      1688,
+      1689
+    ],
+    [
+      747,
+      748
+    ],
+    [
+      2102,
+      2126
+    ]
+  ],
+  "mode": "full",
+  "capital_budget": null,
+  "demand_sha256": "1aca2f5068c4ff278f3875bbd79b6c4597d8bd01cc06853b9dda0ea1f403b5d1",
+  "contract_periods": 526,
+  "plan": "support600_onsite_singleton_endpoint.npy",
+  "plan_sha256": "d74867f923cc8d2b789c72b55e031871db70ff9bf50de5a0aedadce2d7ddb1de",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 526,
+    "legal_access": true,
+    "total_cost": 1852.0,
+    "new_cost": 0.0,
+    "onsite_count": 368,
+    "new_count": 0,
+    "worst": null
+  }
+}

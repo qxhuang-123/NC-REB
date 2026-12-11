@@ -1,0 +1,30 @@
+{
+  "status": "feasible",
+  "solver_status": 10,
+  "seconds": 23.429756300000008,
+  "bound": null,
+  "objective": 1199.0,
+  "gap": null,
+  "nodes": 0.0,
+  "tag": "support1000_joint_singleton_endpoint",
+  "seeded_cuts": 53,
+  "separated_supports": [],
+  "mode": "full",
+  "capital_budget": null,
+  "demand_sha256": "f6ef06478e9e0b42f6ff6b93806e699788898c86b5d00e5f3951aff98c68a942",
+  "contract_periods": 525,
+  "plan": "support1000_joint_singleton_endpoint.npy",
+  "plan_sha256": "685f6431446209fafd4b1dc65fa8065362cf383a0b2a42834efc43842983ea7d",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 525,
+    "legal_access": true,
+    "total_cost": 1199.0,
+    "new_cost": 291.0,
+    "onsite_count": 139,
+    "new_count": 17,
+    "worst": null
+  }
+}

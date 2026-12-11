@@ -1,0 +1,149 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 61.97497199999998,
+  "bound": 2743.0,
+  "objective": 2743.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "right_joint_radius1000",
+  "seeded_cuts": 453,
+  "separated_supports": [
+    [
+      635,
+      656
+    ],
+    [
+      2046,
+      2063
+    ],
+    [
+      2254,
+      2278,
+      2294
+    ],
+    [
+      248,
+      263,
+      264,
+      265,
+      279
+    ],
+    [
+      1868,
+      1885,
+      1903
+    ],
+    [
+      1379,
+      1401
+    ],
+    [
+      2109,
+      2125,
+      2142,
+      2156
+    ],
+    [
+      2325,
+      2356
+    ],
+    [
+      2143,
+      2144,
+      2158,
+      2159,
+      2180
+    ],
+    [
+      2132,
+      2133,
+      2152
+    ],
+    [
+      569,
+      596,
+      597
+    ],
+    [
+      2150,
+      2170
+    ],
+    [
+      2556,
+      2562,
+      2569
+    ],
+    [
+      662,
+      689,
+      720
+    ],
+    [
+      719,
+      745,
+      746
+    ],
+    [
+      2121,
+      2135,
+      2175
+    ],
+    [
+      2369,
+      2377
+    ],
+    [
+      2143,
+      2144,
+      2158,
+      2159
+    ],
+    [
+      2339,
+      2369,
+      2377
+    ],
+    [
+      2339,
+      2369
+    ],
+    [
+      2194,
+      2244
+    ],
+    [
+      1200,
+      1223
+    ],
+    [
+      619,
+      638
+    ],
+    [
+      2557,
+      2563
+    ]
+  ],
+  "mode": "full",
+  "capital_budget": null,
+  "intervention": "radius1000",
+  "baseline_policy": "joint",
+  "ratio": "17/14",
+  "right_contract": true,
+  "edited_groups": {},
+  "intervention_cost_note": "Menu capital only; access and reachability change costs unpriced.",
+  "plan": "right_joint_radius1000.npy",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 527,
+    "legal_access": true,
+    "total_cost": 2743.0,
+    "new_cost": 283.0,
+    "onsite_count": 420,
+    "new_count": 21,
+    "worst": null
+  }
+}

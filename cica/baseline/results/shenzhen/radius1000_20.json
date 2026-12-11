@@ -1,0 +1,35 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 44.21470049999971,
+  "bound": 426.0,
+  "objective": 426.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "radius1000_20",
+  "seeded_cuts": 48,
+  "separated_supports": [
+    [
+      951,
+      952
+    ]
+  ],
+  "mode": "full",
+  "capital_budget": null,
+  "demand_sha256": "8b7d590b690f9c5518c8165fc4f80abebf3ab7c8d21ec0adbb37ceae73f77597",
+  "contract_periods": 525,
+  "plan": "radius1000_20.npy",
+  "plan_sha256": "2079ee08435e98a91cd546578aeb01547c5fc88b91433536eeeeef3744093012",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 525,
+    "legal_access": true,
+    "total_cost": 426.0,
+    "new_cost": 98.0,
+    "onsite_count": 53,
+    "new_count": 6,
+    "worst": null
+  }
+}

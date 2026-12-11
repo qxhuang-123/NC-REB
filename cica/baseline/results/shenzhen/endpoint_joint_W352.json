@@ -1,0 +1,32 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 33.01524010000048,
+  "bound": 352.0,
+  "objective": 352.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "endpoint_joint_W352",
+  "seeded_cuts": 69,
+  "separated_supports": [],
+  "mode": "full",
+  "capital_budget": 352,
+  "ratio": "11/10",
+  "nominal_growth_percent": 10.0,
+  "demand_sha256": "a21765a12ff53c4a35e2905871981358a0757987eed29bc0393432098e91a8ae",
+  "contract_periods": 525,
+  "plan": "endpoint_joint_W352.npy",
+  "plan_sha256": "2066196ad8551875a0cdd58956195cce6990158f4c875c0e55d2137b814c31c4",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 525,
+    "legal_access": true,
+    "total_cost": 352.0,
+    "new_cost": 0.0,
+    "onsite_count": 62,
+    "new_count": 0,
+    "worst": null
+  }
+}

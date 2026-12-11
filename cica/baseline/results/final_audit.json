@@ -1,0 +1,110 @@
+[
+  {
+    "city": "shenzhen",
+    "boundaries": {
+      "onsite": {
+        "multiplier": "11/10",
+        "capital": 352.0,
+        "simultaneous_right_changes": 29818,
+        "cells": [
+          1436
+        ],
+        "next_demand": 45,
+        "max_menu_capacity_without_access": 44
+      },
+      "joint": {
+        "multiplier": "16/13",
+        "capital": 1199.0,
+        "simultaneous_right_changes": 18957,
+        "cells": [
+          283
+        ],
+        "next_demand": 81,
+        "max_menu_capacity_without_access": 80
+      }
+    },
+    "cover_new_minimum": 183.0,
+    "cover_completion_total": 876.0
+  },
+  {
+    "city": "beijing",
+    "boundaries": {
+      "onsite": {
+        "multiplier": "15/14",
+        "capital": 1909.0,
+        "simultaneous_right_changes": 18687,
+        "cells": [
+          2372
+        ],
+        "next_demand": 61,
+        "max_menu_capacity_without_access": 60
+      },
+      "joint": {
+        "multiplier": "17/14",
+        "capital": 3749.0,
+        "simultaneous_right_changes": 18687,
+        "cells": [
+          2372
+        ],
+        "next_demand": 69,
+        "max_menu_capacity_without_access": 68
+      }
+    },
+    "cover_new_minimum": 290.0,
+    "cover_completion_total": 3354.0
+  },
+  {
+    "city": "shanghai",
+    "boundaries": {
+      "onsite": {
+        "multiplier": "11/10",
+        "capital": 1393.0,
+        "simultaneous_right_changes": 45150,
+        "cells": [
+          2535
+        ],
+        "next_demand": 45,
+        "max_menu_capacity_without_access": 44
+      },
+      "joint": {
+        "multiplier": "45/37",
+        "capital": 2869.0,
+        "simultaneous_right_changes": 1614,
+        "cells": [
+          2563
+        ],
+        "next_demand": 181,
+        "max_menu_capacity_without_access": 180
+      }
+    },
+    "cover_new_minimum": 277.0,
+    "cover_completion_total": 2456.0
+  },
+  {
+    "city": "chongqing",
+    "boundaries": {
+      "onsite": {
+        "multiplier": "42/37",
+        "capital": 4913.0,
+        "simultaneous_right_changes": 1374,
+        "cells": [
+          147
+        ],
+        "next_demand": 43,
+        "max_menu_capacity_without_access": 42
+      },
+      "joint": {
+        "multiplier": "55/42",
+        "capital": 8724.0,
+        "simultaneous_right_changes": 968,
+        "cells": [
+          41
+        ],
+        "next_demand": 111,
+        "max_menu_capacity_without_access": 110
+      }
+    },
+    "cover_new_minimum": 130.0,
+    "cover_completion_total": 5889.0
+  }
+]

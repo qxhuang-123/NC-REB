@@ -1,0 +1,83 @@
+{
+  "feasible": false,
+  "need": 7,
+  "capacity": 6,
+  "groups": [
+    {
+      "group": 283,
+      "sites": [
+        1121,
+        1520
+      ],
+      "menu_capacity": 4,
+      "residual": 26,
+      "usable": 4
+    },
+    {
+      "group": 305,
+      "sites": [
+        85,
+        607,
+        851,
+        2071
+      ],
+      "menu_capacity": 8,
+      "residual": 2,
+      "usable": 2
+    }
+  ],
+  "supports": [
+    [
+      85,
+      607
+    ],
+    [
+      851,
+      1121,
+      1520,
+      2071
+    ]
+  ],
+  "original_rows": [
+    {
+      "sites": [
+        85,
+        607
+      ],
+      "residual": 2,
+      "source_rows": [
+        {
+          "cells": [
+            487,
+            504
+          ],
+          "time": 192,
+          "peak": 15,
+          "baseline": 12,
+          "new_supply": 0
+        }
+      ]
+    },
+    {
+      "sites": [
+        851,
+        1121,
+        1520,
+        2071
+      ],
+      "residual": 5,
+      "source_rows": [
+        {
+          "cells": [
+            465,
+            476
+          ],
+          "time": 432,
+          "peak": 64,
+          "baseline": 55,
+          "new_supply": 0
+        }
+      ]
+    }
+  ]
+}

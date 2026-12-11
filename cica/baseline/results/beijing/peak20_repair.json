@@ -1,0 +1,30 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 49.844673699999476,
+  "bound": 3379.0,
+  "objective": 3379.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "peak20_repair",
+  "seeded_cuts": 596,
+  "separated_supports": [],
+  "mode": "full",
+  "capital_budget": null,
+  "demand_sha256": "5e47761a6804f39e940f6344471471be86126e467e1a0eb6976472b7654be8a9",
+  "contract_periods": 527,
+  "plan": "peak20_repair.npy",
+  "plan_sha256": "7cfe1e7959eaf4cf012f4461a2e11603036d87340c2968678de7ca40e36a6a4d",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 527,
+    "legal_access": true,
+    "total_cost": 3379.0,
+    "new_cost": 303.0,
+    "onsite_count": 521,
+    "new_count": 21,
+    "worst": null
+  }
+}

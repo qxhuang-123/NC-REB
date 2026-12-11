@@ -1,0 +1,6 @@
+{
+  "status": "infeasible",
+  "proof": "contains_infeasible_shifted_contract",
+  "demand_sha256": "dbc9e1e08b59b3827c8824e094473ccece81685eb181480f52e5b7d4676a037e",
+  "contract_periods": 1054
+}

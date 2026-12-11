@@ -1,0 +1,40 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 37.09889829999884,
+  "bound": 1132.0,
+  "objective": 1132.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "mode": "full",
+  "n_pool": 135,
+  "n_laminar": null,
+  "lazy_supports": [
+    [
+      93,
+      113,
+      114
+    ]
+  ],
+  "minutes_limit": 1.4166666666666667,
+  "new_capital": 75.0,
+  "original_capital": 1049.0,
+  "access_units": 2,
+  "access_groups": {
+    "75": 1,
+    "292": 1
+  },
+  "original_graph": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 525,
+    "legal_access": true,
+    "total_cost": 1124.0,
+    "new_cost": 75.0,
+    "onsite_count": 129,
+    "new_count": 5,
+    "worst": null
+  },
+  "plan": "recovery_joint_weight4.npy"
+}

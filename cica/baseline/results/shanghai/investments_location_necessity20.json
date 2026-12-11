@@ -1,0 +1,269 @@
+[
+  {
+    "site": 4497,
+    "incidence": 2,
+    "proven_necessary": true,
+    "blockers": [
+      {
+        "cells": [
+          97
+        ],
+        "demand": 41,
+        "capacity_without_site": 40,
+        "period": 22
+      }
+    ]
+  },
+  {
+    "site": 4526,
+    "incidence": 2,
+    "proven_necessary": true,
+    "blockers": [
+      {
+        "cells": [
+          126
+        ],
+        "demand": 28,
+        "capacity_without_site": 27,
+        "period": 118
+      }
+    ]
+  },
+  {
+    "site": 4657,
+    "incidence": 4,
+    "proven_necessary": false,
+    "blockers": []
+  },
+  {
+    "site": 4696,
+    "incidence": 3,
+    "proven_necessary": true,
+    "blockers": [
+      {
+        "cells": [
+          296
+        ],
+        "demand": 48,
+        "capacity_without_site": 47,
+        "period": 1
+      }
+    ]
+  },
+  {
+    "site": 4776,
+    "incidence": 6,
+    "proven_necessary": true,
+    "blockers": [
+      {
+        "cells": [
+          376
+        ],
+        "demand": 28,
+        "capacity_without_site": 27,
+        "period": 71
+      }
+    ]
+  },
+  {
+    "site": 4795,
+    "incidence": 4,
+    "proven_necessary": true,
+    "blockers": [
+      {
+        "cells": [
+          395
+        ],
+        "demand": 88,
+        "capacity_without_site": 84,
+        "period": 0
+      }
+    ]
+  },
+  {
+    "site": 5004,
+    "incidence": 9,
+    "proven_necessary": false,
+    "blockers": []
+  },
+  {
+    "site": 5248,
+    "incidence": 9,
+    "proven_necessary": false,
+    "blockers": []
+  },
+  {
+    "site": 5401,
+    "incidence": 9,
+    "proven_necessary": true,
+    "blockers": [
+      {
+        "cells": [
+          1001
+        ],
+        "demand": 34,
+        "capacity_without_site": 32,
+        "period": 313
+      }
+    ]
+  },
+  {
+    "site": 5572,
+    "incidence": 4,
+    "proven_necessary": true,
+    "blockers": [
+      {
+        "cells": [
+          1172
+        ],
+        "demand": 32,
+        "capacity_without_site": 31,
+        "period": 47
+      }
+    ]
+  },
+  {
+    "site": 5641,
+    "incidence": 8,
+    "proven_necessary": true,
+    "blockers": [
+      {
+        "cells": [
+          1241
+        ],
+        "demand": 50,
+        "capacity_without_site": 46,
+        "period": 24
+      }
+    ]
+  },
+  {
+    "site": 6097,
+    "incidence": 2,
+    "proven_necessary": false,
+    "blockers": []
+  },
+  {
+    "site": 6644,
+    "incidence": 3,
+    "proven_necessary": true,
+    "blockers": [
+      {
+        "cells": [
+          2244
+        ],
+        "demand": 46,
+        "capacity_without_site": 44,
+        "period": 119
+      }
+    ]
+  },
+  {
+    "site": 6828,
+    "incidence": 7,
+    "proven_necessary": true,
+    "blockers": [
+      {
+        "cells": [
+          2428
+        ],
+        "demand": 116,
+        "capacity_without_site": 110,
+        "period": 1
+      }
+    ]
+  },
+  {
+    "site": 6879,
+    "incidence": 2,
+    "proven_necessary": true,
+    "blockers": [
+      {
+        "cells": [
+          2479
+        ],
+        "demand": 87,
+        "capacity_without_site": 86,
+        "period": 47
+      }
+    ]
+  },
+  {
+    "site": 6935,
+    "incidence": 9,
+    "proven_necessary": true,
+    "blockers": [
+      {
+        "cells": [
+          2535
+        ],
+        "demand": 48,
+        "capacity_without_site": 44,
+        "period": 240
+      },
+      {
+        "cells": [
+          2535,
+          2563
+        ],
+        "demand": 226,
+        "capacity_without_site": 224,
+        "period": 240
+      }
+    ]
+  },
+  {
+    "site": 6942,
+    "incidence": 9,
+    "proven_necessary": true,
+    "blockers": [
+      {
+        "cells": [
+          2542
+        ],
+        "demand": 52,
+        "capacity_without_site": 48,
+        "period": 48
+      }
+    ]
+  },
+  {
+    "site": 6963,
+    "incidence": 2,
+    "proven_necessary": true,
+    "blockers": [
+      {
+        "cells": [
+          2535,
+          2563
+        ],
+        "demand": 226,
+        "capacity_without_site": 224,
+        "period": 240
+      },
+      {
+        "cells": [
+          2563
+        ],
+        "demand": 178,
+        "capacity_without_site": 172,
+        "period": 240
+      }
+    ]
+  },
+  {
+    "site": 7101,
+    "incidence": 5,
+    "proven_necessary": true,
+    "blockers": [
+      {
+        "cells": [
+          2701
+        ],
+        "demand": 29,
+        "capacity_without_site": 28,
+        "period": 167
+      }
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "status": "unfinished",
+  "cost": null,
+  "lower_bound": 866,
+  "rounds": 24,
+  "component_profile_checks": 0,
+  "exact_profile_hits": 0,
+  "optimizer_calls": 24,
+  "optimizer_seconds": 47.765906800001176,
+  "generated_rows": 373,
+  "separation_flows": 12600,
+  "reason": "time_limit"
+}

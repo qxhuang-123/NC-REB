@@ -1,0 +1,12 @@
+{
+  "status": "optimal",
+  "cost": 2456,
+  "lower_bound": 2456,
+  "rounds": 4,
+  "component_profile_checks": 799,
+  "exact_profile_hits": 1845,
+  "optimizer_calls": 4,
+  "optimizer_seconds": 0.3554999999996653,
+  "generated_rows": 77,
+  "separation_flows": 96712
+}

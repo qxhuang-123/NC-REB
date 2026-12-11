@@ -1,0 +1,14 @@
+四城基线无限时单次补跑
+时间：2026-12-02T21:23:23
+仅取消时间限制；同模型、单线程、seed=0、MIPGap=0、冷启动。
+保留6GiB私有内存、1.5GiB系统可用内存守卫，以及显式流Gurobi的5GiB SoftMemLimit。
+上海Gurobi-MIP按用户要求跳过；四城Benders与其余三城Gurobi-MIP各跑一次。
+总时间=构建与搜索+原图独立复核；进程墙钟另列。内存守卫结束不等于不可行。
+城市 | 方法 | 状态 | 全城资本 | 下界 | 构建搜索s | 复核s | 总时间s | RSS MiB | 原因
+深圳 | Benders | optimal | 876 | 876 | 55.29 | 0.58 | 55.86 | 121.8 | 
+北京 | Benders | unfinished | None | 3000 | — | — | — | 953.0 | user_stopped_long_run
+上海 | Benders | unfinished | — | — | — | — | — | 318.2 | system_available_memory_guard
+重庆 | Benders | unfinished | — | — | — | — | — | 55.4 | system_available_memory_guard
+深圳 | Gurobi-MIP | unfinished | — | — | — | — | — | 17.9 | system_available_memory_guard
+北京 | Gurobi-MIP | unfinished | — | — | — | — | — | 2.0 | system_available_memory_guard
+重庆 | Gurobi-MIP | unfinished | — | — | — | — | — | 2.0 | system_available_memory_guard

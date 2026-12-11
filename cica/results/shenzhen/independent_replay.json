@@ -1,0 +1,84 @@
+{
+  "validated": {
+    "technology_access": {
+      "cost": 1132,
+      "design_periods": 525,
+      "unmet": 0
+    },
+    "candidate_access": {
+      "cost": 1232,
+      "design_periods": 525,
+      "unmet": 0
+    },
+    "joint_weight4": {
+      "cost": 1132,
+      "design_periods": 525,
+      "unmet": 0
+    },
+    "joint_weight1": {
+      "cost": 1126,
+      "design_periods": 525,
+      "unmet": 0
+    },
+    "joint_weight10": {
+      "cost": 1144,
+      "design_periods": 525,
+      "unmet": 0
+    },
+    "left_current": {
+      "cost": 1207,
+      "design_periods": 525,
+      "unmet": 0
+    },
+    "left_expanded": {
+      "cost": 1113,
+      "design_periods": 525,
+      "unmet": 0
+    },
+    "retrofit_right": {
+      "cost": 1231,
+      "design_periods": 525,
+      "unmet": 0
+    }
+  },
+  "necessary_candidates": [
+    2678,
+    2847,
+    2929,
+    2987,
+    3090,
+    3332,
+    3495,
+    3496,
+    3722,
+    3831
+  ],
+  "right_witness_peak_periods": [
+    55,
+    72
+  ],
+  "right_perturbations": {
+    "-1": {
+      "unmet": 39,
+      "max_deficit": 2
+    },
+    "0": {
+      "unmet": 40,
+      "max_deficit": 3
+    },
+    "1": {
+      "unmet": 40,
+      "max_deficit": 4
+    },
+    "capacity_-1": {
+      "unmet": 40,
+      "max_deficit": 4,
+      "physical_menu": false
+    },
+    "capacity_+1": {
+      "unmet": 39,
+      "max_deficit": 2,
+      "physical_menu": false
+    }
+  }
+}

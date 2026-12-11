@@ -1,0 +1,113 @@
+{
+  "policy": "joint",
+  "budget": 876,
+  "ratio": "6/5",
+  "original_bracket": [
+    "6/5",
+    "16/13"
+  ],
+  "search_upper": "6/5",
+  "exact": true,
+  "queries": [
+    {
+      "path": "search_joint_W876_141_116",
+      "ratio": "141/116",
+      "status": "infeasible"
+    },
+    {
+      "path": "search_joint_W876_157_130",
+      "ratio": "157/130",
+      "status": "infeasible"
+    },
+    {
+      "path": "search_joint_W876_183_152",
+      "ratio": "183/152",
+      "status": "infeasible"
+    },
+    {
+      "path": "search_joint_W876_113_94",
+      "ratio": "113/94",
+      "status": "infeasible"
+    },
+    {
+      "path": "search_joint_W876_185_154",
+      "ratio": "185/154",
+      "status": "infeasible"
+    },
+    {
+      "path": "search_joint_W876_233_194",
+      "ratio": "233/194",
+      "status": "infeasible"
+    },
+    {
+      "path": "search_joint_W876_257_214",
+      "ratio": "257/214",
+      "status": "infeasible"
+    },
+    {
+      "path": "search_joint_W876_269_224",
+      "ratio": "269/224",
+      "status": "infeasible"
+    },
+    {
+      "path": "search_joint_W876_287_239",
+      "ratio": "287/239",
+      "status": "infeasible"
+    },
+    {
+      "path": "search_joint_W876_6_5",
+      "ratio": "6/5",
+      "status": "infeasible"
+    }
+  ],
+  "endpoint": {
+    "status": "optimal",
+    "solver_status": 2,
+    "seconds": 25.01410880000003,
+    "bound": 876.0,
+    "objective": 876.0,
+    "gap": 0.0,
+    "nodes": 1.0,
+    "tag": "endpoint_joint_W876",
+    "seeded_cuts": 115,
+    "separated_supports": [],
+    "mode": "full",
+    "capital_budget": 876,
+    "ratio": "6/5",
+    "nominal_growth_percent": 20.0,
+    "plan": "endpoint_joint_W876.npy",
+    "original_graph_audit": {
+      "total_deficit": 0,
+      "worst_period_deficit": 0,
+      "unmet_periods": 0,
+      "periods": 525,
+      "legal_access": true,
+      "total_cost": 876.0,
+      "new_cost": 183.0,
+      "onsite_count": 108,
+      "new_count": 11,
+      "worst": null
+    }
+  },
+  "right": {
+    "status": "infeasible",
+    "solver_status": 3,
+    "seconds": 13.957257900000513,
+    "bound": null,
+    "objective": null,
+    "gap": null,
+    "nodes": 1.0,
+    "tag": "right_joint_W876_unchanged",
+    "seeded_cuts": 121,
+    "separated_supports": [],
+    "mode": "full",
+    "capital_budget": 876,
+    "proof": "infeasible_integer_master_with_valid_original_graph_cuts",
+    "ratio": "6/5",
+    "changed_entries": 82710,
+    "changed_cells": 1099,
+    "changed_periods": 525,
+    "right_contract": true
+  },
+  "all_knots": 522
+}

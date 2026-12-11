@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "total_runs": 32,
+  "first_pass_runs": 16,
+  "optimal_runs": 24,
+  "native_runs_without_integer_solver": 12,
+  "archived_full_period_checks": 12618,
+  "plan_file_hashes_and_menus_and_capital_and_access_verified": true,
+  "service_validation": "Previously executed independent original-network flows checked in immutable run records; no new flow solves.",
+  "imported_certification_module_paths": {
+    "certifier": "baseline/frozen/certification_20261101/certifier.py",
+    "structure": "baseline/frozen/certification_20261101/structure.py",
+    "oracle": "baseline/frozen/fourcity_full_20261104/oracle.py",
+    "reduced": "baseline/frozen/new2_20261103/reduced.py",
+    "laminar": "baseline/frozen/laminar_20261103/laminar.py"
+  },
+  "terminal_reasons": {
+    "time_limit": 7,
+    "optimal": 24,
+    "private_memory_guard": 1
+  }
+}

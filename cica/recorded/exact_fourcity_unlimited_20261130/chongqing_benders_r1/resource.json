@@ -1,0 +1,16 @@
+{
+  "city": "chongqing",
+  "method": "benders",
+  "replica": 1,
+  "returncode": 1,
+  "process_wall_seconds": 5.57526909999433,
+  "peak_rss_mib": 55.3828125,
+  "peak_private_mib": 40.23046875,
+  "minimum_available_gib": 1.4785079956054688,
+  "guard_stop": "system_available_memory_guard",
+  "algorithm_budget_seconds": null,
+  "wall_time_guard_seconds": null,
+  "time_limit_enabled": false,
+  "private_memory_limit_gib": 6,
+  "finished_local_time": "2026-12-02T21:23:22"
+}

@@ -1,0 +1,12 @@
+{
+  "radius_m": 800,
+  "method": "native",
+  "returncode": 0,
+  "process_wall_seconds": 31.936871000000338,
+  "peak_rss_mib": 177.15625,
+  "peak_private_mib": 160.78125,
+  "minimum_available_gib": 7.983428955078125,
+  "guard_stop": null,
+  "budget_seconds": 120,
+  "finished_local_time": "2026-12-07T13:37:02"
+}

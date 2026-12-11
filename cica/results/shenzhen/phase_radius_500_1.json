@@ -1,0 +1,33 @@
+{
+  "case": "radius_500",
+  "ratio": "6/5",
+  "right": false,
+  "radius": 500,
+  "percent": 100,
+  "budget": 876,
+  "unsupported": [],
+  "onsite_menu_unmet_periods": 149,
+  "joint_menu_unmet_periods": 0,
+  "joint": {
+    "status": "time_limit",
+    "solver_status": 9,
+    "seconds": 23.900383299998794,
+    "bound": null,
+    "objective": null,
+    "gap": null,
+    "nodes": 0.0,
+    "mode": "full",
+    "n_pool": 315,
+    "n_laminar": null,
+    "lazy_supports": [
+      [
+        305,
+        321,
+        454,
+        474
+      ]
+    ],
+    "minutes_limit": 0.36666666666666664
+  },
+  "classification": "unresolved"
+}

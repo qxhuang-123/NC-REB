@@ -1,0 +1,32 @@
+{
+  "status": "infeasible",
+  "proof": "policy_wide_spatial_cut",
+  "blockers": [
+    {
+      "cells": [
+        2372
+      ],
+      "sites": [
+        3467,
+        6217
+      ],
+      "time_index": 0,
+      "demand": 61,
+      "capacity": 60,
+      "deficit": 1,
+      "no_access_capacity": 60,
+      "binding_groups": []
+    }
+  ],
+  "seconds": 0.17014709999966726,
+  "ratio": "15/14",
+  "changed_entries": 18687,
+  "changed_cells": 750,
+  "changed_periods": 527,
+  "right_contract": true,
+  "derivation": "zero isolated access blockers",
+  "intervention": "targeted_access_plus4",
+  "baseline_policy": "onsite",
+  "edited_groups": {},
+  "intervention_cost_note": "Menu capital only; access and reachability change costs unpriced."
+}

@@ -1,0 +1,35 @@
+{
+  "extensive": {
+    "paper_label": "Gurobi-MIP",
+    "role": "exact baseline",
+    "definition": "Explicit all-period link-flow MILP with standard independent investment-block decomposition, solved by Gurobi."
+  },
+  "benders": {
+    "paper_label": "Benders",
+    "role": "exact baseline",
+    "definition": "Classical global-network multi-cut Benders implemented in this project; Gurobi solves its integer master."
+  },
+  "component_benders": {
+    "paper_label": "Benders+",
+    "role": "strengthened exact baseline",
+    "definition": "Service-component Benders with exact duplicate-demand deletion and equality-based local-plan certification reuse; Gurobi master."
+  },
+  "native": {
+    "paper_label": "CICA",
+    "role": "proposed name for the current dedicated algorithm",
+    "expansion": "Common-Investment Certification Algorithm",
+    "chinese": "共同投资认证算法",
+    "definition": "Finite-menu resource-block dynamic programming with exact spatial certification.",
+    "name_status": "working proposal; original logs and manuscript remain unchanged"
+  },
+  "legacy_crbbc": {
+    "paper_label": "CR-BBC",
+    "role": "earlier implementation",
+    "definition": "Certified-Response Branch-and-Benders-Cut with a Gurobi integer master and MIPSOL lazy cuts."
+  },
+  "matched_mip": {
+    "paper_label": "CICA-MIP",
+    "role": "controlled master-backend ablation",
+    "definition": "Current outer certification workflow with the dedicated DP master replaced by a Gurobi master; not identical to legacy CR-BBC."
+  }
+}

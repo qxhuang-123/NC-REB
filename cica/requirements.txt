@@ -1,0 +1,8 @@
+numpy==2.5.3
+scipy==1.18.1
+networkx==3.7
+psutil>=6
+matplotlib==3.11.2
+pandas>=2.2
+# Optional Gurobi backend for the three classical methods and management modules:
+gurobipy==13.0.3

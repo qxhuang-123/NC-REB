@@ -1,0 +1,32 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 48.693778300000304,
+  "bound": 3354.0,
+  "objective": 3354.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "highest_incidence_candidate_removed20",
+  "seeded_cuts": 498,
+  "separated_supports": [],
+  "mode": "full",
+  "capital_budget": null,
+  "site": 5987,
+  "certificate_incidence": 19,
+  "demand_sha256": "5e47761a6804f39e940f6344471471be86126e467e1a0eb6976472b7654be8a9",
+  "contract_periods": 527,
+  "plan": "highest_incidence_candidate_removed20.npy",
+  "plan_sha256": "104bf403e419045d3d37fd4c44edb9c458c502a08bac024d45eecd1abac32156",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 527,
+    "legal_access": true,
+    "total_cost": 3354.0,
+    "new_cost": 303.0,
+    "onsite_count": 519,
+    "new_count": 21,
+    "worst": null
+  }
+}

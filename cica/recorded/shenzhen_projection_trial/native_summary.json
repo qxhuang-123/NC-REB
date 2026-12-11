@@ -1,0 +1,130 @@
+{
+  "native_raw_complete": {
+    "label": "native_raw_complete",
+    "elapsed": 313.3850586000003,
+    "solve_elapsed": 299.0210269000004,
+    "verification_elapsed": 14.364031699999941,
+    "master_seconds": 0.49727519999987635,
+    "optimizer_calls": 0,
+    "optimizer_seconds": 0,
+    "origins": {
+      "zero_certificate": 14,
+      "component_dp": 6,
+      "monotone_optimum": 36,
+      "spatial_policy_cut": 98
+    },
+    "statuses": {
+      "optimal": 56,
+      "infeasible": 98
+    },
+    "space_cuts": 24,
+    "final_graph_flows": 2625,
+    "final_verified_plans": 5,
+    "operating_flows": 218501,
+    "operating_formulas": 571613,
+    "contract_seconds": 0.19166750000158572,
+    "certificate_seconds": 297.0505154000016,
+    "max_component_rows": 2,
+    "max_component_sites": 15,
+    "largest_frontier": 11,
+    "backend_imports": [],
+    "matching_engineering_hashes": 14
+  },
+  "native_crbbc_complete": {
+    "label": "native_crbbc_complete",
+    "elapsed": 125.12223480000011,
+    "solve_elapsed": 110.90650769999957,
+    "verification_elapsed": 14.21572710000055,
+    "master_seconds": 0.4678999000007025,
+    "optimizer_calls": 0,
+    "optimizer_seconds": 0,
+    "origins": {
+      "zero_certificate": 14,
+      "component_dp": 6,
+      "monotone_optimum": 36,
+      "spatial_policy_cut": 98
+    },
+    "statuses": {
+      "optimal": 56,
+      "infeasible": 98
+    },
+    "space_cuts": 24,
+    "final_graph_flows": 2625,
+    "final_verified_plans": 5,
+    "operating_flows": 55054,
+    "operating_formulas": 1949,
+    "contract_seconds": 21.034824900000785,
+    "certificate_seconds": 86.24568940000336,
+    "max_component_rows": 2,
+    "max_component_sites": 15,
+    "largest_frontier": 11,
+    "backend_imports": [],
+    "matching_engineering_hashes": 14
+  },
+  "matched_gurobi_full": {
+    "label": "matched_gurobi_full",
+    "elapsed": 143.57260469999983,
+    "solve_elapsed": 122.97862830000031,
+    "verification_elapsed": 20.59397639999952,
+    "master_seconds": 1.0054076000005807,
+    "optimizer_calls": 30,
+    "optimizer_seconds": 0.5443371000001207,
+    "origins": {
+      "zero_certificate": 14,
+      "gurobi_spatial_master": 6,
+      "monotone_optimum": 36,
+      "spatial_policy_cut": 98
+    },
+    "statuses": {
+      "optimal": 56,
+      "infeasible": 98
+    },
+    "space_cuts": 24,
+    "final_graph_flows": 3675,
+    "final_verified_plans": 7,
+    "operating_flows": 58848,
+    "operating_formulas": 1950,
+    "contract_seconds": 22.00393990000066,
+    "certificate_seconds": 97.65167759999804,
+    "max_component_rows": 0,
+    "max_component_sites": 0,
+    "largest_frontier": null,
+    "backend_imports": [
+      "gurobipy"
+    ],
+    "matching_engineering_hashes": 14
+  },
+  "matched_highs_full": {
+    "label": "matched_highs_full",
+    "elapsed": 138.51858149999953,
+    "solve_elapsed": 117.97786489999999,
+    "verification_elapsed": 20.54071659999954,
+    "master_seconds": 3.394109699999717,
+    "optimizer_calls": 30,
+    "optimizer_seconds": 3.232006100001854,
+    "origins": {
+      "zero_certificate": 14,
+      "highs_spatial_master": 6,
+      "monotone_optimum": 36,
+      "spatial_policy_cut": 98
+    },
+    "statuses": {
+      "optimal": 56,
+      "infeasible": 98
+    },
+    "space_cuts": 24,
+    "final_graph_flows": 3675,
+    "final_verified_plans": 7,
+    "operating_flows": 55695,
+    "operating_formulas": 1949,
+    "contract_seconds": 21.503907499999514,
+    "certificate_seconds": 90.82467310000175,
+    "max_component_rows": 0,
+    "max_component_sites": 0,
+    "largest_frontier": null,
+    "backend_imports": [
+      "highspy"
+    ],
+    "matching_engineering_hashes": 56
+  }
+}

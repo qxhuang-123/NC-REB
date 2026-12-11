@@ -1,0 +1,57 @@
+{
+  "selected": 102,
+  "flow_used": true,
+  "witness": {
+    "kind": "joint_access_conflict",
+    "rows": [
+      {
+        "cells": [
+          276
+        ],
+        "period": 72,
+        "demand": 22,
+        "base": 20,
+        "required_original_increment": 2,
+        "original_sites": [
+          848,
+          1706
+        ],
+        "reachable_new_sites": [
+          2671
+        ]
+      },
+      {
+        "cells": [
+          274,
+          275
+        ],
+        "period": 97,
+        "demand": 37,
+        "base": 30,
+        "required_original_increment": 8,
+        "original_sites": [
+          1123,
+          2257
+        ],
+        "reachable_new_sites": [
+          2669,
+          2670
+        ]
+      }
+    ],
+    "groups": [
+      59
+    ],
+    "needed_increment": 10,
+    "joint_original_upper": 8,
+    "probe_lhs": 0,
+    "rhs": 1,
+    "coefficients": {
+      "2644": -1,
+      "2645": -1,
+      "2669": 1
+    },
+    "policy_cut_upper": 4,
+    "infeasible": false
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "policy": "joint",
+  "budget": 3354,
+  "ratio": "6/5",
+  "original_bracket": [
+    "6/5",
+    "17/14"
+  ],
+  "search_upper": "6/5",
+  "exact": true,
+  "queries": [
+    {
+      "path": "search_joint_W3354_169_140",
+      "ratio": "169/140",
+      "status": "infeasible"
+    },
+    {
+      "path": "search_joint_W3354_254_211",
+      "ratio": "254/211",
+      "status": "infeasible"
+    },
+    {
+      "path": "search_joint_W3354_119_99",
+      "ratio": "119/99",
+      "status": "infeasible"
+    },
+    {
+      "path": "search_joint_W3354_191_159",
+      "ratio": "191/159",
+      "status": "infeasible"
+    },
+    {
+      "path": "search_joint_W3354_227_189",
+      "ratio": "227/189",
+      "status": "infeasible"
+    },
+    {
+      "path": "search_joint_W3354_251_209",
+      "ratio": "251/209",
+      "status": "infeasible"
+    },
+    {
+      "path": "search_joint_W3354_263_219",
+      "ratio": "263/219",
+      "status": "infeasible"
+    },
+    {
+      "path": "search_joint_W3354_6_5",
+      "ratio": "6/5",
+      "status": "infeasible"
+    }
+  ],
+  "endpoint": {
+    "status": "optimal",
+    "solver_status": 2,
+    "seconds": 42.65204250000079,
+    "bound": 3354.0,
+    "objective": 3354.0,
+    "gap": 0.0,
+    "nodes": 1.0,
+    "tag": "endpoint_joint_W3354",
+    "seeded_cuts": 617,
+    "separated_supports": [],
+    "mode": "full",
+    "capital_budget": 3354,
+    "ratio": "6/5",
+    "nominal_growth_percent": 20.0,
+    "plan": "endpoint_joint_W3354.npy",
+    "original_graph_audit": {
+      "total_deficit": 0,
+      "worst_period_deficit": 0,
+      "unmet_periods": 0,
+      "periods": 527,
+      "legal_access": true,
+      "total_cost": 3354.0,
+      "new_cost": 303.0,
+      "onsite_count": 519,
+      "new_count": 21,
+      "worst": null
+    }
+  },
+  "right": {
+    "status": "infeasible",
+    "solver_status": 3,
+    "seconds": 24.17708809999931,
+    "bound": null,
+    "objective": null,
+    "gap": null,
+    "nodes": 1.0,
+    "tag": "right_joint_W3354_unchanged",
+    "seeded_cuts": 638,
+    "separated_supports": [],
+    "mode": "full",
+    "capital_budget": 3354,
+    "proof": "infeasible_integer_master_with_valid_original_graph_cuts",
+    "ratio": "6/5",
+    "changed_entries": 112474,
+    "changed_cells": 1608,
+    "changed_periods": 527,
+    "right_contract": true
+  },
+  "all_knots": 197
+}

@@ -1,0 +1,37 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 57.393714900000305,
+  "bound": 2869.0,
+  "objective": 2869.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "endpoint_joint",
+  "seeded_cuts": 409,
+  "separated_supports": [
+    [
+      747,
+      748
+    ]
+  ],
+  "mode": "full",
+  "capital_budget": null,
+  "ratio": "45/37",
+  "nominal_growth_percent": 21.62162162162162,
+  "demand_sha256": "d629ff671eea847e7ced31341bd430211389197216b918ebc9f1fab5766a14ab",
+  "contract_periods": 526,
+  "plan": "endpoint_joint.npy",
+  "plan_sha256": "b0e1a4855aa8307b9d3c35669d312966385a2a5525d851b954cfa25c0fe7688e",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 526,
+    "legal_access": true,
+    "total_cost": 2869.0,
+    "new_cost": 463.0,
+    "onsite_count": 402,
+    "new_count": 31,
+    "worst": null
+  }
+}

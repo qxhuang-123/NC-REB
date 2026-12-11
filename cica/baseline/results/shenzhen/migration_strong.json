@@ -1,0 +1,82 @@
+{
+  "status": "infeasible",
+  "proof": "policy_wide_spatial_cut",
+  "blockers": [
+    {
+      "cells": [
+        199
+      ],
+      "sites": [
+        218,
+        378,
+        463,
+        579,
+        583,
+        760,
+        1371,
+        1551,
+        2115,
+        2159,
+        2581,
+        2594
+      ],
+      "time_index": 223,
+      "demand": 354,
+      "capacity": 350,
+      "deficit": 4,
+      "no_access_capacity": 350,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        592
+      ],
+      "sites": [
+        575,
+        2145,
+        2987
+      ],
+      "time_index": 0,
+      "demand": 96,
+      "capacity": 86,
+      "deficit": 10,
+      "no_access_capacity": 86,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        653
+      ],
+      "sites": [
+        622,
+        931,
+        1513,
+        3048
+      ],
+      "time_index": 79,
+      "demand": 169,
+      "capacity": 166,
+      "deficit": 3,
+      "no_access_capacity": 166,
+      "binding_groups": []
+    },
+    {
+      "cells": [
+        1327
+      ],
+      "sites": [
+        1270,
+        3722
+      ],
+      "time_index": 55,
+      "demand": 66,
+      "capacity": 61,
+      "deficit": 5,
+      "no_access_capacity": 61,
+      "binding_groups": []
+    }
+  ],
+  "seconds": 0.08755000000019209,
+  "demand_sha256": "61a8328be966ddc5acb0f0bd8d901ebce09ff8730b9893e82ec9d5d488d0a40c",
+  "contract_periods": 525
+}

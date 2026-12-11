@@ -1,0 +1,491 @@
+{
+  "matches": [
+    {
+      "group_tightened": 59,
+      "access_before": 24,
+      "access_after": 4,
+      "every_row_individually_feasible": 114,
+      "kind": "joint_access_conflict",
+      "rows": [
+        {
+          "cells": [
+            274,
+            275
+          ],
+          "period": 97,
+          "demand": 37,
+          "base": 30,
+          "required_original_increment": 8,
+          "original_sites": [
+            1123,
+            2257
+          ],
+          "reachable_new_sites": [
+            2669,
+            2670
+          ]
+        },
+        {
+          "cells": [
+            276
+          ],
+          "period": 72,
+          "demand": 22,
+          "base": 20,
+          "required_original_increment": 2,
+          "original_sites": [
+            848,
+            1706
+          ],
+          "reachable_new_sites": [
+            2671
+          ]
+        }
+      ],
+      "groups": [
+        59
+      ],
+      "needed_increment": 10,
+      "joint_original_upper": 8,
+      "probe_lhs": 0,
+      "rhs": 1,
+      "coefficients": {
+        "2644": -1,
+        "2645": -1,
+        "2669": 1
+      },
+      "policy_cut_upper": 4,
+      "infeasible": false
+    },
+    {
+      "group_tightened": 116,
+      "access_before": 12,
+      "access_after": 8,
+      "every_row_individually_feasible": 114,
+      "kind": "joint_access_conflict",
+      "rows": [
+        {
+          "cells": [
+            513
+          ],
+          "period": 103,
+          "demand": 23,
+          "base": 19,
+          "required_original_increment": 4,
+          "original_sites": [
+            1356,
+            1835
+          ],
+          "reachable_new_sites": [
+            2908
+          ]
+        },
+        {
+          "cells": [
+            534
+          ],
+          "period": 109,
+          "demand": 27,
+          "base": 22,
+          "required_original_increment": 2,
+          "original_sites": [
+            340
+          ],
+          "reachable_new_sites": [
+            2929
+          ]
+        }
+      ],
+      "groups": [
+        116
+      ],
+      "needed_increment": 6,
+      "joint_original_upper": 4,
+      "probe_lhs": 0,
+      "rhs": 1,
+      "coefficients": {
+        "2957": -1,
+        "2958": -1
+      },
+      "policy_cut_upper": 0,
+      "infeasible": true
+    },
+    {
+      "group_tightened": 159,
+      "access_before": 20,
+      "access_after": 4,
+      "every_row_individually_feasible": 114,
+      "kind": "joint_access_conflict",
+      "rows": [
+        {
+          "cells": [
+            676
+          ],
+          "period": 78,
+          "demand": 72,
+          "base": 68,
+          "required_original_increment": 4,
+          "original_sites": [
+            445,
+            455,
+            1845,
+            2193,
+            2227
+          ],
+          "reachable_new_sites": [
+            3071
+          ]
+        },
+        {
+          "cells": [
+            709
+          ],
+          "period": 312,
+          "demand": 20,
+          "base": 16,
+          "required_original_increment": 4,
+          "original_sites": [
+            643,
+            2185
+          ],
+          "reachable_new_sites": [
+            3104
+          ]
+        }
+      ],
+      "groups": [
+        159
+      ],
+      "needed_increment": 8,
+      "joint_original_upper": 4,
+      "probe_lhs": 0,
+      "rhs": 2,
+      "coefficients": {
+        "3105": -1
+      },
+      "policy_cut_upper": 0,
+      "infeasible": true
+    },
+    {
+      "group_tightened": 184,
+      "access_before": 4,
+      "access_after": 2,
+      "every_row_individually_feasible": 114,
+      "kind": "joint_access_conflict",
+      "rows": [
+        {
+          "cells": [
+            818
+          ],
+          "period": 9,
+          "demand": 8,
+          "base": 6,
+          "required_original_increment": 2,
+          "original_sites": [
+            2161
+          ],
+          "reachable_new_sites": [
+            3213
+          ]
+        },
+        {
+          "cells": [
+            861
+          ],
+          "period": 28,
+          "demand": 3,
+          "base": 2,
+          "required_original_increment": 2,
+          "original_sites": [
+            1454
+          ],
+          "reachable_new_sites": [
+            3256
+          ]
+        }
+      ],
+      "groups": [
+        184
+      ],
+      "needed_increment": 4,
+      "joint_original_upper": 2,
+      "probe_lhs": 0,
+      "rhs": 1,
+      "coefficients": {},
+      "policy_cut_upper": 0,
+      "infeasible": true
+    },
+    {
+      "group_tightened": 238,
+      "access_before": 20,
+      "access_after": 4,
+      "every_row_individually_feasible": 114,
+      "kind": "joint_access_conflict",
+      "rows": [
+        {
+          "cells": [
+            1085
+          ],
+          "period": 0,
+          "demand": 24,
+          "base": 20,
+          "required_original_increment": 4,
+          "original_sites": [
+            4
+          ],
+          "reachable_new_sites": [
+            3480
+          ]
+        },
+        {
+          "cells": [
+            1087
+          ],
+          "period": 192,
+          "demand": 60,
+          "base": 56,
+          "required_original_increment": 4,
+          "original_sites": [
+            597,
+            1693,
+            2077
+          ],
+          "reachable_new_sites": [
+            3482,
+            3491
+          ]
+        }
+      ],
+      "groups": [
+        238
+      ],
+      "needed_increment": 8,
+      "joint_original_upper": 4,
+      "probe_lhs": 0,
+      "rhs": 2,
+      "coefficients": {
+        "3493": -1
+      },
+      "policy_cut_upper": 0,
+      "infeasible": true
+    },
+    {
+      "group_tightened": 245,
+      "access_before": 18,
+      "access_after": 4,
+      "every_row_individually_feasible": 114,
+      "kind": "joint_access_conflict",
+      "rows": [
+        {
+          "cells": [
+            1108,
+            1112
+          ],
+          "period": 48,
+          "demand": 75,
+          "base": 71,
+          "required_original_increment": 4,
+          "original_sites": [
+            580,
+            1125,
+            1306,
+            1406
+          ],
+          "reachable_new_sites": [
+            3503,
+            3507,
+            3513
+          ]
+        },
+        {
+          "cells": [
+            1111
+          ],
+          "period": 4,
+          "demand": 3,
+          "base": 2,
+          "required_original_increment": 2,
+          "original_sites": [
+            83
+          ],
+          "reachable_new_sites": [
+            3506
+          ]
+        }
+      ],
+      "groups": [
+        245
+      ],
+      "needed_increment": 6,
+      "joint_original_upper": 4,
+      "probe_lhs": 0,
+      "rhs": 1,
+      "coefficients": {
+        "3513": 1
+      },
+      "policy_cut_upper": 4,
+      "infeasible": false
+    },
+    {
+      "group_tightened": 270,
+      "access_before": 16,
+      "access_after": 0,
+      "every_row_individually_feasible": 114,
+      "kind": "joint_access_conflict",
+      "rows": [
+        {
+          "cells": [
+            1165,
+            1175,
+            1176
+          ],
+          "period": 175,
+          "demand": 42,
+          "base": 39,
+          "required_original_increment": 4,
+          "original_sites": [
+            319,
+            684,
+            1129,
+            1288
+          ],
+          "reachable_new_sites": [
+            3560,
+            3570,
+            3571
+          ]
+        },
+        {
+          "cells": [
+            1149
+          ],
+          "period": 127,
+          "demand": 17,
+          "base": 16,
+          "required_original_increment": 2,
+          "original_sites": [
+            9,
+            2388
+          ],
+          "reachable_new_sites": [
+            3544
+          ]
+        }
+      ],
+      "groups": [
+        259,
+        270
+      ],
+      "needed_increment": 6,
+      "joint_original_upper": 4,
+      "probe_lhs": 0,
+      "rhs": 1,
+      "coefficients": {
+        "3584": -1,
+        "3598": -1
+      },
+      "policy_cut_upper": 0,
+      "infeasible": true
+    },
+    {
+      "group_tightened": 313,
+      "access_before": 4,
+      "access_after": 2,
+      "every_row_individually_feasible": 114,
+      "kind": "joint_access_conflict",
+      "rows": [
+        {
+          "cells": [
+            1356
+          ],
+          "period": 0,
+          "demand": 3,
+          "base": 2,
+          "required_original_increment": 2,
+          "original_sites": [
+            2078
+          ],
+          "reachable_new_sites": [
+            3751
+          ]
+        },
+        {
+          "cells": [
+            1364
+          ],
+          "period": 2,
+          "demand": 3,
+          "base": 2,
+          "required_original_increment": 2,
+          "original_sites": [
+            1681
+          ],
+          "reachable_new_sites": [
+            3759
+          ]
+        }
+      ],
+      "groups": [
+        313
+      ],
+      "needed_increment": 4,
+      "joint_original_upper": 2,
+      "probe_lhs": 0,
+      "rhs": 1,
+      "coefficients": {},
+      "policy_cut_upper": 0,
+      "infeasible": true
+    },
+    {
+      "group_tightened": 339,
+      "access_before": 14,
+      "access_after": 2,
+      "every_row_individually_feasible": 114,
+      "kind": "joint_access_conflict",
+      "rows": [
+        {
+          "cells": [
+            1441
+          ],
+          "period": 13,
+          "demand": 5,
+          "base": 4,
+          "required_original_increment": 2,
+          "original_sites": [
+            1205
+          ],
+          "reachable_new_sites": [
+            3836
+          ]
+        },
+        {
+          "cells": [
+            1442
+          ],
+          "period": 48,
+          "demand": 57,
+          "base": 56,
+          "required_original_increment": 2,
+          "original_sites": [
+            280
+          ],
+          "reachable_new_sites": [
+            3837
+          ]
+        }
+      ],
+      "groups": [
+        339
+      ],
+      "needed_increment": 4,
+      "joint_original_upper": 2,
+      "probe_lhs": 0,
+      "rhs": 1,
+      "coefficients": {},
+      "policy_cut_upper": 0,
+      "infeasible": true
+    }
+  ],
+  "rows": 114,
+  "groups_tested": 98
+}

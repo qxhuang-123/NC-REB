@@ -1,0 +1,19 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 1.1755225000015344,
+  "bound": 241.0,
+  "objective": 241.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "mode": "LJ",
+  "n_pool": 273,
+  "n_laminar": null,
+  "lazy_supports": [],
+  "minutes_limit": 1.0,
+  "new_capital": 241.0,
+  "original_capital": 2054.0,
+  "access_units": 0,
+  "access_groups": {},
+  "plan": "layers_singletons_tight_LJ.npy"
+}

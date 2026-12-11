@@ -1,0 +1,104 @@
+{
+  "status": "time_limit",
+  "solver_status": 9,
+  "seconds": 65.08691550000003,
+  "bound": 5644.0,
+  "objective": 5889.0,
+  "gap": 0.04160298862285617,
+  "nodes": 1.0,
+  "tag": "highest_incidence_candidate_removed20",
+  "seeded_cuts": 966,
+  "separated_supports": [
+    [
+      1323,
+      1357
+    ],
+    [
+      716,
+      717
+    ],
+    [
+      1532,
+      1551
+    ],
+    [
+      1721,
+      1722
+    ],
+    [
+      1596,
+      1597
+    ],
+    [
+      1002,
+      1030,
+      1031,
+      1063
+    ],
+    [
+      1030,
+      1031,
+      1063
+    ],
+    [
+      2902,
+      2905,
+      2906,
+      2908,
+      2909,
+      2912,
+      2913,
+      2914,
+      2915,
+      2916,
+      2918
+    ],
+    [
+      2259,
+      2260,
+      2264,
+      2265,
+      2273
+    ],
+    [
+      652,
+      659,
+      660,
+      661
+    ],
+    [
+      275,
+      276,
+      277
+    ],
+    [
+      1780,
+      1781,
+      1797
+    ],
+    [
+      2903,
+      2907
+    ]
+  ],
+  "mode": "full",
+  "capital_budget": null,
+  "site": 5990,
+  "certificate_incidence": 6,
+  "demand_sha256": "1bc35f24cc37973136fdaa34e2ab9a916a73e1fae513f8f22f2b121961974445",
+  "contract_periods": 525,
+  "plan": "highest_incidence_candidate_removed20.npy",
+  "plan_sha256": "9a0df5d50b4d2555aa0535fe0f9e51cc5e9177538ff530f6b02427da88ce4a0e",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 525,
+    "legal_access": true,
+    "total_cost": 5889.0,
+    "new_cost": 130.0,
+    "onsite_count": 1045,
+    "new_count": 10,
+    "worst": null
+  }
+}

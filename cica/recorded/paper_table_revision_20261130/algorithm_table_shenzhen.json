@@ -1,0 +1,42 @@
+[
+  {
+    "method": "Gurobi-MIP",
+    "raw_method": "extensive",
+    "status": "unfinished",
+    "cost": null,
+    "seconds": 120.65599210000073,
+    "repetitions": 1,
+    "standard_deviation": null,
+    "first_run_peak_rss_mib": 1618.5546875
+  },
+  {
+    "method": "Benders",
+    "raw_method": "benders",
+    "status": "unfinished",
+    "cost": null,
+    "seconds": 120.02778770000077,
+    "repetitions": 1,
+    "standard_deviation": null,
+    "first_run_peak_rss_mib": 114.15625
+  },
+  {
+    "method": "Benders+",
+    "raw_method": "component_benders",
+    "status": "optimal",
+    "cost": 876,
+    "seconds": 36.891743366667164,
+    "repetitions": 3,
+    "standard_deviation": 0.06490818331583463,
+    "first_run_peak_rss_mib": 103.3125
+  },
+  {
+    "method": "CICA",
+    "raw_method": "native",
+    "status": "optimal",
+    "cost": 876,
+    "seconds": 7.898227066666247,
+    "repetitions": 3,
+    "standard_deviation": 1.5117639795925064,
+    "first_run_peak_rss_mib": 127.80078125
+  }
+]

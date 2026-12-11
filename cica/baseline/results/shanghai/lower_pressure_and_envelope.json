@@ -1,0 +1,3522 @@
+{
+  "sampled_supports": 2880,
+  "historical_witnesses": 619,
+  "positive_supports": 50,
+  "unique_new_neighborhoods": 50,
+  "max_single": 36,
+  "invalid_naive_sum": 859,
+  "reference_new_cost": 277,
+  "reference_total": 2456,
+  "witnesses": [
+    {
+      "cells": [
+        97
+      ],
+      "sites": [
+        4497
+      ],
+      "period": 22,
+      "demand": 41,
+      "upper": 40,
+      "deficit": 1,
+      "standalone": 13,
+      "returned_capacity": 4,
+      "returned_capital": 13,
+      "exceedance_periods": [
+        22
+      ],
+      "group_gain": {
+        "61": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        126
+      ],
+      "sites": [
+        4526
+      ],
+      "period": 118,
+      "demand": 28,
+      "upper": 27,
+      "deficit": 1,
+      "standalone": 13,
+      "returned_capacity": 4,
+      "returned_capital": 13,
+      "exceedance_periods": [
+        118
+      ],
+      "group_gain": {
+        "72": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        242
+      ],
+      "sites": [
+        4642,
+        4657
+      ],
+      "period": 22,
+      "demand": 71,
+      "upper": 69,
+      "deficit": 2,
+      "standalone": 13,
+      "returned_capacity": 4,
+      "returned_capital": 13,
+      "exceedance_periods": [
+        22,
+        73,
+        215
+      ],
+      "group_gain": {
+        "131": 8
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        296
+      ],
+      "sites": [
+        4696
+      ],
+      "period": 1,
+      "demand": 48,
+      "upper": 47,
+      "deficit": 1,
+      "standalone": 13,
+      "returned_capacity": 4,
+      "returned_capital": 13,
+      "exceedance_periods": [
+        1,
+        50
+      ],
+      "group_gain": {
+        "127": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        376
+      ],
+      "sites": [
+        4776
+      ],
+      "period": 71,
+      "demand": 28,
+      "upper": 27,
+      "deficit": 1,
+      "standalone": 13,
+      "returned_capacity": 4,
+      "returned_capital": 13,
+      "exceedance_periods": [
+        71,
+        168,
+        169
+      ],
+      "group_gain": {
+        "157": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        395
+      ],
+      "sites": [
+        4795
+      ],
+      "period": 0,
+      "demand": 88,
+      "upper": 84,
+      "deficit": 4,
+      "standalone": 13,
+      "returned_capacity": 4,
+      "returned_capital": 13,
+      "exceedance_periods": [
+        0,
+        49
+      ],
+      "group_gain": {
+        "180": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        877
+      ],
+      "sites": [
+        5248,
+        5277
+      ],
+      "period": 24,
+      "demand": 29,
+      "upper": 28,
+      "deficit": 1,
+      "standalone": 13,
+      "returned_capacity": 4,
+      "returned_capital": 13,
+      "exceedance_periods": [
+        24,
+        46,
+        48,
+        120,
+        216
+      ],
+      "group_gain": {
+        "296": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        1001
+      ],
+      "sites": [
+        5401
+      ],
+      "period": 313,
+      "demand": 34,
+      "upper": 32,
+      "deficit": 2,
+      "standalone": 13,
+      "returned_capacity": 4,
+      "returned_capital": 13,
+      "exceedance_periods": [
+        47,
+        98,
+        218,
+        313
+      ],
+      "group_gain": {
+        "349": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        1172
+      ],
+      "sites": [
+        5572
+      ],
+      "period": 47,
+      "demand": 32,
+      "upper": 31,
+      "deficit": 1,
+      "standalone": 13,
+      "returned_capacity": 4,
+      "returned_capital": 13,
+      "exceedance_periods": [
+        47,
+        71,
+        216
+      ],
+      "group_gain": {
+        "402": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        1241
+      ],
+      "sites": [
+        5641
+      ],
+      "period": 24,
+      "demand": 50,
+      "upper": 46,
+      "deficit": 4,
+      "standalone": 13,
+      "returned_capacity": 4,
+      "returned_capital": 13,
+      "exceedance_periods": [
+        0,
+        23,
+        24,
+        71,
+        96,
+        215
+      ],
+      "group_gain": {
+        "399": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        2244
+      ],
+      "sites": [
+        6644
+      ],
+      "period": 119,
+      "demand": 46,
+      "upper": 44,
+      "deficit": 2,
+      "standalone": 13,
+      "returned_capacity": 4,
+      "returned_capital": 13,
+      "exceedance_periods": [
+        119
+      ],
+      "group_gain": {
+        "623": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        2428
+      ],
+      "sites": [
+        6828
+      ],
+      "period": 1,
+      "demand": 116,
+      "upper": 110,
+      "deficit": 6,
+      "standalone": 23,
+      "returned_capacity": 8,
+      "returned_capital": 23,
+      "exceedance_periods": [
+        0,
+        1,
+        2,
+        3,
+        217,
+        361,
+        362,
+        363
+      ],
+      "group_gain": {
+        "690": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        2479
+      ],
+      "sites": [
+        6879
+      ],
+      "period": 47,
+      "demand": 87,
+      "upper": 86,
+      "deficit": 1,
+      "standalone": 13,
+      "returned_capacity": 4,
+      "returned_capital": 13,
+      "exceedance_periods": [
+        47
+      ],
+      "group_gain": {
+        "716": 8
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        2535
+      ],
+      "sites": [
+        6935
+      ],
+      "period": 240,
+      "demand": 48,
+      "upper": 44,
+      "deficit": 4,
+      "standalone": 13,
+      "returned_capacity": 4,
+      "returned_capital": 13,
+      "exceedance_periods": [
+        49,
+        72,
+        240
+      ],
+      "group_gain": {
+        "738": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        2542
+      ],
+      "sites": [
+        6942
+      ],
+      "period": 48,
+      "demand": 52,
+      "upper": 48,
+      "deficit": 4,
+      "standalone": 13,
+      "returned_capacity": 4,
+      "returned_capital": 13,
+      "exceedance_periods": [
+        0,
+        24,
+        48,
+        49,
+        73,
+        94,
+        145
+      ],
+      "group_gain": {
+        "743": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        2563
+      ],
+      "sites": [
+        6963
+      ],
+      "period": 240,
+      "demand": 178,
+      "upper": 172,
+      "deficit": 6,
+      "standalone": 23,
+      "returned_capacity": 8,
+      "returned_capital": 23,
+      "exceedance_periods": [
+        240
+      ],
+      "group_gain": {
+        "738": 16
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        2701
+      ],
+      "sites": [
+        7101
+      ],
+      "period": 167,
+      "demand": 29,
+      "upper": 28,
+      "deficit": 1,
+      "standalone": 13,
+      "returned_capacity": 4,
+      "returned_capital": 13,
+      "exceedance_periods": [
+        167,
+        263
+      ],
+      "group_gain": {
+        "806": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        126,
+        877
+      ],
+      "sites": [
+        4526,
+        5248,
+        5277
+      ],
+      "period": 118,
+      "demand": 56,
+      "upper": 55,
+      "deficit": 1,
+      "standalone": 13,
+      "returned_capacity": 8,
+      "returned_capital": 26,
+      "exceedance_periods": [
+        118
+      ],
+      "group_gain": {
+        "296": 4,
+        "72": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        376,
+        877
+      ],
+      "sites": [
+        4776,
+        5248,
+        5277
+      ],
+      "period": 168,
+      "demand": 56,
+      "upper": 55,
+      "deficit": 1,
+      "standalone": 13,
+      "returned_capacity": 8,
+      "returned_capital": 26,
+      "exceedance_periods": [
+        168
+      ],
+      "group_gain": {
+        "296": 4,
+        "157": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        376,
+        2428
+      ],
+      "sites": [
+        4776,
+        6828
+      ],
+      "period": 1,
+      "demand": 142,
+      "upper": 137,
+      "deficit": 5,
+      "standalone": 23,
+      "returned_capacity": 12,
+      "returned_capital": 36,
+      "exceedance_periods": [
+        1,
+        2,
+        3
+      ],
+      "group_gain": {
+        "690": 4,
+        "157": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        432,
+        2701
+      ],
+      "sites": [
+        4832,
+        7101
+      ],
+      "period": 263,
+      "demand": 53,
+      "upper": 52,
+      "deficit": 1,
+      "standalone": 13,
+      "returned_capacity": 4,
+      "returned_capital": 13,
+      "exceedance_periods": [
+        263
+      ],
+      "group_gain": {
+        "806": 4,
+        "189": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        603,
+        604
+      ],
+      "sites": [
+        4976,
+        5003,
+        5004
+      ],
+      "period": 46,
+      "demand": 79,
+      "upper": 74,
+      "deficit": 5,
+      "standalone": 23,
+      "returned_capacity": 8,
+      "returned_capital": 23,
+      "exceedance_periods": [
+        28,
+        29,
+        46,
+        47,
+        48,
+        49,
+        71,
+        239
+      ],
+      "group_gain": {
+        "246": 8
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        877,
+        2701
+      ],
+      "sites": [
+        5248,
+        5277,
+        7101
+      ],
+      "period": 120,
+      "demand": 57,
+      "upper": 56,
+      "deficit": 1,
+      "standalone": 13,
+      "returned_capacity": 8,
+      "returned_capital": 26,
+      "exceedance_periods": [
+        120
+      ],
+      "group_gain": {
+        "806": 4,
+        "296": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        1001,
+        1241
+      ],
+      "sites": [
+        5401,
+        5641
+      ],
+      "period": 23,
+      "demand": 80,
+      "upper": 78,
+      "deficit": 2,
+      "standalone": 13,
+      "returned_capacity": 8,
+      "returned_capital": 26,
+      "exceedance_periods": [
+        0,
+        23
+      ],
+      "group_gain": {
+        "349": 4,
+        "399": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        1241,
+        1928
+      ],
+      "sites": [
+        5641,
+        6328
+      ],
+      "period": 24,
+      "demand": 73,
+      "upper": 70,
+      "deficit": 3,
+      "standalone": 13,
+      "returned_capacity": 4,
+      "returned_capital": 13,
+      "exceedance_periods": [
+        24,
+        71,
+        96,
+        215
+      ],
+      "group_gain": {
+        "399": 4,
+        "543": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        1667,
+        1697
+      ],
+      "sites": [
+        6067,
+        6097
+      ],
+      "period": 215,
+      "demand": 77,
+      "upper": 74,
+      "deficit": 3,
+      "standalone": 13,
+      "returned_capacity": 4,
+      "returned_capital": 13,
+      "exceedance_periods": [
+        215
+      ],
+      "group_gain": {
+        "483": 8
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        1928,
+        2701
+      ],
+      "sites": [
+        6328,
+        7101
+      ],
+      "period": 167,
+      "demand": 53,
+      "upper": 52,
+      "deficit": 1,
+      "standalone": 13,
+      "returned_capacity": 4,
+      "returned_capital": 13,
+      "exceedance_periods": [
+        167
+      ],
+      "group_gain": {
+        "806": 4,
+        "543": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        2159,
+        2542
+      ],
+      "sites": [
+        6559,
+        6942
+      ],
+      "period": 145,
+      "demand": 73,
+      "upper": 70,
+      "deficit": 3,
+      "standalone": 13,
+      "returned_capacity": 4,
+      "returned_capital": 13,
+      "exceedance_periods": [
+        0,
+        24,
+        49,
+        94,
+        145
+      ],
+      "group_gain": {
+        "611": 4,
+        "743": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        2535,
+        2563
+      ],
+      "sites": [
+        6935,
+        6963
+      ],
+      "period": 240,
+      "demand": 226,
+      "upper": 216,
+      "deficit": 10,
+      "standalone": 36,
+      "returned_capacity": 12,
+      "returned_capital": 36,
+      "exceedance_periods": [
+        240
+      ],
+      "group_gain": {
+        "738": 20
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        395,
+        1076,
+        2542
+      ],
+      "sites": [
+        4795,
+        5476,
+        5501,
+        6942
+      ],
+      "period": 0,
+      "demand": 159,
+      "upper": 154,
+      "deficit": 5,
+      "standalone": 23,
+      "returned_capacity": 8,
+      "returned_capital": 26,
+      "exceedance_periods": [
+        0,
+        49,
+        145
+      ],
+      "group_gain": {
+        "180": 4,
+        "356": 4,
+        "743": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        603,
+        604,
+        1097
+      ],
+      "sites": [
+        4976,
+        5003,
+        5004,
+        5497
+      ],
+      "period": 28,
+      "demand": 105,
+      "upper": 104,
+      "deficit": 1,
+      "standalone": 13,
+      "returned_capacity": 8,
+      "returned_capital": 23,
+      "exceedance_periods": [
+        28
+      ],
+      "group_gain": {
+        "246": 8,
+        "376": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        1928,
+        2244,
+        2701
+      ],
+      "sites": [
+        6328,
+        6644,
+        7101
+      ],
+      "period": 119,
+      "demand": 98,
+      "upper": 96,
+      "deficit": 2,
+      "standalone": 13,
+      "returned_capacity": 8,
+      "returned_capital": 26,
+      "exceedance_periods": [
+        119
+      ],
+      "group_gain": {
+        "806": 4,
+        "623": 4,
+        "543": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        131,
+        193,
+        296,
+        1050
+      ],
+      "sites": [
+        4531,
+        4593,
+        4696,
+        5450
+      ],
+      "period": 50,
+      "demand": 116,
+      "upper": 115,
+      "deficit": 1,
+      "standalone": 13,
+      "returned_capacity": 4,
+      "returned_capital": 13,
+      "exceedance_periods": [
+        50
+      ],
+      "group_gain": {
+        "127": 4,
+        "347": 4,
+        "83": 4,
+        "97": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        242,
+        912,
+        1001,
+        2542
+      ],
+      "sites": [
+        4642,
+        4657,
+        5312,
+        5344,
+        5401,
+        6942
+      ],
+      "period": 73,
+      "demand": 175,
+      "upper": 169,
+      "deficit": 6,
+      "standalone": 23,
+      "returned_capacity": 12,
+      "returned_capital": 39,
+      "exceedance_periods": [
+        73
+      ],
+      "group_gain": {
+        "349": 4,
+        "297": 4,
+        "131": 8,
+        "743": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        376,
+        912,
+        1241,
+        2535
+      ],
+      "sites": [
+        4776,
+        5312,
+        5344,
+        5641,
+        6935
+      ],
+      "period": 72,
+      "demand": 138,
+      "upper": 137,
+      "deficit": 1,
+      "standalone": 13,
+      "returned_capacity": 12,
+      "returned_capital": 39,
+      "exceedance_periods": [
+        72
+      ],
+      "group_gain": {
+        "297": 4,
+        "157": 4,
+        "399": 4,
+        "738": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        376,
+        1001,
+        1050,
+        2428
+      ],
+      "sites": [
+        4776,
+        5401,
+        5450,
+        6828
+      ],
+      "period": 1,
+      "demand": 198,
+      "upper": 193,
+      "deficit": 5,
+      "standalone": 23,
+      "returned_capacity": 16,
+      "returned_capital": 49,
+      "exceedance_periods": [
+        1,
+        3
+      ],
+      "group_gain": {
+        "349": 4,
+        "347": 4,
+        "690": 4,
+        "157": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        432,
+        603,
+        604,
+        1147
+      ],
+      "sites": [
+        4832,
+        4976,
+        5003,
+        5004,
+        5547
+      ],
+      "period": 46,
+      "demand": 120,
+      "upper": 118,
+      "deficit": 2,
+      "standalone": 13,
+      "returned_capacity": 8,
+      "returned_capital": 23,
+      "exceedance_periods": [
+        46,
+        239
+      ],
+      "group_gain": {
+        "246": 8,
+        "380": 4,
+        "189": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        877,
+        1076,
+        1172,
+        2535
+      ],
+      "sites": [
+        5248,
+        5277,
+        5476,
+        5501,
+        5572,
+        6935
+      ],
+      "period": 216,
+      "demand": 127,
+      "upper": 125,
+      "deficit": 2,
+      "standalone": 13,
+      "returned_capacity": 12,
+      "returned_capital": 39,
+      "exceedance_periods": [
+        216
+      ],
+      "group_gain": {
+        "296": 4,
+        "402": 4,
+        "356": 4,
+        "738": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        877,
+        1241,
+        2535,
+        2542
+      ],
+      "sites": [
+        5248,
+        5277,
+        5641,
+        6935,
+        6942
+      ],
+      "period": 24,
+      "demand": 174,
+      "upper": 166,
+      "deficit": 8,
+      "standalone": 23,
+      "returned_capacity": 16,
+      "returned_capital": 52,
+      "exceedance_periods": [
+        0,
+        24
+      ],
+      "group_gain": {
+        "296": 4,
+        "399": 4,
+        "743": 4,
+        "738": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        1001,
+        1050,
+        1147,
+        2428
+      ],
+      "sites": [
+        5401,
+        5450,
+        5547,
+        6828
+      ],
+      "period": 1,
+      "demand": 187,
+      "upper": 186,
+      "deficit": 1,
+      "standalone": 13,
+      "returned_capacity": 12,
+      "returned_capital": 36,
+      "exceedance_periods": [
+        1,
+        218
+      ],
+      "group_gain": {
+        "349": 4,
+        "347": 4,
+        "690": 4,
+        "380": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        897,
+        933,
+        2428,
+        2535,
+        2542
+      ],
+      "sites": [
+        5297,
+        5333,
+        6828,
+        6935,
+        6942
+      ],
+      "period": 217,
+      "demand": 263,
+      "upper": 262,
+      "deficit": 1,
+      "standalone": 13,
+      "returned_capacity": 16,
+      "returned_capital": 49,
+      "exceedance_periods": [
+        217
+      ],
+      "group_gain": {
+        "312": 8,
+        "690": 4,
+        "743": 4,
+        "738": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        193,
+        432,
+        603,
+        604,
+        877,
+        2159
+      ],
+      "sites": [
+        4593,
+        4832,
+        4976,
+        5003,
+        5004,
+        5248,
+        5277,
+        6559
+      ],
+      "period": 46,
+      "demand": 178,
+      "upper": 172,
+      "deficit": 6,
+      "standalone": 23,
+      "returned_capacity": 12,
+      "returned_capital": 36,
+      "exceedance_periods": [
+        46
+      ],
+      "group_gain": {
+        "246": 8,
+        "611": 4,
+        "296": 4,
+        "97": 4,
+        "189": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        193,
+        536,
+        603,
+        604,
+        877,
+        2542
+      ],
+      "sites": [
+        4593,
+        4936,
+        4976,
+        5003,
+        5004,
+        5248,
+        5277,
+        6942
+      ],
+      "period": 48,
+      "demand": 202,
+      "upper": 194,
+      "deficit": 8,
+      "standalone": 23,
+      "returned_capacity": 16,
+      "returned_capital": 49,
+      "exceedance_periods": [
+        48
+      ],
+      "group_gain": {
+        "246": 8,
+        "199": 4,
+        "296": 4,
+        "743": 4,
+        "97": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        242,
+        1046,
+        1241,
+        1667,
+        1697,
+        1928
+      ],
+      "sites": [
+        4642,
+        4657,
+        5446,
+        5474,
+        5641,
+        6067,
+        6097,
+        6328
+      ],
+      "period": 215,
+      "demand": 254,
+      "upper": 249,
+      "deficit": 5,
+      "standalone": 23,
+      "returned_capacity": 12,
+      "returned_capital": 39,
+      "exceedance_periods": [
+        215
+      ],
+      "group_gain": {
+        "344": 4,
+        "483": 8,
+        "131": 8,
+        "399": 4,
+        "543": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        97,
+        108,
+        242,
+        1046,
+        1928,
+        2159,
+        2244
+      ],
+      "sites": [
+        4497,
+        4508,
+        4642,
+        4657,
+        5446,
+        5474,
+        6328,
+        6559,
+        6644
+      ],
+      "period": 22,
+      "demand": 272,
+      "upper": 269,
+      "deficit": 3,
+      "standalone": 13,
+      "returned_capacity": 12,
+      "returned_capital": 39,
+      "exceedance_periods": [
+        22
+      ],
+      "group_gain": {
+        "344": 4,
+        "611": 4,
+        "131": 8,
+        "61": 4,
+        "73": 4,
+        "623": 4,
+        "543": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        296,
+        317,
+        603,
+        604,
+        1001,
+        1050,
+        2428
+      ],
+      "sites": [
+        4696,
+        4717,
+        4738,
+        4976,
+        5003,
+        5004,
+        5401,
+        5450,
+        6828
+      ],
+      "period": 1,
+      "demand": 338,
+      "upper": 331,
+      "deficit": 7,
+      "standalone": 23,
+      "returned_capacity": 24,
+      "returned_capital": 72,
+      "exceedance_periods": [
+        1
+      ],
+      "group_gain": {
+        "349": 4,
+        "246": 8,
+        "127": 4,
+        "155": 4,
+        "347": 4,
+        "690": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        376,
+        603,
+        604,
+        1172,
+        1241,
+        1928,
+        2535
+      ],
+      "sites": [
+        4776,
+        4976,
+        5003,
+        5004,
+        5572,
+        5641,
+        6328,
+        6935
+      ],
+      "period": 71,
+      "demand": 251,
+      "upper": 246,
+      "deficit": 5,
+      "standalone": 23,
+      "returned_capacity": 24,
+      "returned_capital": 75,
+      "exceedance_periods": [
+        71
+      ],
+      "group_gain": {
+        "246": 8,
+        "157": 4,
+        "402": 4,
+        "399": 4,
+        "738": 4,
+        "543": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        131,
+        395,
+        1001,
+        1241,
+        2323,
+        2428,
+        2535,
+        2542
+      ],
+      "sites": [
+        4531,
+        4795,
+        5401,
+        5641,
+        6723,
+        6828,
+        6935,
+        6942
+      ],
+      "period": 0,
+      "demand": 463,
+      "upper": 452,
+      "deficit": 11,
+      "standalone": 36,
+      "returned_capacity": 28,
+      "returned_capital": 88,
+      "exceedance_periods": [
+        0
+      ],
+      "group_gain": {
+        "349": 4,
+        "83": 4,
+        "690": 4,
+        "180": 4,
+        "399": 4,
+        "743": 4,
+        "738": 4,
+        "650": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        193,
+        395,
+        603,
+        604,
+        1001,
+        1143,
+        1928,
+        2535,
+        2542
+      ],
+      "sites": [
+        4593,
+        4795,
+        4976,
+        5003,
+        5004,
+        5401,
+        5543,
+        6328,
+        6935,
+        6942
+      ],
+      "period": 49,
+      "demand": 359,
+      "upper": 350,
+      "deficit": 9,
+      "standalone": 36,
+      "returned_capacity": 24,
+      "returned_capital": 75,
+      "exceedance_periods": [
+        49
+      ],
+      "group_gain": {
+        "349": 4,
+        "246": 8,
+        "180": 4,
+        "375": 4,
+        "743": 4,
+        "97": 4,
+        "738": 4,
+        "543": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "cells": [
+        432,
+        536,
+        603,
+        604,
+        877,
+        1001,
+        1172,
+        2466,
+        2479
+      ],
+      "sites": [
+        4832,
+        4936,
+        4976,
+        5003,
+        5004,
+        5248,
+        5277,
+        5401,
+        5572,
+        6866,
+        6879
+      ],
+      "period": 47,
+      "demand": 346,
+      "upper": 339,
+      "deficit": 7,
+      "standalone": 23,
+      "returned_capacity": 24,
+      "returned_capital": 75,
+      "exceedance_periods": [
+        47
+      ],
+      "group_gain": {
+        "349": 4,
+        "716": 8,
+        "246": 8,
+        "199": 4,
+        "296": 4,
+        "402": 4,
+        "706": 4,
+        "189": 4
+      },
+      "new_site_menu": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          8,
+          23
+        ]
+      ]
+    }
+  ],
+  "new_support_overlap": 134,
+  "selection_scope": "lower_pressure_and_envelope",
+  "cover_free": {
+    "status": "optimal",
+    "solver_status": 2,
+    "seconds": 0.7658497000002171,
+    "bound": 277.0,
+    "objective": 277.0,
+    "gap": 0.0,
+    "nodes": 1.0,
+    "audit": {
+      "total_deficit": 15428,
+      "worst_period_deficit": 163,
+      "unmet_periods": 526,
+      "periods": 526,
+      "legal_access": true,
+      "total_cost": 277.0,
+      "new_cost": 277.0,
+      "onsite_count": 0,
+      "new_count": 19,
+      "worst": {
+        "demand_cells": [
+          4,
+          13,
+          17,
+          19,
+          20,
+          21,
+          23,
+          29,
+          30,
+          32,
+          47,
+          73,
+          100,
+          131,
+          166,
+          178,
+          189,
+          190,
+          191,
+          193,
+          208,
+          209,
+          210,
+          211,
+          212,
+          219,
+          222,
+          224,
+          226,
+          228,
+          229,
+          238,
+          242,
+          244,
+          261,
+          262,
+          283,
+          302,
+          306,
+          336,
+          337,
+          356,
+          384,
+          404,
+          405,
+          406,
+          417,
+          432,
+          434,
+          500,
+          501,
+          503,
+          508,
+          509,
+          531,
+          536,
+          551,
+          555,
+          556,
+          557,
+          568,
+          577,
+          603,
+          604,
+          605,
+          621,
+          622,
+          631,
+          725,
+          759,
+          783,
+          812,
+          837,
+          864,
+          877,
+          897,
+          898,
+          908,
+          909,
+          933,
+          947,
+          1001,
+          1046,
+          1050,
+          1099,
+          1115,
+          1120,
+          1142,
+          1143,
+          1146,
+          1170,
+          1171,
+          1172,
+          1182,
+          1183,
+          1203,
+          1210,
+          1220,
+          1240,
+          1273,
+          1310,
+          1313,
+          1466,
+          1496,
+          1622,
+          1623,
+          1660,
+          1661,
+          1698,
+          1786,
+          1792,
+          1866,
+          1888,
+          1966,
+          2075,
+          2122,
+          2124,
+          2139,
+          2143,
+          2160,
+          2161,
+          2169,
+          2178,
+          2185,
+          2198,
+          2229,
+          2230,
+          2253,
+          2255,
+          2269,
+          2270,
+          2273,
+          2278,
+          2291,
+          2296,
+          2308,
+          2317,
+          2352,
+          2390,
+          2420,
+          2438,
+          2444,
+          2459,
+          2461,
+          2464,
+          2466,
+          2479,
+          2491,
+          2516,
+          2521,
+          2531,
+          2544,
+          2554,
+          2556,
+          2583,
+          2605,
+          2616,
+          2619,
+          2634,
+          2643,
+          2649,
+          2650,
+          2687,
+          2702,
+          2704,
+          2709,
+          2712,
+          2714,
+          2721,
+          2727,
+          2735,
+          2736,
+          2740,
+          2748,
+          2750,
+          2752,
+          2755,
+          2756,
+          2758,
+          2764,
+          2765,
+          2768,
+          2769,
+          2772,
+          2776,
+          2778,
+          2779
+        ],
+        "supply_indices": [
+          91,
+          116,
+          167,
+          178,
+          182,
+          222,
+          223,
+          240,
+          258,
+          266,
+          284,
+          285,
+          294,
+          323,
+          326,
+          330,
+          337,
+          363,
+          369,
+          391,
+          393,
+          400,
+          413,
+          416,
+          453,
+          464,
+          484,
+          486,
+          495,
+          523,
+          525,
+          564,
+          602,
+          605,
+          640,
+          680,
+          688,
+          772,
+          794,
+          802,
+          816,
+          836,
+          857,
+          874,
+          930,
+          958,
+          959,
+          969,
+          970,
+          985,
+          1019,
+          1069,
+          1111,
+          1114,
+          1137,
+          1146,
+          1151,
+          1161,
+          1169,
+          1190,
+          1311,
+          1333,
+          1345,
+          1354,
+          1392,
+          1448,
+          1485,
+          1501,
+          1511,
+          1515,
+          1549,
+          1550,
+          1621,
+          1639,
+          1662,
+          1683,
+          1759,
+          1768,
+          1774,
+          1777,
+          1795,
+          1850,
+          1904,
+          1911,
+          1926,
+          1935,
+          1948,
+          1953,
+          1968,
+          2000,
+          2012,
+          2052,
+          2071,
+          2101,
+          2117,
+          2121,
+          2123,
+          2170,
+          2171,
+          2174,
+          2181,
+          2188,
+          2199,
+          2288,
+          2326,
+          2372,
+          2394,
+          2401,
+          2435,
+          2437,
+          2447,
+          2462,
+          2471,
+          2501,
+          2508,
+          2526,
+          2533,
+          2550,
+          2602,
+          2622,
+          2635,
+          2646,
+          2654,
+          2659,
+          2670,
+          2694,
+          2705,
+          2726,
+          2734,
+          2735,
+          2740,
+          2814,
+          2821,
+          2832,
+          2865,
+          2881,
+          2897,
+          2906,
+          2942,
+          2956,
+          2993,
+          3001,
+          3006,
+          3012,
+          3025,
+          3029,
+          3041,
+          3076,
+          3088,
+          3092,
+          3116,
+          3125,
+          3132,
+          3134,
+          3180,
+          3203,
+          3210,
+          3251,
+          3284,
+          3298,
+          3302,
+          3306,
+          3311,
+          3327,
+          3339,
+          3358,
+          3370,
+          3374,
+          3393,
+          3395,
+          3403,
+          3415,
+          3423,
+          3447,
+          3504,
+          3515,
+          3529,
+          3577,
+          3591,
+          3592,
+          3650,
+          3664,
+          3704,
+          3705,
+          3711,
+          3728,
+          3799,
+          3830,
+          3910,
+          3953,
+          3983,
+          3996,
+          4001,
+          4014,
+          4048,
+          4066,
+          4070,
+          4074,
+          4079,
+          4143,
+          4155,
+          4169,
+          4226,
+          4231,
+          4248,
+          4267,
+          4278,
+          4339,
+          4379,
+          4404,
+          4413,
+          4417,
+          4419,
+          4420,
+          4421,
+          4423,
+          4429,
+          4430,
+          4432,
+          4447,
+          4473,
+          4500,
+          4531,
+          4566,
+          4578,
+          4589,
+          4590,
+          4591,
+          4593,
+          4608,
+          4609,
+          4610,
+          4611,
+          4612,
+          4619,
+          4622,
+          4624,
+          4625,
+          4626,
+          4628,
+          4629,
+          4634,
+          4638,
+          4642,
+          4644,
+          4657,
+          4661,
+          4662,
+          4663,
+          4683,
+          4702,
+          4706,
+          4725,
+          4736,
+          4737,
+          4756,
+          4764,
+          4784,
+          4804,
+          4805,
+          4806,
+          4817,
+          4832,
+          4834,
+          4900,
+          4901,
+          4903,
+          4908,
+          4909,
+          4930,
+          4931,
+          4936,
+          4951,
+          4955,
+          4956,
+          4957,
+          4968,
+          4976,
+          4977,
+          4991,
+          5003,
+          5004,
+          5005,
+          5021,
+          5022,
+          5031,
+          5043,
+          5125,
+          5159,
+          5183,
+          5212,
+          5237,
+          5248,
+          5264,
+          5277,
+          5297,
+          5298,
+          5308,
+          5309,
+          5314,
+          5333,
+          5347,
+          5401,
+          5446,
+          5450,
+          5474,
+          5499,
+          5515,
+          5520,
+          5542,
+          5543,
+          5546,
+          5570,
+          5571,
+          5572,
+          5582,
+          5583,
+          5602,
+          5603,
+          5606,
+          5610,
+          5620,
+          5640,
+          5673,
+          5710,
+          5713,
+          5866,
+          5896,
+          6022,
+          6023,
+          6060,
+          6061,
+          6098,
+          6148,
+          6186,
+          6192,
+          6259,
+          6266,
+          6288,
+          6299,
+          6366,
+          6475,
+          6497,
+          6522,
+          6524,
+          6539,
+          6543,
+          6560,
+          6561,
+          6569,
+          6578,
+          6585,
+          6598,
+          6612,
+          6629,
+          6630,
+          6653,
+          6655,
+          6669,
+          6670,
+          6673,
+          6678,
+          6691,
+          6696,
+          6708,
+          6717,
+          6752,
+          6790,
+          6804,
+          6810,
+          6820,
+          6823,
+          6838,
+          6844,
+          6859,
+          6861,
+          6864,
+          6866,
+          6879,
+          6891,
+          6916,
+          6921,
+          6929,
+          6931,
+          6944,
+          6954,
+          6956,
+          6983,
+          7005,
+          7016,
+          7019,
+          7034,
+          7043,
+          7049,
+          7050,
+          7087,
+          7102,
+          7104,
+          7109,
+          7112,
+          7114,
+          7121,
+          7122,
+          7127,
+          7135,
+          7136,
+          7140,
+          7148,
+          7150,
+          7152,
+          7153,
+          7155,
+          7156,
+          7158,
+          7164,
+          7165,
+          7168,
+          7169,
+          7172,
+          7176,
+          7178,
+          7179
+        ],
+        "demand": 2398,
+        "capacity": 2235,
+        "deficit": 163,
+        "rhs": 191,
+        "period": 47
+      }
+    }
+  },
+  "cover_access": {
+    "status": "optimal",
+    "solver_status": 2,
+    "seconds": 9.56720580000001,
+    "bound": 277.0,
+    "objective": 277.0,
+    "gap": 0.0,
+    "nodes": 1.0,
+    "audit": {
+      "total_deficit": 15428,
+      "worst_period_deficit": 163,
+      "unmet_periods": 526,
+      "periods": 526,
+      "legal_access": true,
+      "total_cost": 277.0,
+      "new_cost": 277.0,
+      "onsite_count": 0,
+      "new_count": 19,
+      "worst": {
+        "demand_cells": [
+          4,
+          13,
+          17,
+          19,
+          20,
+          21,
+          23,
+          29,
+          30,
+          32,
+          47,
+          73,
+          100,
+          131,
+          166,
+          178,
+          189,
+          190,
+          191,
+          193,
+          208,
+          209,
+          210,
+          211,
+          212,
+          219,
+          222,
+          224,
+          226,
+          228,
+          229,
+          238,
+          242,
+          244,
+          261,
+          262,
+          283,
+          302,
+          306,
+          336,
+          337,
+          356,
+          384,
+          404,
+          405,
+          406,
+          417,
+          432,
+          434,
+          500,
+          501,
+          503,
+          508,
+          509,
+          531,
+          536,
+          551,
+          555,
+          556,
+          557,
+          568,
+          577,
+          603,
+          604,
+          605,
+          621,
+          622,
+          631,
+          725,
+          759,
+          783,
+          812,
+          837,
+          864,
+          877,
+          897,
+          898,
+          908,
+          909,
+          933,
+          947,
+          1001,
+          1046,
+          1050,
+          1099,
+          1115,
+          1120,
+          1142,
+          1143,
+          1146,
+          1170,
+          1171,
+          1172,
+          1182,
+          1183,
+          1203,
+          1210,
+          1220,
+          1240,
+          1273,
+          1310,
+          1313,
+          1466,
+          1496,
+          1622,
+          1623,
+          1660,
+          1661,
+          1698,
+          1786,
+          1792,
+          1866,
+          1888,
+          1966,
+          2075,
+          2122,
+          2124,
+          2139,
+          2143,
+          2160,
+          2161,
+          2169,
+          2178,
+          2185,
+          2198,
+          2229,
+          2230,
+          2253,
+          2255,
+          2269,
+          2270,
+          2273,
+          2278,
+          2291,
+          2296,
+          2308,
+          2317,
+          2352,
+          2390,
+          2420,
+          2438,
+          2444,
+          2459,
+          2461,
+          2464,
+          2466,
+          2479,
+          2491,
+          2516,
+          2521,
+          2531,
+          2544,
+          2554,
+          2556,
+          2583,
+          2605,
+          2616,
+          2619,
+          2634,
+          2643,
+          2649,
+          2650,
+          2687,
+          2702,
+          2704,
+          2709,
+          2712,
+          2714,
+          2721,
+          2727,
+          2735,
+          2736,
+          2740,
+          2748,
+          2750,
+          2752,
+          2755,
+          2756,
+          2758,
+          2764,
+          2765,
+          2768,
+          2769,
+          2772,
+          2776,
+          2778,
+          2779
+        ],
+        "supply_indices": [
+          91,
+          116,
+          167,
+          178,
+          182,
+          222,
+          223,
+          240,
+          258,
+          266,
+          284,
+          285,
+          294,
+          323,
+          326,
+          330,
+          337,
+          363,
+          369,
+          391,
+          393,
+          400,
+          413,
+          416,
+          453,
+          464,
+          484,
+          486,
+          495,
+          523,
+          525,
+          564,
+          602,
+          605,
+          640,
+          680,
+          688,
+          772,
+          794,
+          802,
+          816,
+          836,
+          857,
+          874,
+          930,
+          958,
+          959,
+          969,
+          970,
+          985,
+          1019,
+          1069,
+          1111,
+          1114,
+          1137,
+          1146,
+          1151,
+          1161,
+          1169,
+          1190,
+          1311,
+          1333,
+          1345,
+          1354,
+          1392,
+          1448,
+          1485,
+          1501,
+          1511,
+          1515,
+          1549,
+          1550,
+          1621,
+          1639,
+          1662,
+          1683,
+          1759,
+          1768,
+          1774,
+          1777,
+          1795,
+          1850,
+          1904,
+          1911,
+          1926,
+          1935,
+          1948,
+          1953,
+          1968,
+          2000,
+          2012,
+          2052,
+          2071,
+          2101,
+          2117,
+          2121,
+          2123,
+          2170,
+          2171,
+          2174,
+          2181,
+          2188,
+          2199,
+          2288,
+          2326,
+          2372,
+          2394,
+          2401,
+          2435,
+          2437,
+          2447,
+          2462,
+          2471,
+          2501,
+          2508,
+          2526,
+          2533,
+          2550,
+          2602,
+          2622,
+          2635,
+          2646,
+          2654,
+          2659,
+          2670,
+          2694,
+          2705,
+          2726,
+          2734,
+          2735,
+          2740,
+          2814,
+          2821,
+          2832,
+          2865,
+          2881,
+          2897,
+          2906,
+          2942,
+          2956,
+          2993,
+          3001,
+          3006,
+          3012,
+          3025,
+          3029,
+          3041,
+          3076,
+          3088,
+          3092,
+          3116,
+          3125,
+          3132,
+          3134,
+          3180,
+          3203,
+          3210,
+          3251,
+          3284,
+          3298,
+          3302,
+          3306,
+          3311,
+          3327,
+          3339,
+          3358,
+          3370,
+          3374,
+          3393,
+          3395,
+          3403,
+          3415,
+          3423,
+          3447,
+          3504,
+          3515,
+          3529,
+          3577,
+          3591,
+          3592,
+          3650,
+          3664,
+          3704,
+          3705,
+          3711,
+          3728,
+          3799,
+          3830,
+          3910,
+          3953,
+          3983,
+          3996,
+          4001,
+          4014,
+          4048,
+          4066,
+          4070,
+          4074,
+          4079,
+          4143,
+          4155,
+          4169,
+          4226,
+          4231,
+          4248,
+          4267,
+          4278,
+          4339,
+          4379,
+          4404,
+          4413,
+          4417,
+          4419,
+          4420,
+          4421,
+          4423,
+          4429,
+          4430,
+          4432,
+          4447,
+          4473,
+          4500,
+          4531,
+          4566,
+          4578,
+          4589,
+          4590,
+          4591,
+          4593,
+          4608,
+          4609,
+          4610,
+          4611,
+          4612,
+          4619,
+          4622,
+          4624,
+          4625,
+          4626,
+          4628,
+          4629,
+          4634,
+          4638,
+          4642,
+          4644,
+          4657,
+          4661,
+          4662,
+          4663,
+          4683,
+          4702,
+          4706,
+          4725,
+          4736,
+          4737,
+          4756,
+          4764,
+          4784,
+          4804,
+          4805,
+          4806,
+          4817,
+          4832,
+          4834,
+          4900,
+          4901,
+          4903,
+          4908,
+          4909,
+          4930,
+          4931,
+          4936,
+          4951,
+          4955,
+          4956,
+          4957,
+          4968,
+          4976,
+          4977,
+          4991,
+          5003,
+          5004,
+          5005,
+          5021,
+          5022,
+          5031,
+          5043,
+          5125,
+          5159,
+          5183,
+          5212,
+          5237,
+          5248,
+          5264,
+          5277,
+          5297,
+          5298,
+          5308,
+          5309,
+          5314,
+          5333,
+          5347,
+          5401,
+          5446,
+          5450,
+          5474,
+          5499,
+          5515,
+          5520,
+          5542,
+          5543,
+          5546,
+          5570,
+          5571,
+          5572,
+          5582,
+          5583,
+          5602,
+          5603,
+          5606,
+          5610,
+          5620,
+          5640,
+          5673,
+          5710,
+          5713,
+          5866,
+          5896,
+          6022,
+          6023,
+          6060,
+          6061,
+          6098,
+          6148,
+          6186,
+          6192,
+          6259,
+          6266,
+          6288,
+          6299,
+          6366,
+          6475,
+          6497,
+          6522,
+          6524,
+          6539,
+          6543,
+          6560,
+          6561,
+          6569,
+          6578,
+          6585,
+          6598,
+          6612,
+          6629,
+          6630,
+          6653,
+          6655,
+          6669,
+          6670,
+          6673,
+          6678,
+          6691,
+          6696,
+          6708,
+          6717,
+          6752,
+          6790,
+          6804,
+          6810,
+          6820,
+          6823,
+          6838,
+          6844,
+          6859,
+          6861,
+          6864,
+          6866,
+          6879,
+          6891,
+          6916,
+          6921,
+          6929,
+          6931,
+          6944,
+          6954,
+          6956,
+          6983,
+          7005,
+          7016,
+          7019,
+          7034,
+          7043,
+          7049,
+          7050,
+          7087,
+          7102,
+          7104,
+          7109,
+          7112,
+          7114,
+          7121,
+          7122,
+          7127,
+          7135,
+          7136,
+          7140,
+          7148,
+          7150,
+          7152,
+          7153,
+          7155,
+          7156,
+          7158,
+          7164,
+          7165,
+          7168,
+          7169,
+          7172,
+          7176,
+          7178,
+          7179
+        ],
+        "demand": 2398,
+        "capacity": 2235,
+        "deficit": 163,
+        "rhs": 191,
+        "period": 47
+      }
+    }
+  },
+  "shared_cut_projection": {
+    "status": "optimal",
+    "solver_status": 2,
+    "seconds": 18.997497500000463,
+    "bound": 277.0,
+    "objective": 277.0,
+    "gap": 0.0,
+    "nodes": 1.0,
+    "audit": {
+      "total_deficit": 59,
+      "worst_period_deficit": 13,
+      "unmet_periods": 27,
+      "periods": 526,
+      "legal_access": true,
+      "total_cost": 3039.0,
+      "new_cost": 277.0,
+      "onsite_count": 394,
+      "new_count": 19,
+      "worst": {
+        "demand_cells": [
+          356,
+          365,
+          406,
+          417,
+          434,
+          605,
+          1208,
+          1218,
+          1241,
+          1506,
+          1554,
+          2446,
+          2500,
+          2510,
+          2511,
+          2520,
+          2571,
+          2583,
+          2748
+        ],
+        "supply_indices": [
+          217,
+          639,
+          794,
+          941,
+          1208,
+          1270,
+          1335,
+          1379,
+          1455,
+          1549,
+          1736,
+          1759,
+          2012,
+          2029,
+          2082,
+          2174,
+          2474,
+          2579,
+          2942,
+          3246,
+          3267,
+          3571,
+          3769,
+          4014,
+          4373,
+          4756,
+          4765,
+          4806,
+          4817,
+          4834,
+          5005,
+          5580,
+          5608,
+          5618,
+          5641,
+          5868,
+          5906,
+          5954,
+          5991,
+          6846,
+          6900,
+          6910,
+          6911,
+          6920,
+          6971,
+          6983,
+          7148
+        ],
+        "demand": 551,
+        "capacity": 538,
+        "deficit": 13,
+        "rhs": 25,
+        "period": 24
+      }
+    }
+  }
+}

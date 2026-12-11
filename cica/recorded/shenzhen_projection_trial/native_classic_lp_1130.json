@@ -1,0 +1,16 @@
+{
+  "source_sha256": "690afdf4ee1635a461aa70ccb9d0180a4f818e84387baa4e6f6bc248047931a2",
+  "certificate_rows": 97,
+  "variable_count": 728,
+  "results": {
+    "raw_spatial_rhs": {
+      "lower_bound": 696.5,
+      "optimizer_seconds": 0.013808700000481622
+    },
+    "integer_rounded_spatial_rhs": {
+      "lower_bound": 798.0,
+      "optimizer_seconds": 0.0029455999992933357
+    }
+  },
+  "interpretation": "valid finite-pool LP lower bounds, not feasible discrete engineering"
+}

@@ -1,0 +1,22 @@
+{
+  "status": "infeasible",
+  "solver_status": 3,
+  "seconds": 28.97389369999928,
+  "bound": null,
+  "objective": null,
+  "gap": null,
+  "nodes": 1.0,
+  "tag": "right_joint_W1393_unchanged",
+  "seeded_cuts": 301,
+  "separated_supports": [],
+  "mode": "full",
+  "capital_budget": 1393,
+  "proof": "infeasible_integer_master_with_valid_original_graph_cuts",
+  "ratio": "11/10",
+  "changed_entries": 45150,
+  "changed_cells": 1365,
+  "changed_periods": 526,
+  "right_contract": true,
+  "demand_sha256": "d9a87cb97571330301481885be74bb27ec3a75cbe429b3381d7ec611d51031a3",
+  "contract_periods": 526
+}

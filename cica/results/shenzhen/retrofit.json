@@ -1,0 +1,181 @@
+{
+  "left_current": {
+    "status": "optimal",
+    "solver_status": 2,
+    "seconds": 27.13602290000199,
+    "bound": 1207.0,
+    "objective": 1207.0,
+    "gap": 0.0,
+    "nodes": 1.0,
+    "mode": "full",
+    "n_pool": 127,
+    "n_laminar": null,
+    "lazy_supports": [
+      [
+        20,
+        21
+      ],
+      [
+        737,
+        738,
+        760,
+        777,
+        778,
+        800,
+        801,
+        814
+      ],
+      [
+        535,
+        536,
+        551
+      ],
+      [
+        393,
+        416
+      ],
+      [
+        1130,
+        1131
+      ],
+      [
+        737,
+        738
+      ]
+    ],
+    "minutes_limit": 1.3333333333333333,
+    "new_capital": 291.0,
+    "original_capital": 908.0,
+    "access_units": 2,
+    "access_groups": {
+      "75": 1,
+      "292": 1
+    },
+    "original_graph": {
+      "total_deficit": 0,
+      "worst_period_deficit": 0,
+      "unmet_periods": 0,
+      "periods": 525,
+      "legal_access": true,
+      "total_cost": 1199.0,
+      "new_cost": 291.0,
+      "onsite_count": 139,
+      "new_count": 17,
+      "worst": null
+    },
+    "plan": "left_current.npy"
+  },
+  "left_expanded": {
+    "status": "optimal",
+    "solver_status": 2,
+    "seconds": 40.272337599999446,
+    "bound": 1113.0,
+    "objective": 1113.0,
+    "gap": 0.0,
+    "nodes": 1.0,
+    "mode": "full",
+    "n_pool": 127,
+    "n_laminar": null,
+    "lazy_supports": [
+      [
+        20,
+        21
+      ],
+      [
+        737,
+        738,
+        760,
+        777,
+        778,
+        800,
+        801,
+        814
+      ],
+      [
+        535,
+        536,
+        551
+      ],
+      [
+        393,
+        416
+      ],
+      [
+        1130,
+        1131
+      ]
+    ],
+    "minutes_limit": 1.3333333333333333,
+    "new_capital": 65.0,
+    "original_capital": 1040.0,
+    "access_units": 2,
+    "access_groups": {
+      "75": 1,
+      "292": 1
+    },
+    "original_graph": {
+      "total_deficit": 0,
+      "worst_period_deficit": 0,
+      "unmet_periods": 0,
+      "periods": 525,
+      "legal_access": true,
+      "total_cost": 1105.0,
+      "new_cost": 65.0,
+      "onsite_count": 124,
+      "new_count": 5,
+      "worst": null
+    },
+    "plan": "left_expanded.npy"
+  },
+  "retrofit_right": {
+    "status": "optimal",
+    "solver_status": 2,
+    "seconds": 48.20179030000145,
+    "bound": 1231.0,
+    "objective": 1231.0,
+    "gap": 0.0,
+    "nodes": 1.0,
+    "mode": "full",
+    "n_pool": 128,
+    "n_laminar": null,
+    "lazy_supports": [
+      [
+        1102,
+        1105,
+        1106,
+        1107,
+        1109,
+        1116,
+        1121,
+        1122,
+        1124
+      ]
+    ],
+    "minutes_limit": 1.3333333333333333,
+    "new_capital": 291.0,
+    "original_capital": 924.0,
+    "access_units": 4,
+    "access_groups": {
+      "75": 1,
+      "259": 2,
+      "292": 1
+    },
+    "original_graph": {
+      "total_deficit": 0,
+      "worst_period_deficit": 0,
+      "unmet_periods": 0,
+      "periods": 525,
+      "legal_access": true,
+      "total_cost": 1215.0,
+      "new_cost": 291.0,
+      "onsite_count": 140,
+      "new_count": 17,
+      "worst": null
+    },
+    "plan": "retrofit_right.npy"
+  },
+  "installed": {
+    "capital": 1199,
+    "extra_access_units": 4
+  }
+}

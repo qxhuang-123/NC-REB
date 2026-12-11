@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.npz -text
+*.npy -text
+
+# Preserve archival record text, including its original whitespace.
+cica/recorded/** -text whitespace=-blank-at-eol,-blank-at-eof

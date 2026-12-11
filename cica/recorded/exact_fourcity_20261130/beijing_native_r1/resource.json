@@ -1,0 +1,13 @@
+{
+  "city": "beijing",
+  "method": "native",
+  "replica": 1,
+  "returncode": 0,
+  "process_wall_seconds": 36.91565710000032,
+  "peak_rss_mib": 171.06640625,
+  "peak_private_mib": 152.3828125,
+  "minimum_available_gib": 10.039287567138672,
+  "guard_stop": null,
+  "algorithm_budget_seconds": 120.0,
+  "private_memory_limit_gib": 6
+}

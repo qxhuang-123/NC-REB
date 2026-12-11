@@ -1,0 +1,48 @@
+{
+  "original_group": 59,
+  "original_capital": 876,
+  "benchmark_quota": 4,
+  "positive_candidate": 2669,
+  "all_other_projects_fixed": true,
+  "original_upgrades_in_group_can_be_reassigned": true,
+  "proof_minimum_top_up_at_fixed_candidates": 2,
+  "proof_any_repair_requires_site_if_no_top_up": true,
+  "comparison": {
+    "switch_location": {
+      "capital": 881,
+      "incremental_capital": 5,
+      "additional_candidate_capacity": 4,
+      "group_capacity": 4,
+      "group_original_gains": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "rows_verified": 525,
+      "tested": 4,
+      "full_replayed": 1,
+      "possible_group_assignments": 56
+    },
+    "buy_two_access": {
+      "capital": 876,
+      "incremental_capital": 0,
+      "additional_candidate_capacity": 0,
+      "group_capacity": 6,
+      "group_original_gains": [
+        0,
+        0,
+        4,
+        2,
+        0,
+        0
+      ],
+      "rows_verified": 525,
+      "tested": 40,
+      "full_replayed": 1,
+      "possible_group_assignments": 78
+    }
+  }
+}

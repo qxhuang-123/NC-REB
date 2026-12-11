@@ -1,0 +1,19 @@
+NC-REB 四城四方法统一首轮表（每个配置均只取r1，不混入复测均值）
+时间单位秒；内存为采样峰值RSS MiB；未完成的时间是停止时间。
+城市 | 方法 | 状态 | 完整最优资本 | 构建与搜索 | 原图独立复核 | 总时间 | 峰值RSS | 停止原因
+深圳 | Gurobi-MIP | unfinished | — | 120.76 | — | 120.76 | 1623.4 | time_limit
+深圳 | Benders | unfinished | — | 123.07 | — | 123.07 | 117.5 | time_limit
+深圳 | Benders+ | optimal | 876 | 36.43 | 3.28 | 39.72 | 106.3 | 全局最优
+深圳 | CICA | optimal | 876 | 6.51 | 3.18 | 9.69 | 131.5 | 全局最优
+北京 | Gurobi-MIP | unfinished | — | 125.39 | — | 125.39 | 5313.7 | time_limit
+北京 | Benders | unfinished | — | 122.16 | — | 122.16 | 189.5 | time_limit
+北京 | Benders+ | optimal | 3354 | 103.27 | 6.04 | 109.31 | 127.5 | 全局最优
+北京 | CICA | optimal | 3354 | 30.26 | 5.16 | 35.42 | 171.1 | 全局最优
+上海 | Gurobi-MIP | unfinished | — | — | — | — | 5692.5 | private_memory_guard
+上海 | Benders | unfinished | — | 120.09 | — | 120.09 | 171.0 | time_limit
+上海 | Benders+ | optimal | 2456 | 112.08 | 6.82 | 118.90 | 129.2 | 全局最优
+上海 | CICA | optimal | 2456 | 28.11 | 5.26 | 33.36 | 176.2 | 全局最优
+重庆 | Gurobi-MIP | unfinished | — | 124.99 | — | 124.99 | 2951.0 | time_limit
+重庆 | Benders | unfinished | — | 120.18 | — | 120.18 | 217.1 | time_limit
+重庆 | Benders+ | optimal | 5889 | 116.00 | 6.53 | 122.53 | 136.8 | 全局最优
+重庆 | CICA | optimal | 5889 | 54.16 | 5.32 | 59.48 | 169.2 | 全局最优

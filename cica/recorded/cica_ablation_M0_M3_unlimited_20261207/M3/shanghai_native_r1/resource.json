@@ -1,0 +1,9 @@
+{
+  "guard_stop": null,
+  "process_wall_seconds": 8.662733400000434,
+  "peak_rss_mib": 177.50390625,
+  "peak_private_mib": 161.24609375,
+  "min_available_gib": 3.190673828125,
+  "returncode": 0,
+  "stopped": "2026-12-07T14:50:40"
+}

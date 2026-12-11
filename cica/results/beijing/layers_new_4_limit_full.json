@@ -1,0 +1,17 @@
+{
+  "status": "mathematical_infeasible",
+  "witness": {
+    "cells": [
+      2372
+    ],
+    "sites": [
+      3467,
+      6217
+    ],
+    "time": 0,
+    "demand": 68,
+    "capacity": 64,
+    "free_menu_capacity": 64
+  },
+  "seconds": 0.026583500002743676
+}

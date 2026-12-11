@@ -1,0 +1,9 @@
+{
+  "common_optimum_at_quota8": 16,
+  "per_period_mcf_bound": 6,
+  "joint_infeasible_at_quota6": true,
+  "heuristic_stall_not_infeasibility": true,
+  "union_excess_access": 2,
+  "exact_growth_bound": "4/3",
+  "upper_attained_and_right_side_infeasible": true
+}

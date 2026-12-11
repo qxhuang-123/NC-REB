@@ -1,0 +1,150 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 40.13010959999974,
+  "bound": 2791.0,
+  "objective": 2791.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "support600_onsite_singleton_endpoint",
+  "seeded_cuts": 561,
+  "separated_supports": [
+    [
+      1046,
+      1082,
+      1083
+    ],
+    [
+      1773,
+      1774,
+      1795,
+      1846
+    ],
+    [
+      632,
+      654,
+      711,
+      732
+    ],
+    [
+      632,
+      654
+    ],
+    [
+      1773,
+      1774,
+      1795
+    ],
+    [
+      711,
+      732
+    ],
+    [
+      1274,
+      1299,
+      1300
+    ],
+    [
+      1189,
+      1211,
+      1212
+    ],
+    [
+      543,
+      570
+    ],
+    [
+      1153,
+      1180
+    ],
+    [
+      2292,
+      2305,
+      2306,
+      2320
+    ],
+    [
+      2292,
+      2305,
+      2306
+    ],
+    [
+      1908,
+      1909,
+      1940
+    ],
+    [
+      1090,
+      1114,
+      1115
+    ],
+    [
+      1298,
+      1329
+    ],
+    [
+      2172,
+      2189,
+      2190
+    ],
+    [
+      2304,
+      2319
+    ],
+    [
+      2125,
+      2142
+    ],
+    [
+      263,
+      264,
+      265
+    ],
+    [
+      1234,
+      1259
+    ],
+    [
+      798,
+      839
+    ],
+    [
+      1186,
+      1187
+    ],
+    [
+      636,
+      658
+    ],
+    [
+      1894,
+      1920
+    ],
+    [
+      2450,
+      2456
+    ],
+    [
+      2502,
+      2509
+    ]
+  ],
+  "mode": "full",
+  "capital_budget": null,
+  "demand_sha256": "24622c9b6c600ebc4f6fb3a0674c0516cfe8b7f8dc15f4e034b5369df653512e",
+  "contract_periods": 527,
+  "plan": "support600_onsite_singleton_endpoint.npy",
+  "plan_sha256": "1d6465771445e2681ebcfe8755eb630fbd370e650f86468db7538b0547e173d3",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 527,
+    "legal_access": true,
+    "total_cost": 2791.0,
+    "new_cost": 0.0,
+    "onsite_count": 542,
+    "new_count": 0,
+    "worst": null
+  }
+}

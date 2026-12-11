@@ -1,0 +1,584 @@
+{
+  "radius": 600,
+  "edges": 13932,
+  "positive_supports": [
+    {
+      "cells": [
+        61
+      ],
+      "time_index": 0,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        147
+      ],
+      "time_index": 280,
+      "deficit": 3
+    },
+    {
+      "cells": [
+        152
+      ],
+      "time_index": 1,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        380
+      ],
+      "time_index": 55,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        390
+      ],
+      "time_index": 15,
+      "deficit": 7
+    },
+    {
+      "cells": [
+        431
+      ],
+      "time_index": 150,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        437
+      ],
+      "time_index": 219,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        526
+      ],
+      "time_index": 26,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        534
+      ],
+      "time_index": 48,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        945
+      ],
+      "time_index": 291,
+      "deficit": 3
+    },
+    {
+      "cells": [
+        1038
+      ],
+      "time_index": 288,
+      "deficit": 4
+    },
+    {
+      "cells": [
+        1047
+      ],
+      "time_index": 6,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        1168
+      ],
+      "time_index": 0,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        1374
+      ],
+      "time_index": 0,
+      "deficit": 5
+    },
+    {
+      "cells": [
+        1412
+      ],
+      "time_index": 0,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        1479
+      ],
+      "time_index": 6,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        1630
+      ],
+      "time_index": 78,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        1720
+      ],
+      "time_index": 415,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        2112
+      ],
+      "time_index": 0,
+      "deficit": 5
+    },
+    {
+      "cells": [
+        2132
+      ],
+      "time_index": 24,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        2558
+      ],
+      "time_index": 154,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        2701
+      ],
+      "time_index": 439,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        2715
+      ],
+      "time_index": 216,
+      "deficit": 3
+    },
+    {
+      "cells": [
+        2809
+      ],
+      "time_index": 248,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        2912
+      ],
+      "time_index": 160,
+      "deficit": 3
+    },
+    {
+      "cells": [
+        147,
+        2093
+      ],
+      "time_index": 280,
+      "deficit": 3
+    },
+    {
+      "cells": [
+        151,
+        152
+      ],
+      "time_index": 264,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        431,
+        2093
+      ],
+      "time_index": 150,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        437,
+        2093
+      ],
+      "time_index": 219,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        1125,
+        1152
+      ],
+      "time_index": 247,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        1727,
+        1728
+      ],
+      "time_index": 1,
+      "deficit": 3
+    },
+    {
+      "cells": [
+        2093,
+        2132
+      ],
+      "time_index": 24,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        2111,
+        2112
+      ],
+      "time_index": 360,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        2558,
+        2559
+      ],
+      "time_index": 343,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        2713,
+        2715
+      ],
+      "time_index": 216,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        61,
+        2093,
+        2716
+      ],
+      "time_index": 0,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        61,
+        2093,
+        2717
+      ],
+      "time_index": 0,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        68,
+        1630,
+        2093
+      ],
+      "time_index": 269,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        430,
+        431,
+        2093
+      ],
+      "time_index": 198,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        431,
+        1630,
+        2093
+      ],
+      "time_index": 78,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        61,
+        68,
+        2093,
+        2717
+      ],
+      "time_index": 27,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        61,
+        147,
+        2093,
+        2716
+      ],
+      "time_index": 144,
+      "deficit": 4
+    },
+    {
+      "cells": [
+        61,
+        2093,
+        2132,
+        2716
+      ],
+      "time_index": 24,
+      "deficit": 4
+    },
+    {
+      "cells": [
+        61,
+        2093,
+        2132,
+        2717
+      ],
+      "time_index": 24,
+      "deficit": 4
+    },
+    {
+      "cells": [
+        61,
+        2093,
+        2716,
+        2717
+      ],
+      "time_index": 0,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        1720,
+        2093,
+        2558,
+        2559
+      ],
+      "time_index": 415,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        2093,
+        2261,
+        2558,
+        2559
+      ],
+      "time_index": 343,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        61,
+        68,
+        2093,
+        2716,
+        2717
+      ],
+      "time_index": 27,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        61,
+        2093,
+        2132,
+        2716,
+        2717
+      ],
+      "time_index": 24,
+      "deficit": 4
+    },
+    {
+      "cells": [
+        68,
+        437,
+        2093,
+        2716,
+        2717
+      ],
+      "time_index": 219,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        2093,
+        2111,
+        2112,
+        2716,
+        2717
+      ],
+      "time_index": 360,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        2093,
+        2132,
+        2504,
+        2716,
+        2717
+      ],
+      "time_index": 337,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        61,
+        68,
+        437,
+        2093,
+        2716,
+        2717
+      ],
+      "time_index": 219,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        61,
+        68,
+        2093,
+        2132,
+        2716,
+        2717
+      ],
+      "time_index": 194,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        61,
+        70,
+        1630,
+        2093,
+        2716,
+        2717
+      ],
+      "time_index": 144,
+      "deficit": 4
+    },
+    {
+      "cells": [
+        61,
+        70,
+        2093,
+        2132,
+        2716,
+        2717
+      ],
+      "time_index": 24,
+      "deficit": 4
+    },
+    {
+      "cells": [
+        61,
+        1630,
+        2093,
+        2132,
+        2716,
+        2717
+      ],
+      "time_index": 144,
+      "deficit": 6
+    },
+    {
+      "cells": [
+        61,
+        1791,
+        2093,
+        2132,
+        2716,
+        2717
+      ],
+      "time_index": 312,
+      "deficit": 4
+    },
+    {
+      "cells": [
+        61,
+        70,
+        430,
+        2093,
+        2132,
+        2716,
+        2717
+      ],
+      "time_index": 72,
+      "deficit": 3
+    },
+    {
+      "cells": [
+        61,
+        70,
+        431,
+        1791,
+        2093,
+        2716,
+        2717
+      ],
+      "time_index": 96,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        61,
+        1791,
+        2093,
+        2132,
+        2713,
+        2715,
+        2716
+      ],
+      "time_index": 216,
+      "deficit": 3
+    },
+    {
+      "cells": [
+        61,
+        70,
+        147,
+        1630,
+        2093,
+        2132,
+        2716,
+        2717
+      ],
+      "time_index": 144,
+      "deficit": 8
+    },
+    {
+      "cells": [
+        61,
+        70,
+        2093,
+        2132,
+        2713,
+        2715,
+        2716,
+        2717
+      ],
+      "time_index": 216,
+      "deficit": 5
+    },
+    {
+      "cells": [
+        61,
+        147,
+        430,
+        2093,
+        2132,
+        2716,
+        2717,
+        2767
+      ],
+      "time_index": 288,
+      "deficit": 4
+    }
+  ]
+}

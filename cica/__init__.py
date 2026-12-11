@@ -1,0 +1,1 @@
+"""CICA common-investment implementation."""

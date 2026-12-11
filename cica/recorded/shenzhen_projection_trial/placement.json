@@ -1,0 +1,61 @@
+{
+  "other_projects_fixed": true,
+  "uninstalled_original_expansion_can_be_reassigned": true,
+  "minimum_additional_access_if_distant_site_mandatory": 4,
+  "bottleneck_cell": 521,
+  "binding_period_index": 30,
+  "peak_demand": 15,
+  "access_group": 124,
+  "original_site": 1022,
+  "reachable_candidate": 2916,
+  "distant_candidate": 2954,
+  "scenarios": {
+    "base": {
+      "capital": 876,
+      "extra_capital": 0,
+      "access_for_group": 4,
+      "use_same_group": 4,
+      "local_capacity": 16,
+      "local_slack": 1,
+      "violating_periods": 0,
+      "maximum_unmet": 0,
+      "aggregate_unmet": 0
+    },
+    "distant_swap": {
+      "capital": 881,
+      "extra_capital": 5,
+      "access_for_group": 4,
+      "use_same_group": 4,
+      "local_capacity": 12,
+      "local_slack": -3,
+      "violating_periods": 9,
+      "maximum_unmet": 3,
+      "aggregate_unmet": 22
+    },
+    "reachable_swap": {
+      "capital": 881,
+      "extra_capital": 5,
+      "access_for_group": 4,
+      "use_same_group": 4,
+      "local_capacity": 16,
+      "local_slack": 1,
+      "violating_periods": 0,
+      "maximum_unmet": 0,
+      "aggregate_unmet": 0
+    },
+    "retain_original_and_buy_access": {
+      "capital": 889,
+      "extra_capital": 13,
+      "access_for_group": 8,
+      "use_same_group": 8,
+      "local_capacity": 16,
+      "local_slack": 1,
+      "violating_periods": 0,
+      "maximum_unmet": 0,
+      "aggregate_unmet": 0
+    },
+    "existing_distance_m": 220.2693961631192,
+    "reachable_distance_m": 0.0,
+    "distant_distance_m": 1802.7756377319947
+  }
+}

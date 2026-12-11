@@ -1,0 +1,147 @@
+{
+  "off": {
+    "mode": "off",
+    "seconds": 302.85839359999954,
+    "queries_seconds": 216.11255089997576,
+    "sections": 179.5842824000065,
+    "nodes": 42.0,
+    "origins": {
+      "zero_certificate": 14,
+      "optimizer": 140
+    },
+    "projection_seconds": 0,
+    "proofs": {},
+    "original_contract_preparation_seconds": 61.303376600018964,
+    "projection_cuts": 0,
+    "investment_flows": 0,
+    "optimal": 56,
+    "infeasible": 98,
+    "median_optimal_query_time": 0.31217340000148397,
+    "median_infeasible_query_time": 0.1304501499980688,
+    "native_flows": 113908,
+    "native_formulas": 3395,
+    "final_graph_flows": 3675,
+    "optimizer_calls": 140,
+    "candidate_callbacks": 277,
+    "changed_project_hashes_vs_archive": 0,
+    "verified_plans": 7
+  },
+  "single": {
+    "mode": "single",
+    "seconds": 252.76448850000088,
+    "queries_seconds": 223.74625319998086,
+    "sections": 178.75744750000376,
+    "nodes": 42.0,
+    "origins": {
+      "zero_certificate": 14,
+      "optimizer": 42,
+      "projection_proof": 98
+    },
+    "projection_seconds": 0.3564838999773201,
+    "proofs": {
+      "menu_or_support": 98
+    },
+    "original_contract_preparation_seconds": 21.134172099998978,
+    "projection_cuts": 0,
+    "investment_flows": 0,
+    "optimal": 56,
+    "infeasible": 98,
+    "median_optimal_query_time": 0.32036444999903324,
+    "median_infeasible_query_time": 0.003398699998797383,
+    "native_flows": 113892,
+    "native_formulas": 3395,
+    "final_graph_flows": 3675,
+    "optimizer_calls": 42,
+    "candidate_callbacks": 277,
+    "changed_project_hashes_vs_archive": 0,
+    "verified_plans": 7
+  },
+  "joint": {
+    "mode": "joint",
+    "seconds": 256.14615330000015,
+    "queries_seconds": 230.33823639999173,
+    "sections": 184.87180400000216,
+    "nodes": 42.0,
+    "origins": {
+      "zero_certificate": 14,
+      "optimizer": 42,
+      "projection_proof": 98
+    },
+    "projection_seconds": 0.3671546000005037,
+    "proofs": {
+      "menu_or_support": 98
+    },
+    "original_contract_preparation_seconds": 22.24895129998913,
+    "projection_cuts": 0,
+    "investment_flows": 0,
+    "optimal": 56,
+    "infeasible": 98,
+    "median_optimal_query_time": 0.31969369999933406,
+    "median_infeasible_query_time": 0.00280525000198395,
+    "native_flows": 113892,
+    "native_formulas": 3395,
+    "final_graph_flows": 3675,
+    "optimizer_calls": 42,
+    "candidate_callbacks": 277,
+    "changed_project_hashes_vs_archive": 0,
+    "verified_plans": 7
+  },
+  "laminar": {
+    "mode": "laminar",
+    "seconds": 278.65337910000017,
+    "queries_seconds": 247.12139760001082,
+    "sections": 192.44650309999633,
+    "nodes": 42.0,
+    "origins": {
+      "zero_certificate": 14,
+      "optimizer": 42,
+      "projection_proof": 98
+    },
+    "projection_seconds": 3.0830529000086244,
+    "proofs": {
+      "menu_or_support": 98
+    },
+    "original_contract_preparation_seconds": 26.20710820000386,
+    "projection_cuts": 0,
+    "investment_flows": 42,
+    "optimal": 56,
+    "infeasible": 98,
+    "median_optimal_query_time": 0.40391619999900286,
+    "median_infeasible_query_time": 0.003916650000974187,
+    "native_flows": 113892,
+    "native_formulas": 3395,
+    "final_graph_flows": 3675,
+    "optimizer_calls": 42,
+    "candidate_callbacks": 277,
+    "changed_project_hashes_vs_archive": 0,
+    "verified_plans": 7
+  },
+  "no_mip": {
+    "seconds": 0.7705075999983819,
+    "stats": {
+      "optimal": 14,
+      "needs_integer_search": 42,
+      "infeasible": 98
+    }
+  },
+  "highs": {
+    "origins": {
+      "zero_certificate": 14,
+      "highs_delayed_cuts": 6,
+      "monotone_optimum": 36,
+      "projection_proof": 98
+    },
+    "stats": {
+      "optimal": 56,
+      "milp_calls": 30,
+      "space_cuts": 24,
+      "infeasible": 98,
+      "original_verified_plans": 7,
+      "independent_original_flows": 3675
+    },
+    "closed": 154,
+    "elapsed": 128.9326003999995,
+    "engine": "1.16.0",
+    "complete": true
+  }
+}

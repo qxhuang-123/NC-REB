@@ -1,0 +1,175 @@
+{
+  "projections": {
+    "off": {
+      "elapsed": 126.41758869999921,
+      "stats": {
+        "calls": 154,
+        "seconds": 0.3308298000047216
+      },
+      "space_cuts": 24,
+      "engineering_rounds": 30,
+      "operating_flows": 55054
+    },
+    "always": {
+      "elapsed": 125.2292879000006,
+      "stats": {
+        "calls": 154,
+        "laminar_attempts": 56,
+        "investment_flows": 42,
+        "generated_rows": 0,
+        "joint_policy_proofs": 0,
+        "seconds": 2.979357500000333
+      },
+      "space_cuts": 24,
+      "engineering_rounds": 30,
+      "operating_flows": 55054
+    },
+    "adaptive": {
+      "elapsed": 131.34253059999992,
+      "stats": {
+        "calls": 154,
+        "adaptive_skips": 40,
+        "seconds": 2.4339275000011185,
+        "laminar_attempts": 16,
+        "investment_flows": 16,
+        "generated_rows": 0,
+        "joint_policy_proofs": 0
+      },
+      "space_cuts": 24,
+      "engineering_rounds": 30,
+      "operating_flows": 55054
+    },
+    "previous": {
+      "elapsed": 133.07646079999995,
+      "stats": {
+        "calls": 154,
+        "laminar_attempts": 56,
+        "investment_flows": 42,
+        "generated_rows": 0,
+        "joint_policy_proofs": 0,
+        "seconds": 2.865329900009783
+      },
+      "space_cuts": 24,
+      "engineering_rounds": 30,
+      "operating_flows": 55054
+    }
+  },
+  "classic_capital": {
+    "native": 876,
+    "greedy": 894,
+    "greedy_exchange": 876,
+    "periodwise_union": 901,
+    "all_period_mcf_union": 1012
+  },
+  "growth_boundary": {
+    "method": "native",
+    "status": "optimal",
+    "cost": 1199,
+    "rounds": 8,
+    "lower_bound": 1199,
+    "seconds": 16.211381699999947,
+    "search": {
+      "largest_frontier": 198
+    },
+    "multiplier": "16/13",
+    "structural_upper": {
+      "cell": 283,
+      "raw_peak": 65,
+      "maximum_reachable_capacity": 80,
+      "groups": [
+        57
+      ],
+      "bound": "16/13"
+    },
+    "maximum_growth_certified": true,
+    "validation": {
+      "capital": 1199,
+      "shared_access_feasible": true,
+      "excess_access": 0,
+      "access_violations": [],
+      "service_feasible": true,
+      "violating_periods": 0,
+      "total_unserved": 0,
+      "worst_unserved": 0,
+      "verified_periods": 525,
+      "original_flows": 525
+    },
+    "plan_hash": "73831d14ba6db5ada6c410973b4773fe2bdcb471af9031bbeb04d5fd8ebb95b8"
+  },
+  "flow_lower_bound": 597.625,
+  "finite_lp_bounds": {
+    "raw_spatial_rhs": {
+      "lower_bound": 696.5,
+      "optimizer_seconds": 0.013808700000481622
+    },
+    "integer_rounded_spatial_rhs": {
+      "lower_bound": 798.0,
+      "optimizer_seconds": 0.0029455999992933357
+    }
+  },
+  "controlled_stress": {
+    "g59": {
+      "native_status": "optimal",
+      "native_cost": 881,
+      "native_origin": null,
+      "greedy_status": "heuristic_stalled",
+      "greedy_cost": null
+    },
+    "g116": {
+      "native_status": "infeasible",
+      "native_cost": null,
+      "native_origin": "finite_master_proof",
+      "greedy_status": "heuristic_stalled",
+      "greedy_cost": null
+    },
+    "g159": {
+      "native_status": "infeasible",
+      "native_cost": null,
+      "native_origin": "spatial_proof",
+      "greedy_status": "heuristic_stalled",
+      "greedy_cost": null
+    },
+    "g184": {
+      "native_status": "infeasible",
+      "native_cost": null,
+      "native_origin": "spatial_proof",
+      "greedy_status": "heuristic_stalled",
+      "greedy_cost": null
+    },
+    "g238": {
+      "native_status": "infeasible",
+      "native_cost": null,
+      "native_origin": "finite_master_proof",
+      "greedy_status": "heuristic_stalled",
+      "greedy_cost": null
+    },
+    "g245": {
+      "native_status": "optimal",
+      "native_cost": 881,
+      "native_origin": null,
+      "greedy_status": "heuristic_stalled",
+      "greedy_cost": null
+    },
+    "g270": {
+      "native_status": "optimal",
+      "native_cost": 876,
+      "native_origin": null,
+      "greedy_status": "feasible",
+      "greedy_cost": 894
+    },
+    "g313": {
+      "native_status": "infeasible",
+      "native_cost": null,
+      "native_origin": "spatial_proof",
+      "greedy_status": "heuristic_stalled",
+      "greedy_cost": null
+    },
+    "g339": {
+      "native_status": "infeasible",
+      "native_cost": null,
+      "native_origin": "spatial_proof",
+      "greedy_status": "heuristic_stalled",
+      "greedy_cost": null
+    }
+  }
+}

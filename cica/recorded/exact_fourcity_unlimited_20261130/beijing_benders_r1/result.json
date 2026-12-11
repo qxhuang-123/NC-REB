@@ -1,0 +1,17 @@
+{
+  "city": "beijing",
+  "method": "benders",
+  "replica": 1,
+  "status": "unfinished",
+  "reason": "user_stopped_long_run",
+  "record_origin": "supervisor_resource_and_manual_stop_records",
+  "cost": null,
+  "lower_bound": 3000,
+  "rounds": 16,
+  "active_round_at_stop": 17,
+  "generated_rows": 5236,
+  "process_wall_seconds": 142934.8809472,
+  "finished_local_time": "2026-12-02T09:37:14",
+  "total_seconds": null,
+  "time_limit_enabled": false
+}

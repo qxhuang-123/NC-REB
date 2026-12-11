@@ -1,0 +1,36 @@
+{
+  "requested_local_time": "2026-12-02T09:37:14+08:00",
+  "reason": "user_stopped_long_run",
+  "worker_pid": 21820,
+  "supervisor_pid": 35616,
+  "executable": "E:\\Users\\24qxh\\Python312\\python.exe",
+  "last_completed_progress": {
+    "status": "unfinished",
+    "cost": null,
+    "lower_bound": 3000,
+    "rounds": 16,
+    "component_profile_checks": 0,
+    "exact_profile_hits": 0,
+    "optimizer_calls": 16,
+    "optimizer_seconds": 76677.3830076,
+    "generated_rows": 5236,
+    "separation_flows": 8432
+  },
+  "resource_sample": {
+    "local_time": "2026-12-02T09:37:12",
+    "elapsed_seconds": 142932.45173250002,
+    "pid": 21820,
+    "rss_mib": 720.18359375,
+    "peak_rss_mib": 953.03125,
+    "peak_private_mib": 1363.91796875,
+    "cpu_seconds": 129017.09375,
+    "available_gib": 4.253192901611328,
+    "time_limit_enabled": false
+  },
+  "active_optimizer": {
+    "index": 17,
+    "status": "constructing_or_solving",
+    "local_time": "2026-12-01T15:13:59",
+    "logfile": "E:\\Users\\24qxh\\Desktop\\NC_REB_V13_结构与联合恢复\\results\\exact_fourcity_unlimited_20261130\\beijing_benders_r1\\optimizer_00017.log"
+  }
+}

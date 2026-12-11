@@ -1,0 +1,12 @@
+{
+  "radius_m": 4000,
+  "method": "component_benders",
+  "returncode": 0,
+  "process_wall_seconds": 77.82937109999966,
+  "peak_rss_mib": 164.96484375,
+  "peak_private_mib": 142.4375,
+  "minimum_available_gib": 7.908195495605469,
+  "guard_stop": null,
+  "budget_seconds": 600.0,
+  "finished_local_time": "2026-12-07T13:57:42"
+}

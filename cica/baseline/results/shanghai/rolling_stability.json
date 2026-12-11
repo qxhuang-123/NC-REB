@@ -1,0 +1,198 @@
+{
+  "rolling": {
+    "rolling_first_1_against_next20": {
+      "train_parts": 1,
+      "out_of_window_revision": {
+        "total_deficit": 242,
+        "worst_period_deficit": 16,
+        "unmet_periods": 84,
+        "periods": 175,
+        "legal_access": true,
+        "total_cost": 2137.0,
+        "new_cost": 254.0,
+        "onsite_count": 322,
+        "new_count": 18,
+        "worst": {
+          "demand_cells": [
+            13,
+            47,
+            73,
+            96,
+            104,
+            157,
+            244,
+            356,
+            406,
+            417,
+            434,
+            605,
+            838,
+            1046,
+            1203,
+            1240,
+            1667,
+            1697,
+            1928,
+            2102,
+            2126,
+            2145,
+            2146,
+            2147,
+            2353,
+            2425,
+            2448,
+            2583,
+            2742,
+            2781
+          ],
+          "supply_indices": [
+            266,
+            464,
+            482,
+            794,
+            930,
+            1006,
+            1375,
+            1435,
+            1490,
+            1515,
+            1695,
+            1759,
+            1896,
+            1931,
+            2012,
+            2026,
+            2117,
+            2174,
+            2240,
+            2278,
+            2447,
+            2501,
+            2821,
+            2942,
+            2970,
+            3276,
+            3333,
+            3602,
+            3880,
+            3934,
+            3953,
+            4014,
+            4216,
+            4317,
+            4413,
+            4447,
+            4473,
+            4496,
+            4504,
+            4557,
+            4644,
+            4756,
+            4806,
+            4817,
+            4834,
+            5005,
+            5238,
+            5446,
+            5474,
+            5602,
+            5603,
+            5640,
+            6067,
+            6097,
+            6328,
+            6502,
+            6526,
+            6545,
+            6546,
+            6547,
+            6753,
+            6825,
+            6848,
+            6983,
+            7142,
+            7180,
+            7181
+          ],
+          "demand": 371,
+          "capacity": 355,
+          "deficit": 16,
+          "rhs": 46,
+          "period": 39
+        }
+      },
+      "status": "optimal"
+    },
+    "rolling_first_2_against_next20": {
+      "train_parts": 2,
+      "out_of_window_revision": {
+        "total_deficit": 29,
+        "worst_period_deficit": 4,
+        "unmet_periods": 23,
+        "periods": 175,
+        "legal_access": true,
+        "total_cost": 2383.0,
+        "new_cost": 290.0,
+        "onsite_count": 352,
+        "new_count": 20,
+        "worst": {
+          "demand_cells": [
+            18,
+            356,
+            417,
+            605,
+            1347,
+            2782
+          ],
+          "supply_indices": [
+            48,
+            299,
+            794,
+            999,
+            2012,
+            2448,
+            2942,
+            4418,
+            4756,
+            4817,
+            5005,
+            5747,
+            7182
+          ],
+          "demand": 86,
+          "capacity": 82,
+          "deficit": 4,
+          "rhs": 10,
+          "period": 142
+        }
+      },
+      "status": "optimal"
+    }
+  },
+  "repeated_right_certificates": {
+    "onsite": {
+      "cells": [
+        2535
+      ],
+      "capacity": 44,
+      "right_blocker_hits_in_windows": [
+        0,
+        1,
+        0
+      ],
+      "exact_where_hits_positive": true
+    },
+    "joint": {
+      "cells": [
+        2563
+      ],
+      "capacity": 180,
+      "right_blocker_hits_in_windows": [
+        0,
+        1,
+        0
+      ],
+      "exact_where_hits_positive": true
+    }
+  }
+}

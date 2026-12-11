@@ -1,0 +1,116 @@
+[
+  {
+    "site": 4403,
+    "incidence": 22,
+    "proven_necessary": true,
+    "blockers": [
+      {
+        "cells": [
+          61
+        ],
+        "demand": 34,
+        "capacity_without_site": 32,
+        "period": 0
+      }
+    ]
+  },
+  {
+    "site": 4489,
+    "incidence": 5,
+    "proven_necessary": true,
+    "blockers": [
+      {
+        "cells": [
+          147
+        ],
+        "demand": 45,
+        "capacity_without_site": 42,
+        "period": 280
+      }
+    ]
+  },
+  {
+    "site": 4773,
+    "incidence": 5,
+    "proven_necessary": true,
+    "blockers": [
+      {
+        "cells": [
+          431
+        ],
+        "demand": 32,
+        "capacity_without_site": 30,
+        "period": 150
+      }
+    ]
+  },
+  {
+    "site": 4779,
+    "incidence": 4,
+    "proven_necessary": true,
+    "blockers": [
+      {
+        "cells": [
+          437
+        ],
+        "demand": 26,
+        "capacity_without_site": 25,
+        "period": 219
+      }
+    ]
+  },
+  {
+    "site": 5990,
+    "incidence": 6,
+    "proven_necessary": false,
+    "blockers": []
+  },
+  {
+    "site": 6062,
+    "incidence": 2,
+    "proven_necessary": true,
+    "blockers": [
+      {
+        "cells": [
+          1720
+        ],
+        "demand": 33,
+        "capacity_without_site": 32,
+        "period": 415
+      }
+    ]
+  },
+  {
+    "site": 6453,
+    "incidence": 2,
+    "proven_necessary": false,
+    "blockers": []
+  },
+  {
+    "site": 6474,
+    "incidence": 15,
+    "proven_necessary": true,
+    "blockers": [
+      {
+        "cells": [
+          2132
+        ],
+        "demand": 35,
+        "capacity_without_site": 33,
+        "period": 24
+      }
+    ]
+  },
+  {
+    "site": 6900,
+    "incidence": 3,
+    "proven_necessary": false,
+    "blockers": []
+  },
+  {
+    "site": 7057,
+    "incidence": 3,
+    "proven_necessary": false,
+    "blockers": []
+  }
+]

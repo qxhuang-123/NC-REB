@@ -1,0 +1,42 @@
+{
+  "radius": 1000,
+  "edges": 20089,
+  "positive_supports": [
+    {
+      "cells": [
+        283
+      ],
+      "time_index": 55,
+      "deficit": 6
+    },
+    {
+      "cells": [
+        452
+      ],
+      "time_index": 24,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        534
+      ],
+      "time_index": 109,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        695
+      ],
+      "time_index": 36,
+      "deficit": 3
+    },
+    {
+      "cells": [
+        1100,
+        1101
+      ],
+      "time_index": 0,
+      "deficit": 9
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 24.89708939999946,
+  "bound": 1199.0,
+  "objective": 1199.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "endpoint_joint",
+  "seeded_cuts": 127,
+  "separated_supports": [
+    [
+      20,
+      21
+    ],
+    [
+      737,
+      738,
+      760,
+      777,
+      778,
+      800,
+      801,
+      814
+    ],
+    [
+      535,
+      536,
+      551
+    ],
+    [
+      393,
+      416
+    ],
+    [
+      1130,
+      1131
+    ]
+  ],
+  "mode": "full",
+  "capital_budget": null,
+  "ratio": "16/13",
+  "nominal_growth_percent": 23.076923076923077,
+  "plan": "endpoint_joint.npy",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 525,
+    "legal_access": true,
+    "total_cost": 1199.0,
+    "new_cost": 291.0,
+    "onsite_count": 139,
+    "new_count": 17,
+    "worst": null
+  }
+}

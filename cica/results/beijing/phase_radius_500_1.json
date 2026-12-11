@@ -1,0 +1,71 @@
+{
+  "case": "radius_500",
+  "ratio": "6/5",
+  "right": false,
+  "radius": 500,
+  "percent": 100,
+  "budget": 3354,
+  "unsupported": [],
+  "onsite_menu_unmet_periods": 527,
+  "joint_menu_unmet_periods": 0,
+  "joint": {
+    "status": "time_limit",
+    "solver_status": 9,
+    "seconds": 24.12620109999989,
+    "bound": 5636.0,
+    "objective": null,
+    "gap": null,
+    "nodes": 1.0,
+    "mode": "full",
+    "n_pool": 1013,
+    "n_laminar": null,
+    "lazy_supports": [
+      [
+        1565,
+        1566,
+        1567,
+        1595
+      ],
+      [
+        1419,
+        1450,
+        1479,
+        1500
+      ],
+      [
+        1548,
+        1571,
+        1572,
+        1600
+      ],
+      [
+        1419,
+        1450
+      ],
+      [
+        1651,
+        1680
+      ],
+      [
+        370,
+        385
+      ],
+      [
+        724,
+        754,
+        786
+      ],
+      [
+        1080,
+        1081,
+        1084,
+        1085,
+        1111,
+        1112,
+        1139
+      ]
+    ],
+    "minutes_limit": 0.36666666666666664
+  },
+  "classification": "budget_lower_bound"
+}

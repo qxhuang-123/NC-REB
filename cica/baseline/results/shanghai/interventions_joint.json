@@ -1,0 +1,26 @@
+[
+  {
+    "tag": "right_joint_unconstrained_access",
+    "status": "infeasible",
+    "objective": null,
+    "bound": null
+  },
+  {
+    "tag": "right_joint_targeted_access_plus4",
+    "status": "infeasible",
+    "objective": null,
+    "bound": null
+  },
+  {
+    "tag": "right_joint_onsite_menu_plus6_plus8",
+    "status": "time_limit",
+    "objective": 2695.0,
+    "bound": 2684.0
+  },
+  {
+    "tag": "right_joint_radius1000",
+    "status": "infeasible",
+    "objective": null,
+    "bound": null
+  }
+]

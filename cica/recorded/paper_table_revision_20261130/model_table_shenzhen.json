@@ -1,0 +1,38 @@
+[
+  {
+    "model": "单峰规划",
+    "capital": 209,
+    "failed_periods": 324,
+    "unserved": 1839,
+    "excess_access": 0,
+    "irreversible_additional_capital": 675,
+    "repaired_total_capital": 884
+  },
+  {
+    "model": "网格峰值拼接",
+    "capital": 1426,
+    "failed_periods": 0,
+    "unserved": 0,
+    "excess_access": 0,
+    "irreversible_additional_capital": 0,
+    "repaired_total_capital": 1426
+  },
+  {
+    "model": "逐时工程合并",
+    "capital": 901,
+    "failed_periods": 0,
+    "unserved": 0,
+    "excess_access": 0,
+    "irreversible_additional_capital": 0,
+    "repaired_total_capital": 901
+  },
+  {
+    "model": "共同工程",
+    "capital": 876,
+    "failed_periods": 0,
+    "unserved": 0,
+    "excess_access": 0,
+    "irreversible_additional_capital": 0,
+    "repaired_total_capital": 876
+  }
+]

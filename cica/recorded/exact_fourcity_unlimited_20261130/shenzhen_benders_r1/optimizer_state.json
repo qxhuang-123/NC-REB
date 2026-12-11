@@ -1,0 +1,17 @@
+{
+  "index": 42,
+  "logfile": "E:\\Users\\24qxh\\Desktop\\NC_REB_V13_结构与联合恢复\\results\\exact_fourcity_unlimited_20261130\\shenzhen_benders_r1\\optimizer_00042.log",
+  "local_time": "2026-11-30T17:54:55",
+  "status": 2,
+  "time_limit_enabled": false,
+  "time_limit_seconds": null,
+  "elapsed_model_seconds": 1.9250205999996979,
+  "variables": 862,
+  "constraints": 1318,
+  "runtime": 1.9140000343322754,
+  "nodes": 468.0,
+  "solutions": 10,
+  "lower_bound": 876.0,
+  "objective": 876.0,
+  "gap": 0.0
+}

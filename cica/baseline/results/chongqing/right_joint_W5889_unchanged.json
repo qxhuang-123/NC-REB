@@ -1,0 +1,20 @@
+{
+  "status": "infeasible",
+  "solver_status": 3,
+  "seconds": 23.2479443000002,
+  "bound": null,
+  "objective": null,
+  "gap": null,
+  "nodes": 1.0,
+  "tag": "right_joint_W5889_unchanged",
+  "seeded_cuts": 1105,
+  "separated_supports": [],
+  "mode": "full",
+  "capital_budget": 5889,
+  "proof": "infeasible_integer_master_with_valid_original_graph_cuts",
+  "ratio": "6/5",
+  "changed_entries": 129931,
+  "changed_cells": 2035,
+  "changed_periods": 525,
+  "right_contract": true
+}

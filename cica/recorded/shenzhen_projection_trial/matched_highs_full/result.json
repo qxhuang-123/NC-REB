@@ -1,0 +1,3294 @@
+{
+  "source_sha256": "690afdf4ee1635a461aa70ccb9d0180a4f818e84387baa4e6f6bc248047931a2",
+  "engine": "highs",
+  "source_code_sha256": "c221bf7075c783b09f231f09a875e8441a2c08424a2681e1c3396031a8c5b2a6",
+  "python": "3.12.10",
+  "numpy": "2.5.3",
+  "maximal_contracts": true,
+  "query_limit": 45.0,
+  "state_limit": 180000,
+  "complete": true,
+  "records": [
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 200,
+      "status": "optimal",
+      "cost": 0,
+      "rounds": 0,
+      "origin": "zero_certificate",
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "seconds": 2.0923344000002544,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 175,
+      "status": "optimal",
+      "cost": 0,
+      "rounds": 0,
+      "origin": "zero_certificate",
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "seconds": 0.0019005000003744499,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 150,
+      "status": "optimal",
+      "cost": 0,
+      "rounds": 0,
+      "origin": "zero_certificate",
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "seconds": 0.0014824999998381827,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 125,
+      "status": "optimal",
+      "cost": 0,
+      "rounds": 0,
+      "origin": "zero_certificate",
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "seconds": 0.002201299999796902,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 100,
+      "status": "optimal",
+      "cost": 0,
+      "rounds": 0,
+      "origin": "zero_certificate",
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "seconds": 0.0029305999996722676,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 75,
+      "status": "optimal",
+      "cost": 0,
+      "rounds": 0,
+      "origin": "zero_certificate",
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "seconds": 0.002841699999407865,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 50,
+      "status": "optimal",
+      "cost": 0,
+      "rounds": 0,
+      "origin": "zero_certificate",
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "seconds": 0.0026772000001074048,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 105,
+      "access_percent": 200,
+      "status": "optimal",
+      "cost": 266,
+      "rounds": 6,
+      "row_counts": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "component_rounds": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "lower_bound": 266,
+      "origin": "highs_spatial_master",
+      "plan_hash": "3241ed93bf98f021157aa356cf4a91d67431b6063860993854524ce0fa94c01c",
+      "seconds": 14.966060299999299,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 105,
+      "access_percent": 175,
+      "status": "optimal",
+      "cost": 266,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 200,
+      "plan_hash": "3241ed93bf98f021157aa356cf4a91d67431b6063860993854524ce0fa94c01c",
+      "seconds": 0.0012884999996458646,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 105,
+      "access_percent": 150,
+      "status": "optimal",
+      "cost": 266,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 175,
+      "plan_hash": "3241ed93bf98f021157aa356cf4a91d67431b6063860993854524ce0fa94c01c",
+      "seconds": 0.0009559000000081141,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 105,
+      "access_percent": 125,
+      "status": "optimal",
+      "cost": 266,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 150,
+      "plan_hash": "3241ed93bf98f021157aa356cf4a91d67431b6063860993854524ce0fa94c01c",
+      "seconds": 0.001564400000461319,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 105,
+      "access_percent": 100,
+      "status": "optimal",
+      "cost": 266,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 125,
+      "plan_hash": "3241ed93bf98f021157aa356cf4a91d67431b6063860993854524ce0fa94c01c",
+      "seconds": 0.0010046999996120576,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 105,
+      "access_percent": 75,
+      "status": "optimal",
+      "cost": 266,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 100,
+      "plan_hash": "3241ed93bf98f021157aa356cf4a91d67431b6063860993854524ce0fa94c01c",
+      "seconds": 0.0008890999997674953,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 105,
+      "access_percent": 50,
+      "status": "optimal",
+      "cost": 266,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 75,
+      "plan_hash": "3241ed93bf98f021157aa356cf4a91d67431b6063860993854524ce0fa94c01c",
+      "seconds": 0.000887499999407737,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 110,
+      "access_percent": 200,
+      "status": "optimal",
+      "cost": 352,
+      "rounds": 2,
+      "row_counts": [
+        56,
+        57
+      ],
+      "component_rounds": [
+        [],
+        []
+      ],
+      "lower_bound": 352,
+      "origin": "highs_spatial_master",
+      "plan_hash": "0f52c0a420be045f406b48c3f58b09abe3865be8feeae882856a4653b91fae32",
+      "seconds": 15.692035299999588,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 110,
+      "access_percent": 175,
+      "status": "optimal",
+      "cost": 352,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 200,
+      "plan_hash": "0f52c0a420be045f406b48c3f58b09abe3865be8feeae882856a4653b91fae32",
+      "seconds": 0.0014700000001539593,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 110,
+      "access_percent": 150,
+      "status": "optimal",
+      "cost": 352,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 175,
+      "plan_hash": "0f52c0a420be045f406b48c3f58b09abe3865be8feeae882856a4653b91fae32",
+      "seconds": 0.00161500000012893,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 110,
+      "access_percent": 125,
+      "status": "optimal",
+      "cost": 352,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 150,
+      "plan_hash": "0f52c0a420be045f406b48c3f58b09abe3865be8feeae882856a4653b91fae32",
+      "seconds": 0.001451499999348016,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 110,
+      "access_percent": 100,
+      "status": "optimal",
+      "cost": 352,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 125,
+      "plan_hash": "0f52c0a420be045f406b48c3f58b09abe3865be8feeae882856a4653b91fae32",
+      "seconds": 0.001732800000354473,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 110,
+      "access_percent": 75,
+      "status": "optimal",
+      "cost": 352,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 100,
+      "plan_hash": "0f52c0a420be045f406b48c3f58b09abe3865be8feeae882856a4653b91fae32",
+      "seconds": 0.001039400000081514,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 110,
+      "access_percent": 50,
+      "status": "optimal",
+      "cost": 352,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 75,
+      "plan_hash": "0f52c0a420be045f406b48c3f58b09abe3865be8feeae882856a4653b91fae32",
+      "seconds": 0.0014319000001705717,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 115,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 116,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 4,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 6
+      },
+      "seconds": 0.009102300000449759
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 115,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 116,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 4,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 6
+      },
+      "seconds": 0.0004808000003322377
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 115,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 116,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 4,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 6
+      },
+      "seconds": 0.000447100000201317
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 115,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 116,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 4,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 6
+      },
+      "seconds": 0.00038390000008803327
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 115,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 116,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 4,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 6
+      },
+      "seconds": 0.0004501000003074296
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 115,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 116,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 4,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 6
+      },
+      "seconds": 0.00042039999971166253
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 115,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 116,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 4,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 6
+      },
+      "seconds": 0.0005784999993920792
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 120,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 121,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 9,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 10
+      },
+      "seconds": 0.007821500000318338
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 120,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 121,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 9,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 10
+      },
+      "seconds": 0.0005369000000428059
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 120,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 121,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 9,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 10
+      },
+      "seconds": 0.0004644999999072752
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 120,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 121,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 9,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 10
+      },
+      "seconds": 0.000478099999781989
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 120,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 121,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 9,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 10
+      },
+      "seconds": 0.00048489999971934594
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 120,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 121,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 9,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 10
+      },
+      "seconds": 0.0004977000007784227
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 120,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 121,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 9,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 10
+      },
+      "seconds": 0.0004743999998026993
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 125,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 126,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 14,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 16
+      },
+      "seconds": 0.00903920000018843
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 125,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 126,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 14,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 16
+      },
+      "seconds": 0.000624499999503314
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 125,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 126,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 14,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 16
+      },
+      "seconds": 0.0005703000006178627
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 125,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 126,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 14,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 16
+      },
+      "seconds": 0.0005668999992849422
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 125,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 126,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 14,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 16
+      },
+      "seconds": 0.000547000000551634
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 125,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 126,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 14,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 16
+      },
+      "seconds": 0.0005418000000645407
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 125,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 126,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 14,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 16
+      },
+      "seconds": 0.0005432999996628496
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 130,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 131,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 19,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 23
+      },
+      "seconds": 0.010529399999541056
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 130,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 131,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 19,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 23
+      },
+      "seconds": 0.0007385999997495674
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 130,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 131,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 19,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 23
+      },
+      "seconds": 0.0006129000003056717
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 130,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 131,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 19,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 23
+      },
+      "seconds": 0.0006281000005401438
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 130,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 131,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 19,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 23
+      },
+      "seconds": 0.0006250000005820766
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 130,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 131,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 19,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 23
+      },
+      "seconds": 0.0006271000002016081
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 130,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 131,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 19,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 23
+      },
+      "seconds": 0.0006384999996953411
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 135,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 136,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 24,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 34
+      },
+      "seconds": 0.012688499999967462
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 135,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 136,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 24,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 34
+      },
+      "seconds": 0.0006837000000814442
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 135,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 136,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 24,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 34
+      },
+      "seconds": 0.0007091999996191589
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 135,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 136,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 24,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 34
+      },
+      "seconds": 0.0007728000000497559
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 135,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 136,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 24,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 34
+      },
+      "seconds": 0.0009440000003451132
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 135,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 136,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 24,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 34
+      },
+      "seconds": 0.0014446000004681991
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 135,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 136,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 24,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 35
+      },
+      "seconds": 0.0009645999998610932
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 140,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 141,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 29,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 41
+      },
+      "seconds": 0.009517200000118464
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 140,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 141,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 29,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 41
+      },
+      "seconds": 0.0007778999997753999
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 140,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 141,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 29,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 41
+      },
+      "seconds": 0.0008612000001448905
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 140,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 141,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 29,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 41
+      },
+      "seconds": 0.0007974000000103842
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 140,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 141,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 29,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 41
+      },
+      "seconds": 0.0007593999998789513
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 140,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 141,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 29,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 41
+      },
+      "seconds": 0.0007328000001507462
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 140,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 141,
+        "upper": 112,
+        "free_access_upper": 112,
+        "deficit": 29,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 42
+      },
+      "seconds": 0.0008064000003287219
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 145,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 36,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 51
+      },
+      "seconds": 0.011196399999789719
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 145,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 36,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 51
+      },
+      "seconds": 0.0011718000005203066
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 145,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 36,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 51
+      },
+      "seconds": 0.001633899999433197
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 145,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 36,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 51
+      },
+      "seconds": 0.0009782999995877617
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 145,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 36,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 51
+      },
+      "seconds": 0.0014977000000726548
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 145,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 36,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 51
+      },
+      "seconds": 0.0009762999998201849
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 145,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 36,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 53
+      },
+      "seconds": 0.0009648999994169571
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 150,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 49,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 61
+      },
+      "seconds": 0.011568399999305257
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 150,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 49,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 61
+      },
+      "seconds": 0.000952599999436643
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 150,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 49,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 61
+      },
+      "seconds": 0.0008496999998897081
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 150,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 49,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 61
+      },
+      "seconds": 0.0011147999994136626
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 150,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 49,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 61
+      },
+      "seconds": 0.0015170999995461898
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 150,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 49,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 62
+      },
+      "seconds": 0.0009442999999009771
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 150,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 334,
+        "free_access_upper": 334,
+        "deficit": 49,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 63
+      },
+      "seconds": 0.0009742000002006534
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 100,
+      "access_percent": 200,
+      "status": "optimal",
+      "cost": 0,
+      "rounds": 0,
+      "origin": "zero_certificate",
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "seconds": 15.636828499999865,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 100,
+      "access_percent": 175,
+      "status": "optimal",
+      "cost": 0,
+      "rounds": 0,
+      "origin": "zero_certificate",
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "seconds": 0.00866279999991093,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 100,
+      "access_percent": 150,
+      "status": "optimal",
+      "cost": 0,
+      "rounds": 0,
+      "origin": "zero_certificate",
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "seconds": 0.008739599999898928,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 100,
+      "access_percent": 125,
+      "status": "optimal",
+      "cost": 0,
+      "rounds": 0,
+      "origin": "zero_certificate",
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "seconds": 0.009751800000231015,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 100,
+      "access_percent": 100,
+      "status": "optimal",
+      "cost": 0,
+      "rounds": 0,
+      "origin": "zero_certificate",
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "seconds": 0.011449699999502627,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 100,
+      "access_percent": 75,
+      "status": "optimal",
+      "cost": 0,
+      "rounds": 0,
+      "origin": "zero_certificate",
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "seconds": 0.009838899999522255,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 100,
+      "access_percent": 50,
+      "status": "optimal",
+      "cost": 0,
+      "rounds": 0,
+      "origin": "zero_certificate",
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "seconds": 0.010582500000055006,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 105,
+      "access_percent": 200,
+      "status": "optimal",
+      "cost": 266,
+      "rounds": 6,
+      "row_counts": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "component_rounds": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "lower_bound": 266,
+      "origin": "highs_spatial_master",
+      "plan_hash": "13d90558cc17fb2e646651fe7fe37774bd87c4618796e5caa3e1c096e397e267",
+      "seconds": 16.00927969999975,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 105,
+      "access_percent": 175,
+      "status": "optimal",
+      "cost": 266,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 200,
+      "plan_hash": "13d90558cc17fb2e646651fe7fe37774bd87c4618796e5caa3e1c096e397e267",
+      "seconds": 0.0007973000001584296,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 105,
+      "access_percent": 150,
+      "status": "optimal",
+      "cost": 266,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 175,
+      "plan_hash": "13d90558cc17fb2e646651fe7fe37774bd87c4618796e5caa3e1c096e397e267",
+      "seconds": 0.00130650000028254,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 105,
+      "access_percent": 125,
+      "status": "optimal",
+      "cost": 266,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 150,
+      "plan_hash": "13d90558cc17fb2e646651fe7fe37774bd87c4618796e5caa3e1c096e397e267",
+      "seconds": 0.0011580999998841435,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 105,
+      "access_percent": 100,
+      "status": "optimal",
+      "cost": 266,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 125,
+      "plan_hash": "13d90558cc17fb2e646651fe7fe37774bd87c4618796e5caa3e1c096e397e267",
+      "seconds": 0.0008484999998472631,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 105,
+      "access_percent": 75,
+      "status": "optimal",
+      "cost": 266,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 100,
+      "plan_hash": "13d90558cc17fb2e646651fe7fe37774bd87c4618796e5caa3e1c096e397e267",
+      "seconds": 0.0010276999992129277,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 105,
+      "access_percent": 50,
+      "status": "optimal",
+      "cost": 266,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 75,
+      "plan_hash": "13d90558cc17fb2e646651fe7fe37774bd87c4618796e5caa3e1c096e397e267",
+      "seconds": 0.0009388999997099745,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 110,
+      "access_percent": 200,
+      "status": "optimal",
+      "cost": 352,
+      "rounds": 2,
+      "row_counts": [
+        56,
+        57
+      ],
+      "component_rounds": [
+        [],
+        []
+      ],
+      "lower_bound": 352,
+      "origin": "highs_spatial_master",
+      "plan_hash": "f79c75c1d9be53dcb9b8f13591774954795f37a62391819fc98fd411fa325668",
+      "seconds": 16.67629820000002,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 110,
+      "access_percent": 175,
+      "status": "optimal",
+      "cost": 352,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 200,
+      "plan_hash": "f79c75c1d9be53dcb9b8f13591774954795f37a62391819fc98fd411fa325668",
+      "seconds": 0.0014984999997977866,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 110,
+      "access_percent": 150,
+      "status": "optimal",
+      "cost": 352,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 175,
+      "plan_hash": "f79c75c1d9be53dcb9b8f13591774954795f37a62391819fc98fd411fa325668",
+      "seconds": 0.0014449999998760177,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 110,
+      "access_percent": 125,
+      "status": "optimal",
+      "cost": 352,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 150,
+      "plan_hash": "f79c75c1d9be53dcb9b8f13591774954795f37a62391819fc98fd411fa325668",
+      "seconds": 0.0011137999999846215,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 110,
+      "access_percent": 100,
+      "status": "optimal",
+      "cost": 352,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 125,
+      "plan_hash": "f79c75c1d9be53dcb9b8f13591774954795f37a62391819fc98fd411fa325668",
+      "seconds": 0.0010770000008051284,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 110,
+      "access_percent": 75,
+      "status": "optimal",
+      "cost": 352,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 100,
+      "plan_hash": "f79c75c1d9be53dcb9b8f13591774954795f37a62391819fc98fd411fa325668",
+      "seconds": 0.0012679999999818392,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 110,
+      "access_percent": 50,
+      "status": "optimal",
+      "cost": 352,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 75,
+      "plan_hash": "f79c75c1d9be53dcb9b8f13591774954795f37a62391819fc98fd411fa325668",
+      "seconds": 0.001313000000664033,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 115,
+      "access_percent": 200,
+      "status": "optimal",
+      "cost": 632,
+      "rounds": 10,
+      "row_counts": [
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+      ],
+      "component_rounds": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "lower_bound": 632,
+      "origin": "highs_spatial_master",
+      "plan_hash": "7ed60e5074a2209e7cf52a76c6d6bb7e82b73dad7536458c6f6b56231db59a69",
+      "seconds": 17.89266789999965,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 115,
+      "access_percent": 175,
+      "status": "optimal",
+      "cost": 632,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 200,
+      "plan_hash": "7ed60e5074a2209e7cf52a76c6d6bb7e82b73dad7536458c6f6b56231db59a69",
+      "seconds": 0.0015484000005017151,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 115,
+      "access_percent": 150,
+      "status": "optimal",
+      "cost": 632,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 175,
+      "plan_hash": "7ed60e5074a2209e7cf52a76c6d6bb7e82b73dad7536458c6f6b56231db59a69",
+      "seconds": 0.001259500000742264,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 115,
+      "access_percent": 125,
+      "status": "optimal",
+      "cost": 632,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 150,
+      "plan_hash": "7ed60e5074a2209e7cf52a76c6d6bb7e82b73dad7536458c6f6b56231db59a69",
+      "seconds": 0.0011694999993778765,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 115,
+      "access_percent": 100,
+      "status": "optimal",
+      "cost": 632,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 125,
+      "plan_hash": "7ed60e5074a2209e7cf52a76c6d6bb7e82b73dad7536458c6f6b56231db59a69",
+      "seconds": 0.0012877999997726874,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 115,
+      "access_percent": 75,
+      "status": "optimal",
+      "cost": 632,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 100,
+      "plan_hash": "7ed60e5074a2209e7cf52a76c6d6bb7e82b73dad7536458c6f6b56231db59a69",
+      "seconds": 0.0010824000000866363,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 115,
+      "access_percent": 50,
+      "status": "optimal",
+      "cost": 632,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 75,
+      "plan_hash": "7ed60e5074a2209e7cf52a76c6d6bb7e82b73dad7536458c6f6b56231db59a69",
+      "seconds": 0.00118190000011964,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 120,
+      "access_percent": 200,
+      "status": "optimal",
+      "cost": 876,
+      "rounds": 4,
+      "row_counts": [
+        94,
+        95,
+        96,
+        97
+      ],
+      "component_rounds": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "lower_bound": 876,
+      "origin": "highs_spatial_master",
+      "plan_hash": "f4966afdce9722a2bc1eb37a5d921c070e675879c4f7f7af51f01b058b80ed3f",
+      "seconds": 16.893771500000184,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 120,
+      "access_percent": 175,
+      "status": "optimal",
+      "cost": 876,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 200,
+      "plan_hash": "f4966afdce9722a2bc1eb37a5d921c070e675879c4f7f7af51f01b058b80ed3f",
+      "seconds": 0.0015892000001258566,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 120,
+      "access_percent": 150,
+      "status": "optimal",
+      "cost": 876,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 175,
+      "plan_hash": "f4966afdce9722a2bc1eb37a5d921c070e675879c4f7f7af51f01b058b80ed3f",
+      "seconds": 0.0015297999998438172,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 120,
+      "access_percent": 125,
+      "status": "optimal",
+      "cost": 876,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 150,
+      "plan_hash": "f4966afdce9722a2bc1eb37a5d921c070e675879c4f7f7af51f01b058b80ed3f",
+      "seconds": 0.0014193999995768536,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 120,
+      "access_percent": 100,
+      "status": "optimal",
+      "cost": 876,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 125,
+      "plan_hash": "f4966afdce9722a2bc1eb37a5d921c070e675879c4f7f7af51f01b058b80ed3f",
+      "seconds": 0.0015800000001036096,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 120,
+      "access_percent": 75,
+      "status": "optimal",
+      "cost": 876,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 100,
+      "plan_hash": "f4966afdce9722a2bc1eb37a5d921c070e675879c4f7f7af51f01b058b80ed3f",
+      "seconds": 0.001404999999977008,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 120,
+      "access_percent": 50,
+      "status": "optimal",
+      "cost": 876,
+      "rounds": 0,
+      "origin": "monotone_optimum",
+      "reused_access_percent": 75,
+      "plan_hash": "f4966afdce9722a2bc1eb37a5d921c070e675879c4f7f7af51f01b058b80ed3f",
+      "seconds": 0.001501799999459763,
+      "original_graph_verified": true
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 125,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 82,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 2,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 2
+      },
+      "seconds": 0.011009500000000116
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 125,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 82,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 2,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 2
+      },
+      "seconds": 0.0007044000003588735
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 125,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 82,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 2,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 2
+      },
+      "seconds": 0.0007470999998986372
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 125,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 82,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 2,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 2
+      },
+      "seconds": 0.0006935000001249136
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 125,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 82,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 2,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 2
+      },
+      "seconds": 0.0007100000002537854
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 125,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 82,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 2,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 2
+      },
+      "seconds": 0.0007163000000218744
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 125,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 82,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 2,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 3
+      },
+      "seconds": 0.0006918999997651554
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 130,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 85,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 5,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 5
+      },
+      "seconds": 0.009784099999706086
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 130,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 85,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 5,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 5
+      },
+      "seconds": 0.0006721999998262618
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 130,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 85,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 5,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 5
+      },
+      "seconds": 0.00041510000028210925
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 130,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 85,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 5,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 5
+      },
+      "seconds": 0.0007206999998743413
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 130,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 85,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 5,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 5
+      },
+      "seconds": 0.0008533000000170432
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 130,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 85,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 5,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 5
+      },
+      "seconds": 0.0009091000001717475
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 130,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 131,
+        "upper": 124,
+        "free_access_upper": 128,
+        "deficit": 7,
+        "bottleneck": "menu_or_support",
+        "groups": [
+          {
+            "group": 244,
+            "legal_increment": 24,
+            "access": 24,
+            "no_access": 28
+          }
+        ],
+        "certificates_refuted": 9
+      },
+      "seconds": 0.0007378999998763902
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 135,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 88,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 8,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 7
+      },
+      "seconds": 0.011566600000151084
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 135,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 88,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 8,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 7
+      },
+      "seconds": 0.0012732000004689326
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 135,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 88,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 8,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 7
+      },
+      "seconds": 0.0013007999996261788
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 135,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 88,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 8,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 7
+      },
+      "seconds": 0.0008892000005289447
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 135,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 88,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 8,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 7
+      },
+      "seconds": 0.0007716000000073109
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 135,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          283
+        ],
+        "period": 55,
+        "demand": 88,
+        "upper": 80,
+        "free_access_upper": 80,
+        "deficit": 8,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 7
+      },
+      "seconds": 0.0007174000002123648
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 135,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 136,
+        "upper": 124,
+        "free_access_upper": 128,
+        "deficit": 12,
+        "bottleneck": "menu_or_support",
+        "groups": [
+          {
+            "group": 244,
+            "legal_increment": 24,
+            "access": 24,
+            "no_access": 28
+          }
+        ],
+        "certificates_refuted": 17
+      },
+      "seconds": 0.000847799999974086
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 140,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 141,
+        "upper": 128,
+        "free_access_upper": 128,
+        "deficit": 13,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 11
+      },
+      "seconds": 0.010160200000427722
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 140,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 141,
+        "upper": 128,
+        "free_access_upper": 128,
+        "deficit": 13,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 11
+      },
+      "seconds": 0.0009618000003683846
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 140,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 141,
+        "upper": 128,
+        "free_access_upper": 128,
+        "deficit": 13,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 11
+      },
+      "seconds": 0.0008980000002338784
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 140,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 141,
+        "upper": 128,
+        "free_access_upper": 128,
+        "deficit": 13,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 11
+      },
+      "seconds": 0.0009480999997322215
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 140,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 141,
+        "upper": 128,
+        "free_access_upper": 128,
+        "deficit": 13,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 11
+      },
+      "seconds": 0.0009197999997923034
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 140,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 141,
+        "upper": 128,
+        "free_access_upper": 128,
+        "deficit": 13,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 13
+      },
+      "seconds": 0.0019412999999985914
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 140,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 141,
+        "upper": 124,
+        "free_access_upper": 128,
+        "deficit": 17,
+        "bottleneck": "menu_or_support",
+        "groups": [
+          {
+            "group": 244,
+            "legal_increment": 24,
+            "access": 24,
+            "no_access": 28
+          }
+        ],
+        "certificates_refuted": 25
+      },
+      "seconds": 0.0010270000002492452
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 145,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 20,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 13
+      },
+      "seconds": 0.011587599999984377
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 145,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 20,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 13
+      },
+      "seconds": 0.0010630999995555612
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 145,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 20,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 13
+      },
+      "seconds": 0.0013546000000133063
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 145,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 20,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 13
+      },
+      "seconds": 0.0009479000000283122
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 145,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 20,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 13
+      },
+      "seconds": 0.0008621000006314716
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 145,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 370,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 20,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 17
+      },
+      "seconds": 0.000863299999764422
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 145,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          1100,
+          1101
+        ],
+        "period": 0,
+        "demand": 146,
+        "upper": 124,
+        "free_access_upper": 128,
+        "deficit": 22,
+        "bottleneck": "menu_or_support",
+        "groups": [
+          {
+            "group": 244,
+            "legal_increment": 24,
+            "access": 24,
+            "no_access": 28
+          }
+        ],
+        "certificates_refuted": 29
+      },
+      "seconds": 0.0010363999999754014
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 150,
+      "access_percent": 200,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 33,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 15
+      },
+      "seconds": 0.01175009999951726
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 150,
+      "access_percent": 175,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 33,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 15
+      },
+      "seconds": 0.0009122999999817694
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 150,
+      "access_percent": 150,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 33,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 15
+      },
+      "seconds": 0.0009860999998636544
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 150,
+      "access_percent": 125,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 33,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 15
+      },
+      "seconds": 0.0007160999994084705
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 150,
+      "access_percent": 100,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 33,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 15
+      },
+      "seconds": 0.0009098999998968793
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 150,
+      "access_percent": 75,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 33,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 21
+      },
+      "seconds": 0.0009006999998746323
+    },
+    {
+      "policy": "joint",
+      "pressure_percent": 150,
+      "access_percent": 50,
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_policy_cut",
+      "proof": {
+        "kind": "spatial_policy_cut",
+        "cells": [
+          199
+        ],
+        "period": 223,
+        "demand": 383,
+        "upper": 350,
+        "free_access_upper": 350,
+        "deficit": 33,
+        "bottleneck": "menu_or_support",
+        "groups": [],
+        "certificates_refuted": 33
+      },
+      "seconds": 0.0013134999999238062
+    }
+  ],
+  "elapsed": 138.51858149999953,
+  "stats": {
+    "zero_certificate": 14,
+    "master_seconds": 3.394109699999717,
+    "space_cuts": 24,
+    "optimizer_calls": 30,
+    "optimizer_seconds": 3.232006100001854,
+    "highs_spatial_master": 6,
+    "monotone_optimum": 36,
+    "spatial_policy_cut": 98
+  },
+  "certification": [
+    {
+      "policy": "onsite",
+      "topology_seconds": 0.029185299999880954,
+      "contract_seconds": 5.64453549999962,
+      "requests": 15,
+      "profile_hits": 1651,
+      "profile_misses": 618,
+      "flows": 20648,
+      "formula_calls": 730,
+      "capacity_aggregations": 1335,
+      "original_local_rows": 107100,
+      "unique_local_rows": 38362,
+      "maximal_local_rows": 7159,
+      "certificate_seconds": 26.777579900001,
+      "early_failures": 6
+    },
+    {
+      "policy": "joint",
+      "topology_seconds": 0.11287030000039522,
+      "contract_seconds": 15.859371999999894,
+      "requests": 29,
+      "profile_hits": 2200,
+      "profile_misses": 1042,
+      "flows": 35047,
+      "formula_calls": 1219,
+      "capacity_aggregations": 1730,
+      "original_local_rows": 107100,
+      "unique_local_rows": 38362,
+      "maximal_local_rows": 7159,
+      "certificate_seconds": 64.04709320000075,
+      "early_failures": 18
+    }
+  ],
+  "optimization_backends_imported": [
+    "highspy"
+  ],
+  "solve_elapsed": 117.97786489999999,
+  "candidate_count": 7,
+  "independent_original_flows": 3675
+}

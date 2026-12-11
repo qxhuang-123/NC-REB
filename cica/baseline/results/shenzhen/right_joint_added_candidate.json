@@ -1,0 +1,69 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 43.18607559999964,
+  "bound": 1222.0,
+  "objective": 1222.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "right_joint_added_candidate",
+  "seeded_cuts": 118,
+  "separated_supports": [
+    [
+      20,
+      21
+    ],
+    [
+      737,
+      738,
+      760,
+      777,
+      778,
+      800,
+      801,
+      814
+    ],
+    [
+      535,
+      536,
+      551
+    ],
+    [
+      393,
+      416
+    ],
+    [
+      1130,
+      1131
+    ],
+    [
+      737,
+      738
+    ]
+  ],
+  "mode": "full",
+  "capital_budget": null,
+  "added_demand_cell_indices": [
+    283
+  ],
+  "offset_east_m": 125,
+  "right_contract": true,
+  "extra_synthetic_candidates": 1,
+  "ratio": "16/13",
+  "demand_sha256": "a10a2385300884507b11db5bb9cf036ab160dd31a11d48102a36379fbd1e488c",
+  "contract_periods": 525,
+  "plan": "right_joint_added_candidate.npy",
+  "plan_sha256": "bfd737eb659cafc925e514f95109f0001ae1d7528b6f2359b444252d61cf654e",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 525,
+    "legal_access": true,
+    "total_cost": 1222.0,
+    "new_cost": 304.0,
+    "onsite_count": 141,
+    "new_count": 18,
+    "worst": null
+  }
+}

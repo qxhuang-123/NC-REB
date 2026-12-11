@@ -1,0 +1,17 @@
+{
+  "index": 19,
+  "logfile": "E:\\Users\\24qxh\\Desktop\\NC_REB_V13_结构与联合恢复\\results\\exact_fourcity_unlimited_20261130\\smoke\\optimizer_00019.log",
+  "local_time": "2026-11-30T17:52:50",
+  "status": 2,
+  "time_limit_enabled": false,
+  "time_limit_seconds": null,
+  "elapsed_model_seconds": 0.0050592000006872695,
+  "variables": 1054,
+  "constraints": 1578,
+  "runtime": 0.0010001659393310547,
+  "nodes": 0.0,
+  "solutions": 1,
+  "lower_bound": 5.0,
+  "objective": 5.0,
+  "gap": 0.0
+}

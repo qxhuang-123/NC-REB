@@ -1,0 +1,45 @@
+{
+  "case": "access_65",
+  "ratio": "6/5",
+  "right": false,
+  "radius": 800,
+  "percent": 65,
+  "budget": 2456,
+  "unsupported": [],
+  "onsite_menu_fails": true,
+  "joint_menu_fails": false,
+  "menu_witness": [],
+  "onsite_menu_witness": [
+    {
+      "demand_cells": [
+        1241
+      ],
+      "supply_indices": [
+        2579,
+        5641
+      ],
+      "demand": 47,
+      "capacity": 46,
+      "deficit": 1,
+      "rhs": 5,
+      "period": 215
+    }
+  ],
+  "joint": {
+    "status": "infeasible",
+    "solver_status": 3,
+    "seconds": 34.107497000000876,
+    "bound": null,
+    "objective": null,
+    "gap": null,
+    "nodes": 0.0,
+    "mode": "full",
+    "n_pool": 385,
+    "n_laminar": null,
+    "lazy_supports": [],
+    "minutes_limit": 0.36666666666666664
+  },
+  "single_periods_proven": 10,
+  "single_period_unknown": true,
+  "classification": "access_confirmed"
+}

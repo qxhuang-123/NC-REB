@@ -13,3 +13,20 @@ research/four_methods_batch_20261109/jobs/
 research/four_methods_batch_20261109/*.log
 research/four_methods_batch_20261109/*.resource.json
 *.lock
+
+# Manuscript and local-only artifacts must never be committed
+*.pdf
+*.tex
+*.bib
+*.cls
+*.sty
+*.bbl
+*.aux
+*.log
+*.png
+*.jpg
+*.jpeg
+*.docx
+*.pptx
+cica/outputs/
+!cica/data/inputs/*.npz

@@ -1,0 +1,182 @@
+{
+  "shenzhen": {
+    "radius": 4000,
+    "instance": {
+      "source_sha256": "690afdf4ee1635a461aa70ccb9d0180a4f818e84387baa4e6f6bc248047931a2",
+      "edge_graph_sha256": "c77df4a94a080e88035e7a68e422532d53c36ac114048d1d0d27c0a8dd972403",
+      "demand_sha256": "df12a84449660bda9f41170617286a43ddce8a1e1b0aa7eec76cfc9d14f74d70",
+      "service_edges": 197606,
+      "periods": 525,
+      "explicit_flow_variables": 103743150,
+      "largest_explicit_block_variables": 103748782,
+      "investment_blocks": 3
+    },
+    "methods": [
+      {
+        "method": "native",
+        "status": "optimal",
+        "reason": null,
+        "capital": 5,
+        "lower_bound": 5,
+        "total_seconds": 36.25181470000007,
+        "process_wall_seconds": 37.97409950000019,
+        "peak_rss_mib": 183.08984375,
+        "verified_periods": 525,
+        "max_dp_states": 2,
+        "rounds": 1,
+        "new_space_cuts": 0,
+        "record": "E:\\Users\\24qxh\\Desktop\\NC_REB_V13_结构与联合恢复\\results\\fourcity_billion_flow_20261207\\shenzhen\\r4000\\shenzhen_native_r1"
+      },
+      {
+        "method": "component_benders",
+        "status": "optimal",
+        "reason": null,
+        "capital": 5,
+        "lower_bound": 5,
+        "total_seconds": 32.2519585,
+        "process_wall_seconds": 33.775912099999914,
+        "peak_rss_mib": 143.08203125,
+        "verified_periods": 525,
+        "max_dp_states": null,
+        "rounds": 1,
+        "new_space_cuts": 0,
+        "record": "E:\\Users\\24qxh\\Desktop\\NC_REB_V13_结构与联合恢复\\results\\fourcity_billion_flow_20261207\\shenzhen\\r4000\\shenzhen_component_benders_r1"
+      }
+    ]
+  },
+  "beijing": {
+    "radius": 3300,
+    "instance": {
+      "source_sha256": "1ed6f34eeadd39930135d3bdf5e7732cbb6b33d76c7647c2809b64ebeadbaca7",
+      "edge_graph_sha256": "c2e5a562d91d766a1dbfe495ea7d2670e0112dac75f0e6c397507da6133a7dd2",
+      "demand_sha256": "ceec73ba196f7c24b8b6ad027ec3be7e3d5072153989d9850d5a3906a1b6512c",
+      "service_edges": 194117,
+      "periods": 527,
+      "explicit_flow_variables": 102299659,
+      "largest_explicit_block_variables": 99777754,
+      "investment_blocks": 119
+    },
+    "methods": [
+      {
+        "method": "native",
+        "status": "optimal",
+        "reason": null,
+        "capital": 277,
+        "lower_bound": 277,
+        "total_seconds": 39.52103620000071,
+        "process_wall_seconds": 41.15204400000039,
+        "peak_rss_mib": 222.5234375,
+        "verified_periods": 527,
+        "max_dp_states": 8,
+        "rounds": 13,
+        "new_space_cuts": 12,
+        "record": "E:\\Users\\24qxh\\Desktop\\NC_REB_V13_结构与联合恢复\\results\\fourcity_billion_flow_20261207\\beijing\\r3300\\beijing_native_r1"
+      },
+      {
+        "method": "component_benders",
+        "status": "optimal",
+        "reason": null,
+        "capital": 277,
+        "lower_bound": 277,
+        "total_seconds": 44.29416469999978,
+        "process_wall_seconds": 46.05232899999919,
+        "peak_rss_mib": 160.93359375,
+        "verified_periods": 527,
+        "max_dp_states": null,
+        "rounds": 2,
+        "new_space_cuts": 12,
+        "record": "E:\\Users\\24qxh\\Desktop\\NC_REB_V13_结构与联合恢复\\results\\fourcity_billion_flow_20261207\\beijing\\r3300\\beijing_component_benders_r1"
+      }
+    ]
+  },
+  "shanghai": {
+    "radius": 2800,
+    "instance": {
+      "source_sha256": "3075c9e3a4e565f43db42b3953f7e804e6cd4802dc677ac5b64a1887de4c978a",
+      "edge_graph_sha256": "16c38dc2886956ae1d8d9d8bc2ec0a09df3c5541808fe49999e2b7e7cb58eb75",
+      "demand_sha256": "ae763cc640eaf4b8b3213e04d1ee8c5b0733414e70ea8691b9c9e3a4b4769075",
+      "service_edges": 190652,
+      "periods": 526,
+      "explicit_flow_variables": 100282952,
+      "largest_explicit_block_variables": 96859894,
+      "investment_blocks": 76
+    },
+    "methods": [
+      {
+        "method": "native",
+        "status": "optimal",
+        "reason": null,
+        "capital": 192,
+        "lower_bound": 192,
+        "total_seconds": 11.697221199999603,
+        "process_wall_seconds": 13.131180400000176,
+        "peak_rss_mib": 234.1015625,
+        "verified_periods": 526,
+        "max_dp_states": 5,
+        "rounds": 6,
+        "new_space_cuts": 5,
+        "record": "E:\\Users\\24qxh\\Desktop\\NC_REB_V13_结构与联合恢复\\results\\shanghai_scaling_20261207\\pilot\\r2800\\shanghai_native_r1"
+      },
+      {
+        "method": "component_benders",
+        "status": "optimal",
+        "reason": null,
+        "capital": 192,
+        "lower_bound": 192,
+        "total_seconds": 11.534008999999969,
+        "process_wall_seconds": 12.915929499999947,
+        "peak_rss_mib": 160.734375,
+        "verified_periods": 526,
+        "max_dp_states": null,
+        "rounds": 2,
+        "new_space_cuts": 5,
+        "record": "E:\\Users\\24qxh\\Desktop\\NC_REB_V13_结构与联合恢复\\results\\shanghai_scaling_20261207\\pilot\\r2800\\shanghai_component_benders_r1"
+      }
+    ]
+  },
+  "chongqing": {
+    "radius": 4000,
+    "instance": {
+      "source_sha256": "eb17c24f05f5dc3b48a4a08634af045fed791ede425fd38358b4ed32ecdd19fa",
+      "edge_graph_sha256": "e80b9c50d3d79de9236164ddd9d6f8476c88d39e0580f93b7bf61446eb8136c9",
+      "demand_sha256": "3167d19c97dfd698ad8165d4898cbe695b3eafa435e7b460231d3ace4c6c2e96",
+      "service_edges": 192614,
+      "periods": 525,
+      "explicit_flow_variables": 101122350,
+      "largest_explicit_block_variables": 83723107,
+      "investment_blocks": 597
+    },
+    "methods": [
+      {
+        "method": "native",
+        "status": "optimal",
+        "reason": null,
+        "capital": 2068,
+        "lower_bound": 2068,
+        "total_seconds": 63.310510299999805,
+        "process_wall_seconds": 64.91161019999981,
+        "peak_rss_mib": 237.890625,
+        "verified_periods": 525,
+        "max_dp_states": 7,
+        "rounds": 91,
+        "new_space_cuts": 90,
+        "record": "E:\\Users\\24qxh\\Desktop\\NC_REB_V13_结构与联合恢复\\results\\fourcity_billion_flow_20261207\\chongqing\\r4000\\chongqing_native_r1"
+      },
+      {
+        "method": "component_benders",
+        "status": "optimal",
+        "reason": null,
+        "capital": 2068,
+        "lower_bound": 2068,
+        "total_seconds": 76.2845711,
+        "process_wall_seconds": 77.82937109999966,
+        "peak_rss_mib": 164.96484375,
+        "verified_periods": 525,
+        "max_dp_states": null,
+        "rounds": 2,
+        "new_space_cuts": 89,
+        "record": "E:\\Users\\24qxh\\Desktop\\NC_REB_V13_结构与联合恢复\\results\\fourcity_billion_flow_20261207\\chongqing\\r4000\\chongqing_component_benders_r1"
+      }
+    ]
+  }
+}

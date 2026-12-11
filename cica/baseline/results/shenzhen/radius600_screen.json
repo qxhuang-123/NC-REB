@@ -1,0 +1,287 @@
+{
+  "radius": 600,
+  "edges": 9506,
+  "positive_supports": [
+    {
+      "cells": [
+        283
+      ],
+      "time_index": 55,
+      "deficit": 6
+    },
+    {
+      "cells": [
+        452
+      ],
+      "time_index": 24,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        534
+      ],
+      "time_index": 109,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        592
+      ],
+      "time_index": 0,
+      "deficit": 5
+    },
+    {
+      "cells": [
+        659
+      ],
+      "time_index": 55,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        681
+      ],
+      "time_index": 6,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        695
+      ],
+      "time_index": 36,
+      "deficit": 3
+    },
+    {
+      "cells": [
+        722
+      ],
+      "time_index": 97,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        844
+      ],
+      "time_index": 271,
+      "deficit": 3
+    },
+    {
+      "cells": [
+        873
+      ],
+      "time_index": 96,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        892
+      ],
+      "time_index": 127,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        937
+      ],
+      "time_index": 0,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        941
+      ],
+      "time_index": 55,
+      "deficit": 2
+    },
+    {
+      "cells": [
+        1015
+      ],
+      "time_index": 27,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        1122
+      ],
+      "time_index": 0,
+      "deficit": 6
+    },
+    {
+      "cells": [
+        1232
+      ],
+      "time_index": 247,
+      "deficit": 8
+    },
+    {
+      "cells": [
+        1327
+      ],
+      "time_index": 55,
+      "deficit": 4
+    },
+    {
+      "cells": [
+        1359
+      ],
+      "time_index": 0,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        1386
+      ],
+      "time_index": 222,
+      "deficit": 1
+    },
+    {
+      "cells": [
+        1436
+      ],
+      "time_index": 261,
+      "deficit": 4
+    },
+    {
+      "cells": [
+        283,
+        1085
+      ],
+      "time_index": 55,
+      "deficit": 6
+    },
+    {
+      "cells": [
+        1086,
+        1093
+      ],
+      "time_index": 0,
+      "deficit": 7
+    },
+    {
+      "cells": [
+        1100,
+        1101
+      ],
+      "time_index": 0,
+      "deficit": 9
+    },
+    {
+      "cells": [
+        1177,
+        1178
+      ],
+      "time_index": 168,
+      "deficit": 3
+    },
+    {
+      "cells": [
+        1231,
+        1232
+      ],
+      "time_index": 247,
+      "deficit": 8
+    },
+    {
+      "cells": [
+        283,
+        1085,
+        1327
+      ],
+      "time_index": 55,
+      "deficit": 10
+    },
+    {
+      "cells": [
+        452,
+        592,
+        937
+      ],
+      "time_index": 144,
+      "deficit": 8
+    },
+    {
+      "cells": [
+        452,
+        592,
+        1085
+      ],
+      "time_index": 144,
+      "deficit": 7
+    },
+    {
+      "cells": [
+        283,
+        937,
+        1085,
+        1312
+      ],
+      "time_index": 72,
+      "deficit": 8
+    },
+    {
+      "cells": [
+        283,
+        1231,
+        1232,
+        1445
+      ],
+      "time_index": 247,
+      "deficit": 12
+    },
+    {
+      "cells": [
+        452,
+        937,
+        1100,
+        1101
+      ],
+      "time_index": 24,
+      "deficit": 12
+    },
+    {
+      "cells": [
+        772,
+        937,
+        1100,
+        1101
+      ],
+      "time_index": 0,
+      "deficit": 10
+    },
+    {
+      "cells": [
+        283,
+        452,
+        592,
+        1100,
+        1101
+      ],
+      "time_index": 144,
+      "deficit": 13
+    },
+    {
+      "cells": [
+        452,
+        592,
+        937,
+        1100,
+        1101
+      ],
+      "time_index": 0,
+      "deficit": 16
+    },
+    {
+      "cells": [
+        452,
+        592,
+        937,
+        1085,
+        1100,
+        1101
+      ],
+      "time_index": 0,
+      "deficit": 16
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "cica/code/exact_algorithm_benchmark.py": {
+    "source": "code/exact_algorithm_benchmark.py",
+    "original_sha256": "7ee85ec6e7d10f46e3d0b2a8ad70bc018d4c69db8bdfd230fe1713e8d97a1023",
+    "packaged_sha256": "d8e77b29c726dc1e69740326e6f3974d03b64352ad2a58138e104ff5aaac86b2",
+    "path_portability_edits": true,
+    "removed_obsolete_entrypoints": true
+  },
+  "cica/code/exact_fourcity_inputs.py": {
+    "source": "code/exact_fourcity_inputs.py",
+    "original_sha256": "bdedfcf1679c0ae19ff9092f40559f979db4201c10992dc6e41e94e56d47bfd0",
+    "packaged_sha256": "b181b5d823332a39f2da17127dfaeeda9f29648562d413c5378999fc6934094e",
+    "path_portability_edits": true
+  },
+  "cica/code/exact_fourcity_worker.py": {
+    "source": "code/exact_fourcity_worker.py",
+    "original_sha256": "405b6bfafd01ecc1c9b25a5b0d5ad6f4fde8d05d4f4c24436f1f06f3efe9ed15",
+    "packaged_sha256": "91afacc7ebe9b4ba421a306f14665ca0cadbf67460b26d955e70c6c6f9c07bd6",
+    "path_portability_edits": true
+  },
+  "cica/code/projection_data.py": {
+    "source": "code/projection_data.py",
+    "original_sha256": "7f307781e5dee7776c380b73905819f5bcfed14384fff51daa0b12118ff881c3",
+    "packaged_sha256": "16d19031247859990ab74caa6588332d8ca1f80d0573b55cb816a0cca748ccb5",
+    "path_portability_edits": true
+  },
+  "cica/code/projection_decision_validation.py": {
+    "source": "code/projection_decision_validation.py",
+    "original_sha256": "c03f4cd509128f5faa958c65460c32b46d5dfde1f993489b2f606184191cd995",
+    "packaged_sha256": "e34b63c6111721403367316ef7ed556a4ca5d21d341ac26e106e909faca3e768",
+    "path_portability_edits": true,
+    "removed_obsolete_entrypoints": true
+  },
+  "cica/code/projection_native.py": {
+    "source": "code/projection_native.py",
+    "original_sha256": "c221bf7075c783b09f231f09a875e8441a2c08424a2681e1c3396031a8c5b2a6",
+    "packaged_sha256": "952df56447624dc1096717c5d0300aae12abf37600237542d430e08c2d71367e",
+    "path_portability_edits": true,
+    "removed_obsolete_entrypoints": true
+  },
+  "cica/code/projection_native_backend.py": {
+    "source": "code/projection_native_backend.py",
+    "original_sha256": "8de12c145d86b337892bc0b61b5f01888acd45f9c92396841b49f0084fbef85f",
+    "packaged_sha256": "3f5e074f7a527494239b36d92b23fdc0c9a186a6e7767bc7e55a930d8a12d375",
+    "path_portability_edits": true
+  },
+  "cica/code/projection_screen.py": {
+    "source": "code/projection_screen.py",
+    "original_sha256": "be8a94ffd628c1589ca5d2fabb848121b3658e4752a560d7d13b039baf3ee2f7",
+    "packaged_sha256": "699adf730154f0483bb2c5a38867e975652b3bbbc566520e8700d2de9ff2ed71",
+    "path_portability_edits": true
+  },
+  "cica/code/laminar_projection.py": {
+    "source": "code/laminar_projection.py",
+    "original_sha256": "f409d485ee0e4bdfebb8b7cfe006a88efc5a24334af66dc66e77527abd49bba8",
+    "packaged_sha256": "98f98e1e334ac33ab1910824336fca98237084a69b250222016d4264d4871827",
+    "path_portability_edits": true
+  },
+  "cica/code/exact_growth_certificate.py": {
+    "source": "code/exact_growth_certificate.py",
+    "original_sha256": "b6dece7bf7e5ca1314d51cc8a2306f77f97d3274c2aeff4cc92ec534e241f30c",
+    "packaged_sha256": "ebd2944049404609f937ad6aa4b5085ff1336f0e173bdab803e16b7a9d7bf1cb",
+    "path_portability_edits": true
+  },
+  "cica/code/certifier.py": {
+    "source": "baseline/frozen/certification_20261101/certifier.py",
+    "original_sha256": "eb092549ebff151825124c2a32f5f7a9b44dc8e96fe2068c07b6d8b95f51b8b0",
+    "packaged_sha256": "eb092549ebff151825124c2a32f5f7a9b44dc8e96fe2068c07b6d8b95f51b8b0",
+    "path_portability_edits": false
+  },
+  "cica/code/structure.py": {
+    "source": "baseline/frozen/certification_20261101/structure.py",
+    "original_sha256": "db6a0ec9a75496feac6ca8aa5fde20ebcbbb8698dc25d7099bcc0ab3a9355ccc",
+    "packaged_sha256": "db6a0ec9a75496feac6ca8aa5fde20ebcbbb8698dc25d7099bcc0ab3a9355ccc",
+    "path_portability_edits": false
+  },
+  "cica/code/oracle.py": {
+    "source": "baseline/frozen/fourcity_full_20261104/oracle.py",
+    "original_sha256": "047c675d0a6a097bd0feed3112f03fdb00ad99084d9af46d8a79a94c22a342b6",
+    "packaged_sha256": "047c675d0a6a097bd0feed3112f03fdb00ad99084d9af46d8a79a94c22a342b6",
+    "path_portability_edits": false
+  },
+  "cica/code/laminar.py": {
+    "source": "baseline/frozen/laminar_20261103/laminar.py",
+    "original_sha256": "724103903acb9db0822ec11ca12a73d01930d37340ef2922b5b70bb97a2ae706",
+    "packaged_sha256": "724103903acb9db0822ec11ca12a73d01930d37340ef2922b5b70bb97a2ae706",
+    "path_portability_edits": false
+  },
+  "cica/code/reduced.py": {
+    "source": "baseline/frozen/new2_20261103/reduced.py",
+    "original_sha256": "7364afc9d101a6acdb1556da5862234adcd90df6df9d6430b568c9345716ff2d",
+    "packaged_sha256": "7364afc9d101a6acdb1556da5862234adcd90df6df9d6430b568c9345716ff2d",
+    "path_portability_edits": false
+  },
+  "cica/code/aggregate_certificate.py": {
+    "source": "results/cica_active_graph_20261207/aggregate_certificate.py",
+    "original_sha256": "8ae2aa875feef58639d234f5f7cd04baf4e6d24da849274852000d67394b5115",
+    "packaged_sha256": "834a74d5e9ca325826379497b35ff0e9c41bdb2e5b2fcfa875466694e5b05644",
+    "path_portability_edits": false
+  },
+  "cica/code/v13.py": {
+    "source": "code/v13.py",
+    "original_sha256": "a1aaebf58282aefa7994c93da87d4c9c97e5e9ec6351fad8222619ede7caa23f",
+    "packaged_sha256": "09e5020ce51857667abf0f8de58613d54c822c1c25a47aeb3be0a902413c9170",
+    "path_portability_edits": true
+  },
+  "cica/code/recovery.py": {
+    "source": "code/recovery.py",
+    "original_sha256": "93f4d5ab2e1daf734e0179fbdfe8a47ddd9f4026ae66d5bda44ea42f537d396a",
+    "packaged_sha256": "93f4d5ab2e1daf734e0179fbdfe8a47ddd9f4026ae66d5bda44ea42f537d396a",
+    "path_portability_edits": true
+  },
+  "cica/code/portfolio.py": {
+    "source": "code/portfolio.py",
+    "original_sha256": "2fda47ca18977601694adbe6003be35452f9cd8a06ab4c900326fc1476bfe794",
+    "packaged_sha256": "74d626d7aa7d2b115393b48431d19a7b85db68b1ceb64e733b15bbe51a4e1d2d",
+    "path_portability_edits": true
+  },
+  "cica/code/city_audit.py": {
+    "source": "code/city_audit.py",
+    "original_sha256": "1b05be1435c84d0cd88ef283c8ed940742defa3ac9c6195af8067e97525a880c",
+    "packaged_sha256": "ee2cddc0ae1e22dfd4d9b28a42e4d245d8e159910f72bb4c47c5684e3e36bc8b",
+    "path_portability_edits": true
+  },
+  "cica/baseline/code/v12.py": {
+    "source": "baseline/code/v12.py",
+    "original_sha256": "a6c6ef17153fc0e7fe755d8380fdc152314dbb3a55c4852a91979a216d208ba7",
+    "packaged_sha256": "471e892d5a35d31426a80350eb2786314a22cac15157e7a064017b61eb592f62",
+    "path_portability_edits": true
+  },
+  "cica/baseline/code/growth.py": {
+    "source": "baseline/code/growth.py",
+    "original_sha256": "9ced94935b0c42af621cef3c90c51027f632ea31dbbbe5c9873354b449cde0a7",
+    "packaged_sha256": "9ced94935b0c42af621cef3c90c51027f632ea31dbbbe5c9873354b449cde0a7",
+    "path_portability_edits": true
+  },
+  "cica/baseline/code/decisions.py": {
+    "source": "baseline/code/decisions.py",
+    "original_sha256": "4f2bbf9530d41074d6b2e25fc942072377e3113eb291365f678b5ee5f69619c1",
+    "packaged_sha256": "4f2bbf9530d41074d6b2e25fc942072377e3113eb291365f678b5ee5f69619c1",
+    "path_portability_edits": true
+  },
+  "cica/baseline/code/extensions.py": {
+    "source": "baseline/code/extensions.py",
+    "original_sha256": "041059353850db72677becd7db70ea3f9b930d93a3f80a2e689c5f271783af92",
+    "packaged_sha256": "041059353850db72677becd7db70ea3f9b930d93a3f80a2e689c5f271783af92",
+    "path_portability_edits": true
+  }
+}

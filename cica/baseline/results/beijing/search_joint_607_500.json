@@ -1,0 +1,29 @@
+{
+  "status": "feasible",
+  "solver_status": 10,
+  "seconds": 39.92577329999949,
+  "bound": null,
+  "objective": 3749.0,
+  "gap": null,
+  "nodes": 0.0,
+  "tag": "search_joint_607_500",
+  "seeded_cuts": 614,
+  "separated_supports": [],
+  "mode": "full",
+  "capital_budget": null,
+  "lambda_endpoint": "607/500",
+  "right_contract": true,
+  "plan": "search_joint_607_500.npy",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 527,
+    "legal_access": true,
+    "total_cost": 3749.0,
+    "new_cost": 466.0,
+    "onsite_count": 554,
+    "new_count": 32,
+    "worst": null
+  }
+}

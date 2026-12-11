@@ -1,3 +1,7 @@
+# Current CICA organization (2026-12-11)
+
+Portable four-method and four-city entrypoints, four byte-identical planning inputs, final-figure CSVs, archived run outcomes and explicit stop reasons. Original historical source remains available in v0.1.0 and git history. No paper, LaTeX, reference full text or figure PDF is committed.
+
 NC-REB reproducibility release
 
 Includes the four-method experiment code, frozen results, resource protocol and checksums. The planning-input archive contains all retained four-city station records, demand cells and time rows used by the frozen experiments. Extract it at repository root and run python run_experiments.py --check-inputs.

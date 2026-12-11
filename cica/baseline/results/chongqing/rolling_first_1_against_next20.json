@@ -1,0 +1,153 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 16.88182120000056,
+  "bound": 3998.0,
+  "objective": 3998.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "rolling_first_1_against_next20",
+  "seeded_cuts": 683,
+  "separated_supports": [
+    [
+      1323,
+      1357
+    ],
+    [
+      716,
+      717
+    ],
+    [
+      1532,
+      1551
+    ],
+    [
+      1721,
+      1722
+    ],
+    [
+      1596,
+      1597
+    ],
+    [
+      1002,
+      1030,
+      1031,
+      1063
+    ],
+    [
+      2902,
+      2906,
+      2909
+    ],
+    [
+      528,
+      529,
+      540
+    ],
+    [
+      186,
+      189,
+      193
+    ],
+    [
+      1588,
+      1605,
+      1606,
+      1627,
+      1628,
+      1629
+    ],
+    [
+      1030,
+      1031,
+      1063
+    ],
+    [
+      652,
+      659,
+      660,
+      661
+    ],
+    [
+      528,
+      529
+    ],
+    [
+      944,
+      970,
+      971,
+      972
+    ],
+    [
+      1780,
+      1781,
+      1797
+    ],
+    [
+      685,
+      686,
+      687,
+      699
+    ],
+    [
+      579,
+      592,
+      601
+    ],
+    [
+      628,
+      629
+    ],
+    [
+      1744,
+      1745
+    ],
+    [
+      623,
+      624
+    ],
+    [
+      1908,
+      1909
+    ],
+    [
+      2139,
+      2140
+    ],
+    [
+      1973,
+      1974
+    ],
+    [
+      1347,
+      1374
+    ],
+    [
+      175,
+      181
+    ],
+    [
+      2081,
+      2087
+    ]
+  ],
+  "mode": "full",
+  "capital_budget": null,
+  "demand_sha256": "6967f33d5a8033d40b5c95231455e04225ffb5908d52bbb26e33eae6dc825be5",
+  "contract_periods": 175,
+  "plan": "rolling_first_1_against_next20.npy",
+  "plan_sha256": "3ad680966c34cef3291a8f9d59bfca764cf4de1a740bff8c61bb35be86b777e2",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 175,
+    "legal_access": true,
+    "total_cost": 3998.0,
+    "new_cost": 65.0,
+    "onsite_count": 720,
+    "new_count": 5,
+    "worst": null
+  }
+}

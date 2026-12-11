@@ -1,0 +1,17 @@
+{
+  "index": 144,
+  "logfile": "E:\\Users\\24qxh\\Desktop\\NC_REB_V13_结构与联合恢复\\results\\shenzhen_gurobi_mip_retry_20261207\\shenzhen_extensive_r1\\optimizer_00144.log",
+  "local_time": "2026-12-07T12:46:12",
+  "status": 2,
+  "time_limit_enabled": false,
+  "time_limit_seconds": null,
+  "elapsed_model_seconds": 0.006699600000047212,
+  "variables": 1054,
+  "constraints": 1578,
+  "runtime": 0.002000093460083008,
+  "nodes": 0.0,
+  "solutions": 1,
+  "lower_bound": 5.0,
+  "objective": 5.0,
+  "gap": 0.0
+}

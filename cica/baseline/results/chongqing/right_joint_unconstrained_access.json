@@ -1,0 +1,29 @@
+{
+  "status": "infeasible",
+  "proof": "policy_wide_spatial_cut",
+  "blockers": [
+    {
+      "cells": [
+        41
+      ],
+      "sites": [
+        276,
+        4191,
+        4383
+      ],
+      "time_index": 0,
+      "demand": 111,
+      "capacity": 110,
+      "deficit": 1,
+      "no_access_capacity": 110,
+      "binding_groups": []
+    }
+  ],
+  "seconds": 0.24229319999994914,
+  "intervention": "unconstrained_access",
+  "baseline_policy": "joint",
+  "ratio": "55/42",
+  "right_contract": true,
+  "edited_groups": {},
+  "intervention_cost_note": "Menu capital only; access and reachability change costs unpriced."
+}

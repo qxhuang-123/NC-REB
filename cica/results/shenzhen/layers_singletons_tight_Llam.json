@@ -1,0 +1,19 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 0.31937829999878886,
+  "bound": 124.0,
+  "objective": 124.0,
+  "gap": 0.0,
+  "nodes": 0.0,
+  "mode": "Llam",
+  "n_pool": 79,
+  "n_laminar": 78,
+  "lazy_supports": [],
+  "minutes_limit": 1.0,
+  "new_capital": 124.0,
+  "original_capital": 0.0,
+  "access_units": 0,
+  "access_groups": {},
+  "plan": "layers_singletons_tight_Llam.npy"
+}

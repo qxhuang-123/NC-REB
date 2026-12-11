@@ -1,0 +1,296 @@
+[
+  {
+    "radius": 600,
+    "policy": "onsite",
+    "lower": "22/21",
+    "upper": "22/21",
+    "exact": true,
+    "singleton_cell": 2510,
+    "singleton_cap": 88,
+    "peak_baseline": 84,
+    "query": {
+      "status": "optimal",
+      "solver_status": 2,
+      "seconds": 40.845913299999665,
+      "bound": 1852.0,
+      "objective": 1852.0,
+      "gap": 0.0,
+      "nodes": 1.0,
+      "tag": "support600_onsite_singleton_endpoint",
+      "seeded_cuts": 386,
+      "separated_supports": [
+        [
+          1216,
+          1249
+        ],
+        [
+          1848,
+          1849
+        ],
+        [
+          2366,
+          2381
+        ],
+        [
+          2493,
+          2494
+        ],
+        [
+          2290,
+          2330
+        ],
+        [
+          2253,
+          2269,
+          2270,
+          2291
+        ],
+        [
+          1622,
+          1623,
+          1661
+        ],
+        [
+          2254,
+          2271
+        ],
+        [
+          283,
+          302
+        ],
+        [
+          1688,
+          1689
+        ],
+        [
+          747,
+          748
+        ],
+        [
+          2102,
+          2126
+        ]
+      ],
+      "mode": "full",
+      "capital_budget": null,
+      "demand_sha256": "1aca2f5068c4ff278f3875bbd79b6c4597d8bd01cc06853b9dda0ea1f403b5d1",
+      "contract_periods": 526,
+      "plan": "support600_onsite_singleton_endpoint.npy",
+      "plan_sha256": "d74867f923cc8d2b789c72b55e031871db70ff9bf50de5a0aedadce2d7ddb1de",
+      "original_graph_audit": {
+        "total_deficit": 0,
+        "worst_period_deficit": 0,
+        "unmet_periods": 0,
+        "periods": 526,
+        "legal_access": true,
+        "total_cost": 1852.0,
+        "new_cost": 0.0,
+        "onsite_count": 368,
+        "new_count": 0,
+        "worst": null
+      }
+    }
+  },
+  {
+    "radius": 600,
+    "policy": "joint",
+    "lower": "41/37",
+    "upper": "45/37",
+    "exact": false,
+    "singleton_cell": 2563,
+    "singleton_cap": 180,
+    "peak_baseline": 148,
+    "query": {
+      "status": "time_limit",
+      "solver_status": 9,
+      "seconds": 51.58403550000003,
+      "bound": 4629.0,
+      "objective": null,
+      "gap": null,
+      "nodes": 1.0,
+      "tag": "support600_joint_singleton_endpoint",
+      "seeded_cuts": 620,
+      "separated_supports": [
+        [
+          1511,
+          1512,
+          1559,
+          1997,
+          1998,
+          2036,
+          2065
+        ],
+        [
+          1997,
+          1998,
+          2036,
+          2065
+        ],
+        [
+          1017,
+          1018
+        ],
+        [
+          1511,
+          1512,
+          2153
+        ],
+        [
+          1399,
+          1647,
+          1648,
+          1679
+        ],
+        [
+          1647,
+          1648,
+          1679
+        ],
+        [
+          668,
+          699,
+          795,
+          827
+        ],
+        [
+          668,
+          699
+        ],
+        [
+          1511,
+          1512
+        ],
+        [
+          795,
+          827
+        ],
+        [
+          2435,
+          2436
+        ],
+        [
+          2246,
+          2264
+        ],
+        [
+          1428,
+          1468
+        ],
+        [
+          690,
+          723
+        ],
+        [
+          1780,
+          1781,
+          1814
+        ],
+        [
+          1901,
+          1938
+        ],
+        [
+          2272,
+          2293
+        ],
+        [
+          2261,
+          2262
+        ],
+        [
+          2593,
+          2600
+        ],
+        [
+          2764,
+          2765,
+          2776
+        ]
+      ],
+      "mode": "full",
+      "capital_budget": null,
+      "demand_sha256": "d629ff671eea847e7ced31341bd430211389197216b918ebc9f1fab5766a14ab",
+      "contract_periods": 526
+    }
+  },
+  {
+    "radius": 1000,
+    "policy": "onsite",
+    "lower": "11/10",
+    "upper": "11/10",
+    "exact": true,
+    "singleton_cell": 2535,
+    "singleton_cap": 44,
+    "peak_baseline": 40,
+    "query": {
+      "status": "feasible",
+      "solver_status": 10,
+      "seconds": 42.82678440000018,
+      "bound": null,
+      "objective": 1393.0,
+      "gap": null,
+      "nodes": 0.0,
+      "tag": "support1000_onsite_singleton_endpoint",
+      "seeded_cuts": 167,
+      "separated_supports": [],
+      "mode": "full",
+      "capital_budget": null,
+      "demand_sha256": "aa2558ed0c071c4010c7db65fc724f82643e7d44f0a14498a4c72da66d8a7733",
+      "contract_periods": 526,
+      "plan": "support1000_onsite_singleton_endpoint.npy",
+      "plan_sha256": "336ed51f12414c19a67a92442cbd90b71359133b8fd3ba62b72afc10156b27f0",
+      "original_graph_audit": {
+        "total_deficit": 0,
+        "worst_period_deficit": 0,
+        "unmet_periods": 0,
+        "periods": 526,
+        "legal_access": true,
+        "total_cost": 1393.0,
+        "new_cost": 0.0,
+        "onsite_count": 263,
+        "new_count": 0,
+        "worst": null
+      }
+    }
+  },
+  {
+    "radius": 1000,
+    "policy": "joint",
+    "lower": "45/37",
+    "upper": "45/37",
+    "exact": true,
+    "singleton_cell": 2563,
+    "singleton_cap": 180,
+    "peak_baseline": 148,
+    "query": {
+      "status": "feasible",
+      "solver_status": 10,
+      "seconds": 43.828519400000005,
+      "bound": null,
+      "objective": 2869.0,
+      "gap": null,
+      "nodes": 0.0,
+      "tag": "support1000_joint_singleton_endpoint",
+      "seeded_cuts": 226,
+      "separated_supports": [],
+      "mode": "full",
+      "capital_budget": null,
+      "demand_sha256": "d629ff671eea847e7ced31341bd430211389197216b918ebc9f1fab5766a14ab",
+      "contract_periods": 526,
+      "plan": "support1000_joint_singleton_endpoint.npy",
+      "plan_sha256": "b0e1a4855aa8307b9d3c35669d312966385a2a5525d851b954cfa25c0fe7688e",
+      "original_graph_audit": {
+        "total_deficit": 0,
+        "worst_period_deficit": 0,
+        "unmet_periods": 0,
+        "periods": 526,
+        "legal_access": true,
+        "total_cost": 2869.0,
+        "new_cost": 463.0,
+        "onsite_count": 402,
+        "new_count": 31,
+        "worst": null
+      }
+    }
+  }
+]

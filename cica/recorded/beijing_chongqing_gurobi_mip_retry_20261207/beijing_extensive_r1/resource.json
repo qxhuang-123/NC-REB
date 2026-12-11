@@ -1,0 +1,17 @@
+{
+  "city": "beijing",
+  "method": "extensive",
+  "replica": 1,
+  "returncode": 1,
+  "process_wall_seconds": 77.34798950000004,
+  "peak_rss_mib": 5725.44140625,
+  "peak_private_mib": 6189.9140625,
+  "minimum_available_gib": 3.4140853881835938,
+  "guard_stop": "private_memory_guard",
+  "algorithm_budget_seconds": null,
+  "wall_time_guard_seconds": null,
+  "time_limit_enabled": false,
+  "private_memory_limit_gib": 6,
+  "system_available_memory_guard_enabled": false,
+  "finished_local_time": "2026-12-07T12:49:46"
+}

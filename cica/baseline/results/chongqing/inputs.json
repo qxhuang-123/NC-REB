@@ -1,0 +1,80 @@
+{
+  "file": "E:\\PythonProject\\NCREB-四城完整实验-20261102\\research\\fourcity_pilot_20261101\\inputs\\chongqing_case.npz",
+  "sha256": "eb17c24f05f5dc3b48a4a08634af045fed791ede425fd38358b4ed32ecdd19fa",
+  "fields": {
+    "times": {
+      "shape": [
+        755
+      ],
+      "dtype": "datetime64[ns]"
+    },
+    "uids": {
+      "shape": [
+        4342
+      ],
+      "dtype": "<U24"
+    },
+    "busy": {
+      "shape": [
+        755,
+        4342
+      ],
+      "dtype": "int32"
+    },
+    "baseline_capacity": {
+      "shape": [
+        755,
+        4342
+      ],
+      "dtype": "int32"
+    },
+    "demand": {
+      "shape": [
+        755,
+        3137
+      ],
+      "dtype": "int32"
+    },
+    "cell_keys": {
+      "shape": [
+        3137,
+        2
+      ],
+      "dtype": "int64"
+    },
+    "owner_cell": {
+      "shape": [
+        4342
+      ],
+      "dtype": "int64"
+    },
+    "coordinates_m": {
+      "shape": [
+        4342,
+        2
+      ],
+      "dtype": "float64"
+    }
+  },
+  "split_date": "2026-02-21",
+  "rows": 755,
+  "design_rows": 525,
+  "held_rows": 230,
+  "missing_demand_capacity_coords": 0,
+  "solver": [
+    13,
+    0,
+    3
+  ],
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.5.4",
+  "counts": [
+    4342,
+    3137,
+    19250,
+    525
+  ],
+  "groups": 1647,
+  "historical_witnesses": 1000,
+  "unique_historical_supports_with_singletons": 3245
+}

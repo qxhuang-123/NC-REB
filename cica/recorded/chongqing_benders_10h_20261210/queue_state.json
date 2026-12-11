@@ -1,0 +1,11 @@
+{
+  "status": "running",
+  "job": 1,
+  "requested_jobs": 1,
+  "city": "chongqing",
+  "method": "benders",
+  "replica": 1,
+  "local_time": "2026-12-10T20:06:10",
+  "supervisor_pid": 36492,
+  "worker_pid": 22512
+}

@@ -1,0 +1,19 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 0.09691839999868535,
+  "bound": 316.0,
+  "objective": 316.0,
+  "gap": 0.0,
+  "nodes": 0.0,
+  "mode": "LA",
+  "n_pool": 606,
+  "n_laminar": null,
+  "lazy_supports": [],
+  "minutes_limit": 0.9166666666666666,
+  "new_capital": 316.0,
+  "original_capital": 0.0,
+  "access_units": 0,
+  "access_groups": {},
+  "plan": "layers_require_outside_new_LA.npy"
+}

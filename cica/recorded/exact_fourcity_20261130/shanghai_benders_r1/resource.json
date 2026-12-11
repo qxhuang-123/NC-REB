@@ -1,0 +1,13 @@
+{
+  "city": "shanghai",
+  "method": "benders",
+  "replica": 1,
+  "returncode": 0,
+  "process_wall_seconds": 122.04029739999896,
+  "peak_rss_mib": 171.04296875,
+  "peak_private_mib": 196.03515625,
+  "minimum_available_gib": 10.274772644042969,
+  "guard_stop": null,
+  "algorithm_budget_seconds": 120.0,
+  "private_memory_limit_gib": 6
+}

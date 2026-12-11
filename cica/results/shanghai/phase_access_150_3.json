@@ -1,0 +1,21 @@
+{
+  "case": "access_150",
+  "ratio": "3/2",
+  "right": false,
+  "radius": 800,
+  "percent": 150,
+  "budget": 2456,
+  "unsupported": [],
+  "classification": "joint_menu",
+  "proof": "highest_menu_spatial_cut",
+  "menu_witness": [
+    {
+      "cells": [
+        18
+      ],
+      "period": 493,
+      "demand": 63,
+      "capacity": 60
+    }
+  ]
+}

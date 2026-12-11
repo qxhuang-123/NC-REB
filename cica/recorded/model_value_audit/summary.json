@@ -1,0 +1,182 @@
+{
+  "four_city_model_comparison": {
+    "shenzhen": {
+      "name": "深圳",
+      "periods": 525,
+      "common_capital": 876,
+      "peak_period_capital": 209,
+      "peak_plan_failed_periods": 324,
+      "peak_plan_unserved_units": 1839,
+      "coordinate_peak_capital": 1426,
+      "savings_against_coordinate_peak": 0.3856942496493689,
+      "stitched_capital": 1089.0,
+      "stitched_access_legal": true,
+      "stitched_quota_excess": 0,
+      "stitched_violating_groups": 0,
+      "optimal_single_periods": 525
+    },
+    "beijing": {
+      "name": "北京",
+      "periods": 527,
+      "common_capital": 3354,
+      "peak_period_capital": 730,
+      "peak_plan_failed_periods": 526,
+      "peak_plan_unserved_units": 16155,
+      "coordinate_peak_capital": 4838,
+      "savings_against_coordinate_peak": 0.30673832162050435,
+      "stitched_capital": 3958.0,
+      "stitched_access_legal": false,
+      "stitched_quota_excess": 6,
+      "stitched_violating_groups": 1,
+      "optimal_single_periods": 527
+    },
+    "shanghai": {
+      "name": "上海",
+      "periods": 526,
+      "common_capital": 2456,
+      "peak_period_capital": 599,
+      "peak_plan_failed_periods": 524,
+      "peak_plan_unserved_units": 7965,
+      "coordinate_peak_capital": 3504,
+      "savings_against_coordinate_peak": 0.2990867579908676,
+      "stitched_capital": 3011.0,
+      "stitched_access_legal": false,
+      "stitched_quota_excess": 4,
+      "stitched_violating_groups": 1,
+      "optimal_single_periods": 504
+    },
+    "chongqing": {
+      "name": "重庆",
+      "periods": 525,
+      "common_capital": 5889,
+      "peak_period_capital": 672,
+      "peak_plan_failed_periods": 524,
+      "peak_plan_unserved_units": 33739,
+      "coordinate_peak_capital": 7562,
+      "savings_against_coordinate_peak": 0.22123776778629992,
+      "stitched_capital": 6573.0,
+      "stitched_access_legal": false,
+      "stitched_quota_excess": 12,
+      "stitched_violating_groups": 4,
+      "optimal_single_periods": 525
+    }
+  },
+  "shenzhen_same_graph_replay": {
+    "city_peak": {
+      "capital": 209,
+      "shared_access_feasible": true,
+      "excess_access": 0,
+      "access_violations": [],
+      "service_feasible": false,
+      "violating_periods": 324,
+      "total_unserved": 1839,
+      "worst_unserved": 67,
+      "verified_periods": 525,
+      "original_flows": 525
+    },
+    "common": {
+      "capital": 876,
+      "shared_access_feasible": true,
+      "excess_access": 0,
+      "access_violations": [],
+      "service_feasible": true,
+      "violating_periods": 0,
+      "total_unserved": 0,
+      "worst_unserved": 0,
+      "verified_periods": 525,
+      "original_flows": 525
+    },
+    "coordinate_peak": {
+      "capital": 1426,
+      "shared_access_feasible": true,
+      "excess_access": 0,
+      "access_violations": [],
+      "service_feasible": true,
+      "violating_periods": 0,
+      "total_unserved": 0,
+      "worst_unserved": 0,
+      "verified_periods": 525,
+      "original_flows": 525
+    },
+    "periodwise_union": {
+      "capital": 901,
+      "shared_access_feasible": true,
+      "excess_access": 0,
+      "access_violations": [],
+      "service_feasible": true,
+      "violating_periods": 0,
+      "total_unserved": 0,
+      "worst_unserved": 0,
+      "verified_periods": 525,
+      "original_flows": 525
+    }
+  },
+  "strict_unique_period_optima_example": [
+    {
+      "original_group_quota": 6,
+      "new_group_quota": 4,
+      "periodwise_optimal_costs": [
+        5,
+        5,
+        5
+      ],
+      "periodwise_optima_unique": true,
+      "merged_plan": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "merged_capital": 15,
+      "merged_access_legal": true,
+      "common_plan": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "common_capital": 13,
+      "enumerated_plans": 81
+    },
+    {
+      "original_group_quota": 4,
+      "new_group_quota": 4,
+      "periodwise_optimal_costs": [
+        5,
+        5,
+        5
+      ],
+      "periodwise_optima_unique": true,
+      "merged_plan": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "merged_capital": 15,
+      "merged_access_legal": false,
+      "common_plan": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "common_capital": 13,
+      "enumerated_plans": 81
+    }
+  ],
+  "spatial_distribution_scenarios": {
+    "shenzhen": {
+      "proportional": 876,
+      "shifted": 882,
+      "joint": 959,
+      "spatial_guarantee_premium": 77
+    },
+    "chongqing": {
+      "proportional": 5889,
+      "shifted": 5670,
+      "joint": 5993,
+      "spatial_guarantee_premium": 104
+    }
+  }
+}

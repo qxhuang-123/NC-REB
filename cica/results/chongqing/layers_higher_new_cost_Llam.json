@@ -1,0 +1,19 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 0.8889773999981117,
+  "bound": 286.0,
+  "objective": 286.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "mode": "Llam",
+  "n_pool": 1007,
+  "n_laminar": 977,
+  "lazy_supports": [],
+  "minutes_limit": 1.0,
+  "new_capital": 286.0,
+  "original_capital": 0.0,
+  "access_units": 0,
+  "access_groups": {},
+  "plan": "layers_higher_new_cost_Llam.npy"
+}

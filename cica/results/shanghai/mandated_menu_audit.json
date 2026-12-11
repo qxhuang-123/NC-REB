@@ -1,0 +1,18 @@
+[
+  {
+    "cells": [
+      126
+    ],
+    "mandated_site": 4504,
+    "group_components": [
+      {
+        "group": 72,
+        "outside_commitments": 4,
+        "maximum_inside": 4
+      }
+    ],
+    "capacity": 27,
+    "demand": 28,
+    "certified_infeasible": true
+  }
+]

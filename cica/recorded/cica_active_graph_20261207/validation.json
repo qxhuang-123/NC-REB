@@ -1,0 +1,9 @@
+{
+  "verified": true,
+  "random_graphs": 160,
+  "exact_checks": 5120,
+  "infeasible_witnesses": 2316,
+  "aggregate_history_hits": 1061,
+  "same_support_redistribution": true,
+  "seed": 20261207
+}

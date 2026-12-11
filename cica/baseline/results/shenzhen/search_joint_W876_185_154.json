@@ -1,0 +1,17 @@
+{
+  "status": "infeasible",
+  "solver_status": 3,
+  "seconds": 14.386906899999303,
+  "bound": null,
+  "objective": null,
+  "gap": null,
+  "nodes": 1.0,
+  "tag": "search_joint_W876_185_154",
+  "seeded_cuts": 121,
+  "separated_supports": [],
+  "mode": "full",
+  "capital_budget": 876,
+  "proof": "infeasible_integer_master_with_valid_original_graph_cuts",
+  "lambda_endpoint": "185/154",
+  "right_contract": true
+}

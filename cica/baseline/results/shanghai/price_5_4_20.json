@@ -1,0 +1,32 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 53.32631830000082,
+  "bound": 10101.0,
+  "objective": 10101.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "price_5_4_20",
+  "seeded_cuts": 393,
+  "separated_supports": [],
+  "mode": "full",
+  "capital_budget": null,
+  "capital_scale": 4,
+  "new_price_multiplier": "5/4",
+  "demand_sha256": "e5f05149feec8097b2421a08517080c81a69b74575309b350fc2ad0100541f13",
+  "contract_periods": 526,
+  "plan": "price_5_4_20.npy",
+  "plan_sha256": "c336dbe25a8914c3cd2e79b796926478899aca0862d2696bf23a5749ca16e18b",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 526,
+    "legal_access": true,
+    "total_cost": 10101.0,
+    "new_cost": 1385.0,
+    "onsite_count": 368,
+    "new_count": 19,
+    "worst": null
+  }
+}

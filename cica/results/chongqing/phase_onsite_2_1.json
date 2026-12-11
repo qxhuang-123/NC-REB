@@ -1,0 +1,50 @@
+{
+  "case": "onsite_2",
+  "ratio": "6/5",
+  "right": false,
+  "radius": 800,
+  "percent": 100,
+  "budget": 5889,
+  "unsupported": [],
+  "onsite_menu_fails": true,
+  "joint_menu_fails": false,
+  "menu_witness": [],
+  "onsite_menu_witness": [
+    {
+      "demand_cells": [
+        1630
+      ],
+      "supply_indices": [
+        174,
+        2307,
+        5972,
+        5990
+      ],
+      "demand": 74,
+      "capacity": 72,
+      "deficit": 2,
+      "rhs": 6,
+      "period": 55
+    }
+  ],
+  "joint": {
+    "status": "time_limit",
+    "solver_status": 9,
+    "seconds": 26.806429600001138,
+    "bound": null,
+    "objective": null,
+    "gap": null,
+    "nodes": 0.0,
+    "mode": "full",
+    "n_pool": 1007,
+    "n_laminar": null,
+    "lazy_supports": [
+      [
+        1323,
+        1357
+      ]
+    ],
+    "minutes_limit": 0.36666666666666664
+  },
+  "classification": "unresolved"
+}

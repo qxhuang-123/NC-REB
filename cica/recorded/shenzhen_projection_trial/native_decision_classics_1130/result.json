@@ -1,0 +1,610 @@
+{
+  "source_sha256": "690afdf4ee1635a461aa70ccb9d0180a4f818e84387baa4e6f6bc248047931a2",
+  "finite_pool_role": "valid, retrospective native-generated spatial supports",
+  "records": {
+    "joint20_native": {
+      "method": "native",
+      "status": "optimal",
+      "cost": 876,
+      "rounds": 1,
+      "lower_bound": 876,
+      "seconds": 2.6761790000000474,
+      "search": {
+        "largest_frontier": 54
+      },
+      "validation": {
+        "capital": 876,
+        "shared_access_feasible": true,
+        "excess_access": 0,
+        "access_violations": [],
+        "service_feasible": true,
+        "violating_periods": 0,
+        "total_unserved": 0,
+        "worst_unserved": 0,
+        "verified_periods": 525,
+        "original_flows": 525
+      },
+      "plan_hash": "e695fe72de58e884ef628c0709576a40f056a9598ad17672e2d26d1bd56133a4"
+    },
+    "joint20_greedy": {
+      "method": "greedy",
+      "status": "feasible",
+      "cost": 894,
+      "rounds": 1,
+      "seconds": 17.261311400000523,
+      "search": {
+        "largest_frontier": 0
+      },
+      "validation": {
+        "capital": 894,
+        "shared_access_feasible": true,
+        "excess_access": 0,
+        "access_violations": [],
+        "service_feasible": true,
+        "violating_periods": 0,
+        "total_unserved": 0,
+        "worst_unserved": 0,
+        "verified_periods": 525,
+        "original_flows": 525
+      },
+      "plan_hash": "ec17c9f6a495ad7b2f6e33fb801a660d11c06f9fdc8b55415f23e5385fb89b24"
+    },
+    "joint_policy_growth_boundary": {
+      "method": "native",
+      "status": "optimal",
+      "cost": 1199,
+      "rounds": 8,
+      "lower_bound": 1199,
+      "seconds": 16.211381699999947,
+      "search": {
+        "largest_frontier": 198
+      },
+      "multiplier": "16/13",
+      "structural_upper": {
+        "cell": 283,
+        "raw_peak": 65,
+        "maximum_reachable_capacity": 80,
+        "groups": [
+          57
+        ],
+        "bound": "16/13"
+      },
+      "maximum_growth_certified": true,
+      "validation": {
+        "capital": 1199,
+        "shared_access_feasible": true,
+        "excess_access": 0,
+        "access_violations": [],
+        "service_feasible": true,
+        "violating_periods": 0,
+        "total_unserved": 0,
+        "worst_unserved": 0,
+        "verified_periods": 525,
+        "original_flows": 525
+      },
+      "plan_hash": "73831d14ba6db5ada6c410973b4773fe2bdcb471af9031bbeb04d5fd8ebb95b8"
+    },
+    "stress_g59_native": {
+      "method": "native",
+      "status": "optimal",
+      "cost": 881,
+      "rounds": 1,
+      "lower_bound": 881,
+      "seconds": 3.6834500999993907,
+      "search": {
+        "largest_frontier": 54
+      },
+      "scenario_role": "previously identified controlled single-group tightening; all other engineering free",
+      "validation": {
+        "capital": 881,
+        "shared_access_feasible": true,
+        "excess_access": 0,
+        "access_violations": [],
+        "service_feasible": true,
+        "violating_periods": 0,
+        "total_unserved": 0,
+        "worst_unserved": 0,
+        "verified_periods": 525,
+        "original_flows": 525
+      },
+      "plan_hash": "bc7855200273a9f984157e95b38bc49dc5e2972eb476d8336be1da56ee8d86e0"
+    },
+    "stress_g59_greedy": {
+      "method": "greedy",
+      "status": "heuristic_stalled",
+      "cost": null,
+      "rounds": 1,
+      "origin": "no_admissible_greedy_move",
+      "seconds": 0.3093281000001298,
+      "search": {
+        "largest_frontier": 0
+      },
+      "scenario_role": "previously identified controlled single-group tightening; all other engineering free"
+    },
+    "stress_g116_native": {
+      "method": "native",
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 1,
+      "origin": "finite_master_proof",
+      "seconds": 0.016637799999443814,
+      "search": {
+        "largest_frontier": 14
+      },
+      "scenario_role": "previously identified controlled single-group tightening; all other engineering free"
+    },
+    "stress_g116_greedy": {
+      "method": "greedy",
+      "status": "heuristic_stalled",
+      "cost": null,
+      "rounds": 1,
+      "origin": "no_admissible_greedy_move",
+      "seconds": 0.2179747000000134,
+      "search": {
+        "largest_frontier": 0
+      },
+      "scenario_role": "previously identified controlled single-group tightening; all other engineering free"
+    },
+    "stress_g159_native": {
+      "method": "native",
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_proof",
+      "proof": {
+        "kind": "joint_access_conflict",
+        "rows": [
+          {
+            "cells": [
+              709
+            ],
+            "period": 312,
+            "demand": 20,
+            "base": 16,
+            "required_original_increment": 4,
+            "original_sites": [
+              643,
+              2185
+            ],
+            "reachable_new_sites": [
+              3104
+            ]
+          },
+          {
+            "cells": [
+              676
+            ],
+            "period": 78,
+            "demand": 72,
+            "base": 68,
+            "required_original_increment": 4,
+            "original_sites": [
+              445,
+              455,
+              1845,
+              2193,
+              2227
+            ],
+            "reachable_new_sites": [
+              3071
+            ]
+          }
+        ],
+        "groups": [
+          159
+        ],
+        "needed_increment": 8,
+        "joint_original_upper": 4,
+        "probe_lhs": 0,
+        "rhs": 2,
+        "coefficients": {
+          "3105": -1
+        },
+        "policy_cut_upper": 0,
+        "infeasible": true
+      },
+      "seconds": 0.04591009999967355,
+      "search": {},
+      "scenario_role": "previously identified controlled single-group tightening; all other engineering free"
+    },
+    "stress_g159_greedy": {
+      "method": "greedy",
+      "status": "heuristic_stalled",
+      "cost": null,
+      "rounds": 1,
+      "origin": "no_admissible_greedy_move",
+      "seconds": 0.23043559999950958,
+      "search": {
+        "largest_frontier": 0
+      },
+      "scenario_role": "previously identified controlled single-group tightening; all other engineering free"
+    },
+    "stress_g184_native": {
+      "method": "native",
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_proof",
+      "proof": {
+        "kind": "joint_access_conflict",
+        "rows": [
+          {
+            "cells": [
+              861
+            ],
+            "period": 28,
+            "demand": 3,
+            "base": 2,
+            "required_original_increment": 2,
+            "original_sites": [
+              1454
+            ],
+            "reachable_new_sites": [
+              3256
+            ]
+          },
+          {
+            "cells": [
+              818
+            ],
+            "period": 9,
+            "demand": 8,
+            "base": 6,
+            "required_original_increment": 2,
+            "original_sites": [
+              2161
+            ],
+            "reachable_new_sites": [
+              3213
+            ]
+          }
+        ],
+        "groups": [
+          184
+        ],
+        "needed_increment": 4,
+        "joint_original_upper": 2,
+        "probe_lhs": 0,
+        "rhs": 1,
+        "coefficients": {},
+        "policy_cut_upper": 0,
+        "infeasible": true
+      },
+      "seconds": 0.012464299999919604,
+      "search": {},
+      "scenario_role": "previously identified controlled single-group tightening; all other engineering free"
+    },
+    "stress_g184_greedy": {
+      "method": "greedy",
+      "status": "heuristic_stalled",
+      "cost": null,
+      "rounds": 1,
+      "origin": "no_admissible_greedy_move",
+      "seconds": 0.21062309999979334,
+      "search": {
+        "largest_frontier": 0
+      },
+      "scenario_role": "previously identified controlled single-group tightening; all other engineering free"
+    },
+    "stress_g238_native": {
+      "method": "native",
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 1,
+      "origin": "finite_master_proof",
+      "seconds": 0.01558850000037637,
+      "search": {
+        "largest_frontier": 54
+      },
+      "scenario_role": "previously identified controlled single-group tightening; all other engineering free"
+    },
+    "stress_g238_greedy": {
+      "method": "greedy",
+      "status": "heuristic_stalled",
+      "cost": null,
+      "rounds": 1,
+      "origin": "no_admissible_greedy_move",
+      "seconds": 0.22374179999951593,
+      "search": {
+        "largest_frontier": 0
+      },
+      "scenario_role": "previously identified controlled single-group tightening; all other engineering free"
+    },
+    "stress_g245_native": {
+      "method": "native",
+      "status": "optimal",
+      "cost": 881,
+      "rounds": 1,
+      "lower_bound": 881,
+      "seconds": 0.03735560000041005,
+      "search": {
+        "largest_frontier": 54
+      },
+      "scenario_role": "previously identified controlled single-group tightening; all other engineering free",
+      "validation": {
+        "capital": 881,
+        "shared_access_feasible": true,
+        "excess_access": 0,
+        "access_violations": [],
+        "service_feasible": true,
+        "violating_periods": 0,
+        "total_unserved": 0,
+        "worst_unserved": 0,
+        "verified_periods": 525,
+        "original_flows": 525
+      },
+      "plan_hash": "d701888e9e80934ee36cd39372c92f47fac01ea837a58f92489b0eca079958a6"
+    },
+    "stress_g245_greedy": {
+      "method": "greedy",
+      "status": "heuristic_stalled",
+      "cost": null,
+      "rounds": 1,
+      "origin": "no_admissible_greedy_move",
+      "seconds": 0.2232902000005197,
+      "search": {
+        "largest_frontier": 0
+      },
+      "scenario_role": "previously identified controlled single-group tightening; all other engineering free"
+    },
+    "stress_g270_native": {
+      "method": "native",
+      "status": "optimal",
+      "cost": 876,
+      "rounds": 1,
+      "lower_bound": 876,
+      "seconds": 0.02073830000063026,
+      "search": {
+        "largest_frontier": 54
+      },
+      "scenario_role": "previously identified controlled single-group tightening; all other engineering free",
+      "validation": {
+        "capital": 876,
+        "shared_access_feasible": true,
+        "excess_access": 0,
+        "access_violations": [],
+        "service_feasible": true,
+        "violating_periods": 0,
+        "total_unserved": 0,
+        "worst_unserved": 0,
+        "verified_periods": 525,
+        "original_flows": 525
+      },
+      "plan_hash": "6c0bb00e3f1b14d6259cb9cda16c2d7696364a1fc61716538a6a9a3b46647c7a"
+    },
+    "stress_g270_greedy": {
+      "method": "greedy",
+      "status": "feasible",
+      "cost": 894,
+      "rounds": 1,
+      "seconds": 0.35382989999925485,
+      "search": {
+        "largest_frontier": 0
+      },
+      "scenario_role": "previously identified controlled single-group tightening; all other engineering free",
+      "validation": {
+        "capital": 894,
+        "shared_access_feasible": true,
+        "excess_access": 0,
+        "access_violations": [],
+        "service_feasible": true,
+        "violating_periods": 0,
+        "total_unserved": 0,
+        "worst_unserved": 0,
+        "verified_periods": 525,
+        "original_flows": 525
+      },
+      "plan_hash": "ec17c9f6a495ad7b2f6e33fb801a660d11c06f9fdc8b55415f23e5385fb89b24"
+    },
+    "stress_g313_native": {
+      "method": "native",
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_proof",
+      "proof": {
+        "kind": "joint_access_conflict",
+        "rows": [
+          {
+            "cells": [
+              1364
+            ],
+            "period": 2,
+            "demand": 3,
+            "base": 2,
+            "required_original_increment": 2,
+            "original_sites": [
+              1681
+            ],
+            "reachable_new_sites": [
+              3759
+            ]
+          },
+          {
+            "cells": [
+              1356
+            ],
+            "period": 0,
+            "demand": 3,
+            "base": 2,
+            "required_original_increment": 2,
+            "original_sites": [
+              2078
+            ],
+            "reachable_new_sites": [
+              3751
+            ]
+          }
+        ],
+        "groups": [
+          313
+        ],
+        "needed_increment": 4,
+        "joint_original_upper": 2,
+        "probe_lhs": 0,
+        "rhs": 1,
+        "coefficients": {},
+        "policy_cut_upper": 0,
+        "infeasible": true
+      },
+      "seconds": 0.012583900000208814,
+      "search": {},
+      "scenario_role": "previously identified controlled single-group tightening; all other engineering free"
+    },
+    "stress_g313_greedy": {
+      "method": "greedy",
+      "status": "heuristic_stalled",
+      "cost": null,
+      "rounds": 1,
+      "origin": "no_admissible_greedy_move",
+      "seconds": 0.23458600000049046,
+      "search": {
+        "largest_frontier": 0
+      },
+      "scenario_role": "previously identified controlled single-group tightening; all other engineering free"
+    },
+    "stress_g339_native": {
+      "method": "native",
+      "status": "infeasible",
+      "cost": null,
+      "rounds": 0,
+      "origin": "spatial_proof",
+      "proof": {
+        "kind": "joint_access_conflict",
+        "rows": [
+          {
+            "cells": [
+              1442
+            ],
+            "period": 48,
+            "demand": 57,
+            "base": 56,
+            "required_original_increment": 2,
+            "original_sites": [
+              280
+            ],
+            "reachable_new_sites": [
+              3837
+            ]
+          },
+          {
+            "cells": [
+              1441
+            ],
+            "period": 13,
+            "demand": 5,
+            "base": 4,
+            "required_original_increment": 2,
+            "original_sites": [
+              1205
+            ],
+            "reachable_new_sites": [
+              3836
+            ]
+          }
+        ],
+        "groups": [
+          339
+        ],
+        "needed_increment": 4,
+        "joint_original_upper": 2,
+        "probe_lhs": 0,
+        "rhs": 1,
+        "coefficients": {},
+        "policy_cut_upper": 0,
+        "infeasible": true
+      },
+      "seconds": 0.029187199999796576,
+      "search": {},
+      "scenario_role": "previously identified controlled single-group tightening; all other engineering free"
+    },
+    "stress_g339_greedy": {
+      "method": "greedy",
+      "status": "heuristic_stalled",
+      "cost": null,
+      "rounds": 1,
+      "origin": "no_admissible_greedy_move",
+      "seconds": 0.21379309999974794,
+      "search": {
+        "largest_frontier": 0
+      },
+      "scenario_role": "previously identified controlled single-group tightening; all other engineering free"
+    },
+    "joint20_periodwise_union": {
+      "status": "periodwise_union",
+      "seconds": 19.207238299999517,
+      "period_statuses": {
+        "optimal": 525
+      },
+      "validation": {
+        "capital": 901,
+        "shared_access_feasible": true,
+        "excess_access": 0,
+        "access_violations": [],
+        "service_feasible": true,
+        "violating_periods": 0,
+        "total_unserved": 0,
+        "worst_unserved": 0,
+        "verified_periods": 525,
+        "original_flows": 525
+      },
+      "plan_hash": "e06aacacb5999fed2b5aae68684db6d57cf2226cf7ddc9ca89e046982501f044"
+    },
+    "joint20_mcf_rounding": {
+      "status": "selected_period_mcf_relaxations",
+      "periods": [
+        {
+          "status": "optimal_relaxation",
+          "lower_bound": 208.0,
+          "seconds": 2.917754000000059,
+          "period": 0
+        },
+        {
+          "status": "optimal_relaxation",
+          "lower_bound": 128.0,
+          "seconds": 2.807093100000202,
+          "period": 31
+        },
+        {
+          "status": "optimal_relaxation",
+          "lower_bound": 40.625,
+          "seconds": 2.558925000000272,
+          "period": 36
+        },
+        {
+          "status": "optimal_relaxation",
+          "lower_bound": 156.75,
+          "seconds": 2.9830972999998266,
+          "period": 55
+        },
+        {
+          "status": "optimal_relaxation",
+          "lower_bound": 123.0,
+          "seconds": 2.929979700000331,
+          "period": 72
+        },
+        {
+          "status": "optimal_relaxation",
+          "lower_bound": 131.75,
+          "seconds": 2.860094100000424,
+          "period": 223
+        }
+      ],
+      "common_capital_lower_bound": 208.0,
+      "interpretation": "single-period linear-capacity relaxation, not an exact shared discrete investment method",
+      "validation": {
+        "capital": 596,
+        "shared_access_feasible": true,
+        "excess_access": 0,
+        "access_violations": [],
+        "service_feasible": false,
+        "violating_periods": 267,
+        "total_unserved": 662,
+        "worst_unserved": 25,
+        "verified_periods": 525,
+        "original_flows": 525
+      },
+      "plan_hash": "a3b2b33e041697cf6df9e37f377630b913a75341b33e90aa811594c1d4e17909"
+    }
+  }
+}

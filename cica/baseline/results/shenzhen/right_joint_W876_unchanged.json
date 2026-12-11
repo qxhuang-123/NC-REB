@@ -1,0 +1,20 @@
+{
+  "status": "infeasible",
+  "solver_status": 3,
+  "seconds": 13.957257900000513,
+  "bound": null,
+  "objective": null,
+  "gap": null,
+  "nodes": 1.0,
+  "tag": "right_joint_W876_unchanged",
+  "seeded_cuts": 121,
+  "separated_supports": [],
+  "mode": "full",
+  "capital_budget": 876,
+  "proof": "infeasible_integer_master_with_valid_original_graph_cuts",
+  "ratio": "6/5",
+  "changed_entries": 82710,
+  "changed_cells": 1099,
+  "changed_periods": 525,
+  "right_contract": true
+}

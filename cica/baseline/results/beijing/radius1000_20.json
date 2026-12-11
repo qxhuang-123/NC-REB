@@ -1,0 +1,115 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 58.965843199999654,
+  "bound": 2456.0,
+  "objective": 2456.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "radius1000_20",
+  "seeded_cuts": 434,
+  "separated_supports": [
+    [
+      2046,
+      2063
+    ],
+    [
+      2254,
+      2278,
+      2294
+    ],
+    [
+      1868,
+      1885,
+      1903
+    ],
+    [
+      1233,
+      1283
+    ],
+    [
+      2109,
+      2125,
+      2142,
+      2156
+    ],
+    [
+      1380,
+      1404,
+      1433,
+      1434
+    ],
+    [
+      2325,
+      2356
+    ],
+    [
+      2143,
+      2144,
+      2158,
+      2159
+    ],
+    [
+      2150,
+      2170
+    ],
+    [
+      662,
+      689,
+      720
+    ],
+    [
+      719,
+      745,
+      746
+    ],
+    [
+      2194,
+      2244
+    ],
+    [
+      2132,
+      2133,
+      2152
+    ],
+    [
+      2121,
+      2135,
+      2175
+    ],
+    [
+      1200,
+      1223
+    ],
+    [
+      348,
+      362
+    ],
+    [
+      2557,
+      2563
+    ],
+    [
+      619,
+      638
+    ]
+  ],
+  "mode": "full",
+  "capital_budget": null,
+  "demand_sha256": "5e47761a6804f39e940f6344471471be86126e467e1a0eb6976472b7654be8a9",
+  "contract_periods": 527,
+  "plan": "radius1000_20.npy",
+  "plan_sha256": "0d6739b362f2d8e2661671aae07d7131947924062dfd8e0069ea18c980bdd15d",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 527,
+    "legal_access": true,
+    "total_cost": 2456.0,
+    "new_cost": 153.0,
+    "onsite_count": 394,
+    "new_count": 11,
+    "worst": null
+  }
+}

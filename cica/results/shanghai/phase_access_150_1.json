@@ -1,0 +1,11 @@
+{
+  "case": "access_150",
+  "ratio": "6/5",
+  "right": false,
+  "radius": 800,
+  "percent": 150,
+  "budget": 2456,
+  "unsupported": [],
+  "classification": "within_budget",
+  "proof": "v12_reference20_monotonicity"
+}

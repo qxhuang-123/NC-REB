@@ -1,0 +1,113 @@
+{
+  "policy": "joint",
+  "budget": null,
+  "ratio": "45/37",
+  "original_bracket": [
+    "3039/2500",
+    "12171/10000"
+  ],
+  "search_upper": "45/37",
+  "exact": true,
+  "queries": [
+    {
+      "path": "search_joint_3039_2500",
+      "ratio": "3039/2500",
+      "status": "feasible"
+    },
+    {
+      "path": "search_joint_118_97",
+      "ratio": "118/97",
+      "status": "infeasible"
+    },
+    {
+      "path": "search_joint_197_162",
+      "ratio": "197/162",
+      "status": "feasible"
+    },
+    {
+      "path": "search_joint_253_208",
+      "ratio": "253/208",
+      "status": "infeasible"
+    },
+    {
+      "path": "search_joint_45_37",
+      "ratio": "45/37",
+      "status": "infeasible"
+    },
+    {
+      "path": "search_joint_242_199",
+      "ratio": "242/199",
+      "status": "feasible"
+    }
+  ],
+  "endpoint": {
+    "status": "optimal",
+    "solver_status": 2,
+    "seconds": 57.393714900000305,
+    "bound": 2869.0,
+    "objective": 2869.0,
+    "gap": 0.0,
+    "nodes": 1.0,
+    "tag": "endpoint_joint",
+    "seeded_cuts": 409,
+    "separated_supports": [
+      [
+        747,
+        748
+      ]
+    ],
+    "mode": "full",
+    "capital_budget": null,
+    "ratio": "45/37",
+    "nominal_growth_percent": 21.62162162162162,
+    "demand_sha256": "d629ff671eea847e7ced31341bd430211389197216b918ebc9f1fab5766a14ab",
+    "contract_periods": 526,
+    "plan": "endpoint_joint.npy",
+    "plan_sha256": "b0e1a4855aa8307b9d3c35669d312966385a2a5525d851b954cfa25c0fe7688e",
+    "original_graph_audit": {
+      "total_deficit": 0,
+      "worst_period_deficit": 0,
+      "unmet_periods": 0,
+      "periods": 526,
+      "legal_access": true,
+      "total_cost": 2869.0,
+      "new_cost": 463.0,
+      "onsite_count": 402,
+      "new_count": 31,
+      "worst": null
+    }
+  },
+  "right": {
+    "status": "infeasible",
+    "proof": "policy_wide_spatial_cut",
+    "blockers": [
+      {
+        "cells": [
+          2563
+        ],
+        "sites": [
+          634,
+          1316,
+          2064,
+          2962,
+          6963
+        ],
+        "time_index": 240,
+        "demand": 181,
+        "capacity": 180,
+        "deficit": 1,
+        "no_access_capacity": 180,
+        "binding_groups": []
+      }
+    ],
+    "seconds": 0.17372489999979734,
+    "ratio": "45/37",
+    "changed_entries": 1614,
+    "changed_cells": 237,
+    "changed_periods": 443,
+    "right_contract": true,
+    "demand_sha256": "33db78e0f5a014dda648f54ff682b25202b0a7ab854447b51421dafea3e19b57",
+    "contract_periods": 526
+  },
+  "all_knots": 26
+}

@@ -1,0 +1,360 @@
+{
+  "pressure_boundaries": [
+    {
+      "policy": "onsite",
+      "access_percent": 100,
+      "feasible_growth_percent": 10.0,
+      "infeasible_growth_percent": 10.15,
+      "steps": [
+        {
+          "pressure_bp": 11250,
+          "status": "infeasible",
+          "bound": null,
+          "seconds": 1.5245325999999864,
+          "mode": "full",
+          "policy": "onsite",
+          "rho": 1.0,
+          "proof": "maximum_menu_envelope_even_without_access",
+          "witness": {
+            "demand_cells": [
+              1241
+            ],
+            "supply_indices": [
+              2579,
+              5641
+            ],
+            "demand": 47,
+            "capacity": 46,
+            "deficit": 1,
+            "rhs": 5,
+            "period": 24
+          },
+          "demand_sha256": "d4c12f041e1c3bf4678bec1fdadf870a52be0310ba45e6bc17a13243f7af0c0a"
+        },
+        {
+          "pressure_bp": 11125,
+          "status": "infeasible",
+          "bound": null,
+          "seconds": 4.636837899999989,
+          "mode": "full",
+          "policy": "onsite",
+          "rho": 1.0,
+          "proof": "maximum_menu_envelope_even_without_access",
+          "witness": {
+            "demand_cells": [
+              2535
+            ],
+            "supply_indices": [
+              3524,
+              6935
+            ],
+            "demand": 45,
+            "capacity": 44,
+            "deficit": 1,
+            "rhs": 5,
+            "period": 240
+          },
+          "demand_sha256": "20ab95158895059e0af81125ab21372ee5c375f383d6835026e9d76d901cc665"
+        },
+        {
+          "pressure_bp": 11062,
+          "status": "infeasible",
+          "bound": null,
+          "seconds": 4.688063400000033,
+          "mode": "full",
+          "policy": "onsite",
+          "rho": 1.0,
+          "proof": "maximum_menu_envelope_even_without_access",
+          "witness": {
+            "demand_cells": [
+              2535
+            ],
+            "supply_indices": [
+              3524,
+              6935
+            ],
+            "demand": 45,
+            "capacity": 44,
+            "deficit": 1,
+            "rhs": 5,
+            "period": 240
+          },
+          "demand_sha256": "b6ceb3945894454e6bfc7ef6314554eab2027fb64741530de1736e566ff0abf1"
+        },
+        {
+          "pressure_bp": 11031,
+          "status": "infeasible",
+          "bound": null,
+          "seconds": 5.092714199999989,
+          "mode": "full",
+          "policy": "onsite",
+          "rho": 1.0,
+          "proof": "maximum_menu_envelope_even_without_access",
+          "witness": {
+            "demand_cells": [
+              2535
+            ],
+            "supply_indices": [
+              3524,
+              6935
+            ],
+            "demand": 45,
+            "capacity": 44,
+            "deficit": 1,
+            "rhs": 5,
+            "period": 240
+          },
+          "demand_sha256": "50ace999cfd5279f4d5b278e340f08c9a6ed9253cd3eb34d1a4d846f0984da6d"
+        },
+        {
+          "pressure_bp": 11015,
+          "status": "infeasible",
+          "bound": null,
+          "seconds": 4.981615499999975,
+          "mode": "full",
+          "policy": "onsite",
+          "rho": 1.0,
+          "proof": "maximum_menu_envelope_even_without_access",
+          "witness": {
+            "demand_cells": [
+              2535
+            ],
+            "supply_indices": [
+              3524,
+              6935
+            ],
+            "demand": 45,
+            "capacity": 44,
+            "deficit": 1,
+            "rhs": 5,
+            "period": 240
+          },
+          "demand_sha256": "095bc3c0307f33fda305d87de196503a8911ee52c422742edccaebb13222b05b"
+        }
+      ]
+    },
+    {
+      "policy": "joint",
+      "access_percent": 100,
+      "feasible_growth_percent": 21.56,
+      "infeasible_growth_percent": 21.71,
+      "steps": [
+        {
+          "pressure_bp": 12250,
+          "status": "infeasible",
+          "bound": null,
+          "seconds": 4.877418799999987,
+          "mode": "full",
+          "policy": "joint",
+          "rho": 1.0,
+          "proof": "maximum_menu_envelope_even_without_access",
+          "witness": {
+            "demand_cells": [
+              2563
+            ],
+            "supply_indices": [
+              634,
+              1316,
+              2064,
+              2962,
+              6963
+            ],
+            "demand": 182,
+            "capacity": 180,
+            "deficit": 2,
+            "rhs": 26,
+            "period": 240
+          },
+          "demand_sha256": "f205f75b08bdad71724e302ac16d55a20f2f841b2f32af6705a12de4c33a05a0"
+        },
+        {
+          "pressure_bp": 12125,
+          "status": "optimal",
+          "bound": 2810.0,
+          "seconds": 10.585571099999981,
+          "cuts": 20,
+          "mode": "full",
+          "policy": "joint",
+          "rho": 1.0,
+          "cost": 2810.0,
+          "expansions": 400,
+          "new_sites": 27,
+          "plan_sha256": "306d7680eddbd4400ee1461225d1c7469bb29b4d6e6886b6216d3b4a679f463c",
+          "demand_sha256": "b1d47933f3a2e77b6ebf0b28d3cbb7f9cebd4b428c6fc0c2aa535c2a8c87d17c",
+          "plan_file": "boundary_joint_12125.npy"
+        },
+        {
+          "pressure_bp": 12187,
+          "status": "infeasible",
+          "bound": null,
+          "seconds": 4.652690399999983,
+          "mode": "full",
+          "policy": "joint",
+          "rho": 1.0,
+          "proof": "maximum_menu_envelope_even_without_access",
+          "witness": {
+            "demand_cells": [
+              2563
+            ],
+            "supply_indices": [
+              634,
+              1316,
+              2064,
+              2962,
+              6963
+            ],
+            "demand": 181,
+            "capacity": 180,
+            "deficit": 1,
+            "rhs": 25,
+            "period": 240
+          },
+          "demand_sha256": "95a1991394ee672e0359293c1a2175af55ba3b2f4c56ee7cf72d0435de5777bb"
+        },
+        {
+          "pressure_bp": 12156,
+          "status": "optimal",
+          "bound": 2866.0,
+          "seconds": 56.86844660000003,
+          "cuts": 24,
+          "mode": "full",
+          "policy": "joint",
+          "rho": 1.0,
+          "cost": 2866.0,
+          "expansions": 404,
+          "new_sites": 30,
+          "plan_sha256": "cb1aaf67ace711f865bb474cf873c658485b7ffaaa719faabaf52570dc4b1f6d",
+          "demand_sha256": "85a9f569520320b698ce9415ce4d221b63388e3a4bd2f0b046d2cbf8cce49aec",
+          "plan_file": "boundary_joint_12156.npy"
+        },
+        {
+          "pressure_bp": 12171,
+          "status": "infeasible",
+          "bound": null,
+          "seconds": 26.918715499999962,
+          "mode": "full",
+          "policy": "joint",
+          "rho": 1.0,
+          "proof": "maximum_menu_envelope_even_without_access",
+          "witness": {
+            "demand_cells": [
+              2563
+            ],
+            "supply_indices": [
+              634,
+              1316,
+              2064,
+              2962,
+              6963
+            ],
+            "demand": 181,
+            "capacity": 180,
+            "deficit": 1,
+            "rhs": 25,
+            "period": 240
+          },
+          "demand_sha256": "49daf39f157be57808dbbf8dbee115d51fd9d393bf4d42a982f2193aacff830c"
+        }
+      ]
+    }
+  ],
+  "access_boundary": {
+    "growth_percent": 20,
+    "infeasible_multiplier": 0.664,
+    "feasible_multiplier": 0.6718,
+    "steps": [
+      {
+        "access_bp": 5000,
+        "status": "infeasible",
+        "bound": null,
+        "seconds": 27.937032200000033,
+        "cuts": 0,
+        "mode": "full",
+        "policy": "joint",
+        "rho": 1.0,
+        "demand_sha256": "e5f05149feec8097b2421a08517080c81a69b74575309b350fc2ad0100541f13"
+      },
+      {
+        "access_bp": 7500,
+        "status": "feasible",
+        "bound": null,
+        "seconds": 37.959068,
+        "cuts": 0,
+        "mode": "full",
+        "policy": "joint",
+        "rho": 1.0,
+        "cost": 4261.0,
+        "expansions": 183,
+        "new_sites": 173,
+        "plan_sha256": "65ef3bcb9b8cde5e661ee30303e9eeb8aaed357c08ed7c9da3a54c3c08fe3fba",
+        "demand_sha256": "e5f05149feec8097b2421a08517080c81a69b74575309b350fc2ad0100541f13",
+        "plan_file": "access_boundary_7500.npy"
+      },
+      {
+        "access_bp": 6250,
+        "status": "infeasible",
+        "bound": null,
+        "seconds": 22.679917499999988,
+        "cuts": 0,
+        "mode": "full",
+        "policy": "joint",
+        "rho": 1.0,
+        "demand_sha256": "e5f05149feec8097b2421a08517080c81a69b74575309b350fc2ad0100541f13"
+      },
+      {
+        "access_bp": 6875,
+        "status": "feasible",
+        "bound": null,
+        "seconds": 29.784422199999995,
+        "cuts": 0,
+        "mode": "full",
+        "policy": "joint",
+        "rho": 1.0,
+        "cost": 4146.0,
+        "expansions": 187,
+        "new_sites": 170,
+        "plan_sha256": "f3c76ffd869a7dfafae8b896899176c0716ed51a548cf79b85ed0c591591aea8",
+        "demand_sha256": "e5f05149feec8097b2421a08517080c81a69b74575309b350fc2ad0100541f13",
+        "plan_file": "access_boundary_6875.npy"
+      },
+      {
+        "access_bp": 6562,
+        "status": "infeasible",
+        "bound": null,
+        "seconds": 4.767723400000023,
+        "cuts": 0,
+        "mode": "full",
+        "policy": "joint",
+        "rho": 1.0,
+        "demand_sha256": "e5f05149feec8097b2421a08517080c81a69b74575309b350fc2ad0100541f13"
+      },
+      {
+        "access_bp": 6718,
+        "status": "feasible",
+        "bound": null,
+        "seconds": 47.73050939999996,
+        "cuts": 0,
+        "mode": "full",
+        "policy": "joint",
+        "rho": 1.0,
+        "cost": 4146.0,
+        "expansions": 187,
+        "new_sites": 170,
+        "plan_sha256": "f3c76ffd869a7dfafae8b896899176c0716ed51a548cf79b85ed0c591591aea8",
+        "demand_sha256": "e5f05149feec8097b2421a08517080c81a69b74575309b350fc2ad0100541f13",
+        "plan_file": "access_boundary_6718.npy"
+      },
+      {
+        "access_bp": 6640,
+        "status": "infeasible",
+        "bound": null,
+        "seconds": 28.434643199999982,
+        "cuts": 0,
+        "mode": "full",
+        "policy": "joint",
+        "rho": 1.0,
+        "demand_sha256": "e5f05149feec8097b2421a08517080c81a69b74575309b350fc2ad0100541f13"
+      }
+    ]
+  }
+}

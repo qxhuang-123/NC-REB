@@ -1,0 +1,30 @@
+{
+  "status": "paused_in_memory",
+  "paused_local_time": "2026-12-02T13:07:39+08:00",
+  "queue_job": 3,
+  "city": "shanghai",
+  "method": "benders",
+  "supervisor_pid": 41224,
+  "supervisor_created": 1796175462.4500597,
+  "worker_pid": 13320,
+  "worker_created": 1796175463.3542728,
+  "worker_cpu_seconds": 12510.34375,
+  "finished_rounds": 50,
+  "active_round": 51,
+  "last_completed_lower_bound": 2406,
+  "generated_rows": 3238,
+  "last_sampled_wall_seconds": 12587.799985400023,
+  "survives_normal_shutdown": false,
+  "resumable_solver_checkpoint": false,
+  "snapshot_path": "E:\\Users\\24qxh\\Desktop\\NC_REB_V13_结构与联合恢复\\results\\exact_fourcity_unlimited_20261130\\pause_snapshots\\shanghai_benders_20261202_130739",
+  "resume_process_order": [
+    "worker",
+    "supervisor"
+  ],
+  "optimizer_log_tail": [
+    " 10224  5953 2404.91593   47  132 2409.00000 2396.53264  0.52%  37.9  480s",
+    " 11206  6325 2396.53264   36   95 2409.00000 2396.53264  0.52%  40.1  510s",
+    " 13872  7159     cutoff   54      2409.00000 2396.53264  0.52%  41.0  540s",
+    " 16739  7925 2406.10000   53   43 2409.00000 2396.53264  0.52%  42.0  570s"
+  ]
+}

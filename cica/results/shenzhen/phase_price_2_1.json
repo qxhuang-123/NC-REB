@@ -1,0 +1,34 @@
+{
+  "case": "price_2",
+  "ratio": "6/5",
+  "right": false,
+  "radius": 800,
+  "percent": 100,
+  "budget": 876,
+  "unsupported": [],
+  "onsite_menu_fails": true,
+  "joint_menu_fails": false,
+  "menu_witness": [],
+  "onsite_menu_witness": [
+    {
+      "demand_cells": [
+        1231,
+        1232
+      ],
+      "supply_indices": [
+        1915,
+        2384,
+        3618,
+        3626,
+        3627
+      ],
+      "demand": 114,
+      "capacity": 106,
+      "deficit": 8,
+      "rhs": 16,
+      "period": 247
+    }
+  ],
+  "analytic_budget_bound": 1059,
+  "classification": "budget"
+}

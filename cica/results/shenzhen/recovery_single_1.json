@@ -1,0 +1,25 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 0.5276126999997359,
+  "bound": 12.0,
+  "objective": 12.0,
+  "gap": 0.0,
+  "nodes": 0.0,
+  "mode": "LJ",
+  "n_pool": 1,
+  "n_laminar": null,
+  "lazy_supports": [],
+  "minutes_limit": 0.3333333333333333,
+  "new_capital": 0.0,
+  "original_capital": 8.0,
+  "access_units": 1,
+  "access_groups": {
+    "75": 1
+  },
+  "plan": "recovery_single_1.npy",
+  "cells": [
+    293
+  ],
+  "policy_deficit": 1
+}

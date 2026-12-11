@@ -1,0 +1,30 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 55.75967470000069,
+  "bound": 959.0,
+  "objective": 959.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "migration_mild_joint",
+  "seeded_cuts": 119,
+  "separated_supports": [],
+  "mode": "full",
+  "capital_budget": null,
+  "demand_sha256": "e671a1bc9962ae669221ae9833caf4ab834304516eaeb84489bf7d54dac73160",
+  "contract_periods": 1050,
+  "plan": "migration_mild_joint.npy",
+  "plan_sha256": "baa20980f2448a322405962d66540274707a9ed439d5cf2308549a3fc3095f76",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 1050,
+    "legal_access": true,
+    "total_cost": 959.0,
+    "new_cost": 206.0,
+    "onsite_count": 117,
+    "new_count": 12,
+    "worst": null
+  }
+}

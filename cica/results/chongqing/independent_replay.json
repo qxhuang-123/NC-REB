@@ -1,0 +1,80 @@
+{
+  "validated": {
+    "technology_access": {
+      "cost": 8578,
+      "design_periods": 525,
+      "unmet": 0
+    },
+    "candidate_access": {
+      "cost": 8933,
+      "design_periods": 525,
+      "unmet": 0
+    },
+    "joint_weight4": {
+      "cost": 8578,
+      "design_periods": 525,
+      "unmet": 0
+    },
+    "joint_weight1": {
+      "cost": 8439,
+      "design_periods": 525,
+      "unmet": 0
+    },
+    "joint_weight10": {
+      "cost": 8849,
+      "design_periods": 525,
+      "unmet": 0
+    },
+    "left_current": {
+      "cost": 8906,
+      "design_periods": 525,
+      "unmet": 0
+    },
+    "left_expanded": {
+      "cost": 8561,
+      "design_periods": 525,
+      "unmet": 0
+    },
+    "retrofit_right": {
+      "cost": 8948,
+      "design_periods": 525,
+      "unmet": 0
+    }
+  },
+  "necessary_candidates": [
+    4403,
+    4489,
+    4773,
+    4779,
+    6062,
+    6474
+  ],
+  "right_witness_peak_periods": [
+    0,
+    2
+  ],
+  "right_perturbations": {
+    "-1": {
+      "unmet": 2,
+      "max_deficit": 1
+    },
+    "0": {
+      "unmet": 4,
+      "max_deficit": 1
+    },
+    "1": {
+      "unmet": 4,
+      "max_deficit": 2
+    },
+    "capacity_-1": {
+      "unmet": 4,
+      "max_deficit": 2,
+      "physical_menu": false
+    },
+    "capacity_+1": {
+      "unmet": 2,
+      "max_deficit": 1,
+      "physical_menu": false
+    }
+  }
+}

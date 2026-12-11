@@ -1,0 +1,12 @@
+{
+  "radius_m": 1200,
+  "method": "extensive",
+  "returncode": 1,
+  "process_wall_seconds": 10.539570500000082,
+  "peak_rss_mib": 6264.78515625,
+  "peak_private_mib": 6258.578125,
+  "minimum_available_gib": 3.4797935485839844,
+  "guard_stop": "private_memory_guard",
+  "budget_seconds": 120,
+  "finished_local_time": "2026-12-07T13:42:08"
+}

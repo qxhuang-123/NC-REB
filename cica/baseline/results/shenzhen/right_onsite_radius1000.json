@@ -1,0 +1,38 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 18.91539449999982,
+  "bound": 211.0,
+  "objective": 211.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "right_onsite_radius1000",
+  "seeded_cuts": 35,
+  "separated_supports": [
+    [
+      951,
+      952
+    ]
+  ],
+  "mode": "full",
+  "capital_budget": null,
+  "intervention": "radius1000",
+  "baseline_policy": "onsite",
+  "ratio": "11/10",
+  "right_contract": true,
+  "edited_groups": {},
+  "intervention_cost_note": "Menu capital only; access and reachability change costs unpriced.",
+  "plan": "right_onsite_radius1000.npy",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 525,
+    "legal_access": true,
+    "total_cost": 211.0,
+    "new_cost": 0.0,
+    "onsite_count": 38,
+    "new_count": 0,
+    "worst": null
+  }
+}

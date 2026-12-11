@@ -1,0 +1,46 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 34.2184514999999,
+  "bound": 1215.0,
+  "objective": 1215.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "right_joint_sunk_upgrade",
+  "seeded_cuts": 117,
+  "separated_supports": [
+    [
+      1102,
+      1105,
+      1106,
+      1107,
+      1109,
+      1116,
+      1121,
+      1122,
+      1124
+    ]
+  ],
+  "mode": "full",
+  "capital_budget": null,
+  "committed_capital": 1199,
+  "additional_capital": 16.0,
+  "lambda_endpoint": "16/13",
+  "preserves_previous_menu_gains": true,
+  "demand_sha256": "a10a2385300884507b11db5bb9cf036ab160dd31a11d48102a36379fbd1e488c",
+  "contract_periods": 525,
+  "plan": "right_joint_sunk_upgrade.npy",
+  "plan_sha256": "86db81313af9b43993bfb272a75a1706b077a47efd1d9ef82b8a63a4cd43b6b6",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 525,
+    "legal_access": true,
+    "total_cost": 1215.0,
+    "new_cost": 291.0,
+    "onsite_count": 140,
+    "new_count": 17,
+    "worst": null
+  }
+}

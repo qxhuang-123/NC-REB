@@ -1,0 +1,12 @@
+{
+  "case": "access_35",
+  "ratio": "3/2",
+  "right": false,
+  "radius": 800,
+  "percent": 35,
+  "budget": 5889,
+  "unsupported": [],
+  "onsite_menu_unmet_periods": 525,
+  "joint_menu_unmet_periods": 94,
+  "classification": "joint_menu"
+}

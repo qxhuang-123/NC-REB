@@ -1,0 +1,227 @@
+{
+  "negative": 128,
+  "neutral_inside": 976,
+  "new_blockers": 81,
+  "examples": [
+    {
+      "cells": [
+        8
+      ],
+      "group": 8,
+      "outside_site": 4351,
+      "demand": 5,
+      "capacity_before": 8,
+      "capacity_after": 4,
+      "residual_before": 5
+    },
+    {
+      "cells": [
+        9
+      ],
+      "group": 8,
+      "outside_site": 4350,
+      "demand": 3,
+      "capacity_before": 6,
+      "capacity_after": 2,
+      "residual_before": 5
+    },
+    {
+      "cells": [
+        40
+      ],
+      "group": 33,
+      "outside_site": 4388,
+      "demand": 8,
+      "capacity_before": 10,
+      "capacity_after": 6,
+      "residual_before": 5
+    },
+    {
+      "cells": [
+        46
+      ],
+      "group": 33,
+      "outside_site": 4382,
+      "demand": 3,
+      "capacity_before": 6,
+      "capacity_after": 2,
+      "residual_before": 5
+    },
+    {
+      "cells": [
+        73
+      ],
+      "group": 53,
+      "outside_site": 4422,
+      "demand": 2,
+      "capacity_before": 5,
+      "capacity_after": 1,
+      "residual_before": 5
+    },
+    {
+      "cells": [
+        215
+      ],
+      "group": 149,
+      "outside_site": 4583,
+      "demand": 3,
+      "capacity_before": 6,
+      "capacity_after": 2,
+      "residual_before": 5
+    },
+    {
+      "cells": [
+        241
+      ],
+      "group": 149,
+      "outside_site": 4557,
+      "demand": 3,
+      "capacity_before": 6,
+      "capacity_after": 2,
+      "residual_before": 5
+    },
+    {
+      "cells": [
+        316
+      ],
+      "group": 203,
+      "outside_site": 4660,
+      "demand": 5,
+      "capacity_before": 8,
+      "capacity_after": 4,
+      "residual_before": 5
+    },
+    {
+      "cells": [
+        318
+      ],
+      "group": 203,
+      "outside_site": 4658,
+      "demand": 10,
+      "capacity_before": 13,
+      "capacity_after": 9,
+      "residual_before": 5
+    },
+    {
+      "cells": [
+        355
+      ],
+      "group": 235,
+      "outside_site": 4701,
+      "demand": 9,
+      "capacity_before": 12,
+      "capacity_after": 8,
+      "residual_before": 5
+    },
+    {
+      "cells": [
+        359
+      ],
+      "group": 235,
+      "outside_site": 4697,
+      "demand": 10,
+      "capacity_before": 12,
+      "capacity_after": 8,
+      "residual_before": 5
+    },
+    {
+      "cells": [
+        376
+      ],
+      "group": 241,
+      "outside_site": 4728,
+      "demand": 15,
+      "capacity_before": 16,
+      "capacity_after": 14,
+      "residual_before": 6
+    },
+    {
+      "cells": [
+        450
+      ],
+      "group": 281,
+      "outside_site": 4793,
+      "demand": 10,
+      "capacity_before": 12,
+      "capacity_after": 8,
+      "residual_before": 5
+    },
+    {
+      "cells": [
+        451
+      ],
+      "group": 281,
+      "outside_site": 4792,
+      "demand": 5,
+      "capacity_before": 8,
+      "capacity_after": 4,
+      "residual_before": 5
+    },
+    {
+      "cells": [
+        482
+      ],
+      "group": 302,
+      "outside_site": 4825,
+      "demand": 2,
+      "capacity_before": 5,
+      "capacity_after": 1,
+      "residual_before": 5
+    },
+    {
+      "cells": [
+        564
+      ],
+      "group": 324,
+      "outside_site": 4864,
+      "demand": 2,
+      "capacity_before": 5,
+      "capacity_after": 1,
+      "residual_before": 5
+    },
+    {
+      "cells": [
+        581
+      ],
+      "group": 335,
+      "outside_site": 4945,
+      "demand": 10,
+      "capacity_before": 12,
+      "capacity_after": 8,
+      "residual_before": 5
+    },
+    {
+      "cells": [
+        611
+      ],
+      "group": 354,
+      "outside_site": 4959,
+      "demand": 3,
+      "capacity_before": 6,
+      "capacity_after": 2,
+      "residual_before": 5
+    },
+    {
+      "cells": [
+        617
+      ],
+      "group": 354,
+      "outside_site": 4953,
+      "demand": 3,
+      "capacity_before": 6,
+      "capacity_after": 2,
+      "residual_before": 5
+    },
+    {
+      "cells": [
+        658
+      ],
+      "group": 372,
+      "outside_site": 4990,
+      "demand": 10,
+      "capacity_before": 12,
+      "capacity_after": 8,
+      "residual_before": 5
+    }
+  ]
+}

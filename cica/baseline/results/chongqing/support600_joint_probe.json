@@ -1,0 +1,82 @@
+{
+  "status": "feasible",
+  "solver_status": 10,
+  "seconds": 44.333561600000394,
+  "bound": 6153.0,
+  "objective": 6328.0,
+  "gap": 0.02765486725663717,
+  "nodes": 1.0,
+  "tag": "support600_joint_probe",
+  "seeded_cuts": 1182,
+  "separated_supports": [
+    [
+      1606,
+      1627,
+      1628,
+      1629
+    ],
+    [
+      2280,
+      2282
+    ],
+    [
+      415,
+      416,
+      426,
+      432
+    ],
+    [
+      1772,
+      1787
+    ],
+    [
+      2746,
+      2759
+    ],
+    [
+      902,
+      903,
+      904
+    ],
+    [
+      902,
+      903
+    ],
+    [
+      1545,
+      1546,
+      1547
+    ],
+    [
+      151,
+      152
+    ],
+    [
+      2903,
+      2907
+    ],
+    [
+      1119,
+      1120,
+      1145
+    ]
+  ],
+  "mode": "full",
+  "capital_budget": null,
+  "demand_sha256": "e05ff44303155dbefa5dd8d92da78f0d488a5376527f97868f64de8bcc78f8f6",
+  "contract_periods": 525,
+  "plan": "support600_joint_probe.npy",
+  "plan_sha256": "82707f4bf8577640d474373d6c53e92cddbfa84882eb5d5b3cc6973fd5fb57f6",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 525,
+    "legal_access": true,
+    "total_cost": 6328.0,
+    "new_cost": 189.0,
+    "onsite_count": 1139,
+    "new_count": 13,
+    "worst": null
+  }
+}

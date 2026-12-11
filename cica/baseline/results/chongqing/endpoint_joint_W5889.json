@@ -1,0 +1,29 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 39.20319860000018,
+  "bound": 5889.0,
+  "objective": 5889.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "endpoint_joint_W5889",
+  "seeded_cuts": 1056,
+  "separated_supports": [],
+  "mode": "full",
+  "capital_budget": 5889,
+  "ratio": "6/5",
+  "nominal_growth_percent": 20.0,
+  "plan": "endpoint_joint_W5889.npy",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 525,
+    "legal_access": true,
+    "total_cost": 5889.0,
+    "new_cost": 130.0,
+    "onsite_count": 1045,
+    "new_count": 10,
+    "worst": null
+  }
+}

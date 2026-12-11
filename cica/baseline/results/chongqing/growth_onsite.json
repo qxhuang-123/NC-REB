@@ -1,0 +1,90 @@
+{
+  "policy": "onsite",
+  "budget": null,
+  "ratio": "42/37",
+  "original_bracket": [
+    "11343/10000",
+    "11359/10000"
+  ],
+  "search_upper": "42/37",
+  "exact": true,
+  "queries": [
+    {
+      "path": "search_onsite_143_126",
+      "ratio": "143/126",
+      "status": "optimal"
+    },
+    {
+      "path": "search_onsite_109_96",
+      "ratio": "109/96",
+      "status": "infeasible"
+    },
+    {
+      "path": "search_onsite_42_37",
+      "ratio": "42/37",
+      "status": "infeasible"
+    },
+    {
+      "path": "search_onsite_185_163",
+      "ratio": "185/163",
+      "status": "feasible"
+    }
+  ],
+  "endpoint": {
+    "status": "optimal",
+    "solver_status": 2,
+    "seconds": 39.61571069999991,
+    "bound": 4913.0,
+    "objective": 4913.0,
+    "gap": 0.0,
+    "nodes": 1.0,
+    "tag": "endpoint_onsite",
+    "seeded_cuts": 961,
+    "separated_supports": [],
+    "mode": "full",
+    "capital_budget": null,
+    "ratio": "42/37",
+    "nominal_growth_percent": 13.513513513513514,
+    "plan": "endpoint_onsite.npy",
+    "original_graph_audit": {
+      "total_deficit": 0,
+      "worst_period_deficit": 0,
+      "unmet_periods": 0,
+      "periods": 525,
+      "legal_access": true,
+      "total_cost": 4913.0,
+      "new_cost": 0.0,
+      "onsite_count": 931,
+      "new_count": 0,
+      "worst": null
+    }
+  },
+  "right": {
+    "status": "infeasible",
+    "proof": "policy_wide_spatial_cut",
+    "blockers": [
+      {
+        "cells": [
+          147
+        ],
+        "sites": [
+          3062,
+          4489
+        ],
+        "time_index": 280,
+        "demand": 43,
+        "capacity": 42,
+        "deficit": 1,
+        "no_access_capacity": 42,
+        "binding_groups": []
+      }
+    ],
+    "seconds": 0.2173361000004661,
+    "ratio": "42/37",
+    "changed_entries": 1374,
+    "changed_cells": 137,
+    "changed_periods": 473,
+    "right_contract": true
+  },
+  "all_knots": 14
+}

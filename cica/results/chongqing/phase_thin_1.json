@@ -1,0 +1,49 @@
+{
+  "case": "thin",
+  "ratio": "6/5",
+  "right": false,
+  "radius": 800,
+  "percent": 100,
+  "budget": 5889,
+  "unsupported": [],
+  "onsite_menu_fails": true,
+  "joint_menu_fails": true,
+  "menu_witness": [
+    {
+      "demand_cells": [
+        2715,
+        2713
+      ],
+      "supply_indices": [
+        1983,
+        3649,
+        7055,
+        7057
+      ],
+      "demand": 51,
+      "capacity": 50,
+      "deficit": 1,
+      "rhs": 9,
+      "period": 216
+    }
+  ],
+  "onsite_menu_witness": [
+    {
+      "demand_cells": [
+        1630
+      ],
+      "supply_indices": [
+        174,
+        2307,
+        5972,
+        5990
+      ],
+      "demand": 78,
+      "capacity": 76,
+      "deficit": 2,
+      "rhs": 10,
+      "period": 78
+    }
+  ],
+  "classification": "joint_menu"
+}

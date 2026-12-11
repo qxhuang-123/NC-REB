@@ -1,0 +1,32 @@
+{
+  "case": "access_65",
+  "ratio": "6/5",
+  "right": false,
+  "radius": 800,
+  "percent": 65,
+  "budget": 3354,
+  "unsupported": [],
+  "onsite_menu_unmet_periods": 527,
+  "joint_menu_unmet_periods": 0,
+  "joint": {
+    "status": "mathematical_infeasible",
+    "witness": {
+      "cells": [
+        2092,
+        2107
+      ],
+      "sites": [
+        2564,
+        3400,
+        5937,
+        5952
+      ],
+      "time": 0,
+      "demand": 23,
+      "capacity": 22,
+      "free_menu_capacity": 42
+    },
+    "seconds": 0.1830625999973563
+  },
+  "classification": "access_single_period"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "infeasible",
+  "solver_status": 3,
+  "seconds": 0.04953459999887855,
+  "bound": null,
+  "objective": null,
+  "gap": null,
+  "nodes": 0.0,
+  "mode": "LC",
+  "n_pool": 114,
+  "n_laminar": null,
+  "lazy_supports": [],
+  "minutes_limit": 0.9166666666666666
+}

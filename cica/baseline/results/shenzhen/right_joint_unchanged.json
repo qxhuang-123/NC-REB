@@ -1,0 +1,27 @@
+{
+  "status": "infeasible",
+  "proof": "policy_wide_spatial_cut",
+  "blockers": [
+    {
+      "cells": [
+        283
+      ],
+      "sites": [
+        1111,
+        2678
+      ],
+      "time_index": 55,
+      "demand": 81,
+      "capacity": 80,
+      "deficit": 1,
+      "no_access_capacity": 80,
+      "binding_groups": []
+    }
+  ],
+  "seconds": 0.08099079999919923,
+  "ratio": "16/13",
+  "changed_entries": 18957,
+  "changed_cells": 769,
+  "changed_periods": 525,
+  "right_contract": true
+}

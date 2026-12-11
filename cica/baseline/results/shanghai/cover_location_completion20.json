@@ -1,0 +1,35 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 21.553989199999705,
+  "bound": 2456.0,
+  "objective": 2456.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "cover_location_completion20",
+  "seeded_cuts": 382,
+  "separated_supports": [
+    [
+      1506,
+      1554
+    ]
+  ],
+  "mode": "full",
+  "capital_budget": null,
+  "demand_sha256": "e5f05149feec8097b2421a08517080c81a69b74575309b350fc2ad0100541f13",
+  "contract_periods": 526,
+  "plan": "cover_location_completion20.npy",
+  "plan_sha256": "807c809611d17ae90e3f8251f5a12511b03e7dc31d656bf35834189adb0e3538",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 526,
+    "legal_access": true,
+    "total_cost": 2456.0,
+    "new_cost": 277.0,
+    "onsite_count": 368,
+    "new_count": 19,
+    "worst": null
+  }
+}

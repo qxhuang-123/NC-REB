@@ -1,0 +1,48 @@
+{
+  "elapsed_certifier_wall": 8728.3876008,
+  "candidates": 76,
+  "measurement": {
+    "native": {
+      "topology_seconds": 0.050210599998536054,
+      "contract_seconds": 0.010586200005491264,
+      "requests": 76,
+      "profile_hits": 0,
+      "profile_misses": 13383,
+      "flows": 7005352,
+      "formula_calls": 0,
+      "capacity_aggregations": 0,
+      "original_local_rows": 347686,
+      "unique_local_rows": null,
+      "maximal_local_rows": 347686,
+      "certificate_seconds": 8722.04418490002,
+      "early_failures": 75
+    },
+    "reduced": {
+      "requests": 7005352,
+      "flows": 7005352,
+      "formula_calls": 0,
+      "exact_hits": 0,
+      "primal_hits": 0,
+      "cache_seconds": 87.7445212065868,
+      "aggregation_seconds": 0,
+      "graph_seconds": 971.8687332946938,
+      "flow_seconds": 7514.832949602664,
+      "cut_seconds": 6.7987712935428135
+    },
+    "phases": {
+      "search": {
+        "calls": 76,
+        "component_visits": 13383,
+        "row_queries": 7005352,
+        "profile_entry_hits": 0,
+        "seconds": 8722.044313500024
+      }
+    },
+    "formula_separations": 0,
+    "profile_entry_hits": 0,
+    "row_queries": 7005352,
+    "retained_contracts": 347686,
+    "original_contracts": 347686,
+    "history_answers": 0
+  }
+}

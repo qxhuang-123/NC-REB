@@ -1,0 +1,75 @@
+{
+  "source": "E:\\PythonProject\\NCREB-四城完整实验-20261102\\research\\history_20261023\\outputs\\shenzhen_shared_capital_observed_case.npz",
+  "sha256": "690afdf4ee1635a461aa70ccb9d0180a4f818e84387baa4e6f6bc248047931a2",
+  "city": "Shenzhen",
+  "existing_supply_records": 2395,
+  "demand_cells": 1475,
+  "candidate_new_sites": 1475,
+  "candidate_rule": "500m grid centers, hypothetical, no land or connection clearance",
+  "service_unit": "reported simultaneous occupied-point equivalents; not kWh or identified latent demand",
+  "radius_m": 800,
+  "service_edges": 14514,
+  "training_dates": [
+    "2026-01-29",
+    "2026-02-21"
+  ],
+  "split_rule": "first 70 percent distinct dates; split date belongs to holdout",
+  "train_timestamps": 525,
+  "holdout_timestamps": 233,
+  "design_timestamps": [
+    "2026-01-30T00:00:00.000000000",
+    "2026-01-31T07:00:00.000000000",
+    "2026-01-30T13:00:00.000000000",
+    "2026-02-02T20:00:00.000000000"
+  ],
+  "baseline_capacity": "maximum reported capacity over training timestamps; static scenario envelope, not verified nameplate",
+  "existing_menu": [
+    [
+      0,
+      0
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      4,
+      8
+    ]
+  ],
+  "new_menu": [
+    [
+      0,
+      0
+    ],
+    [
+      4,
+      13
+    ],
+    [
+      8,
+      23
+    ]
+  ],
+  "costs": "normalized scenario units, not CNY",
+  "shared_access": "synthetic 2km spatial groups; gain quota max(8,ceil(0.5*existing capacity))",
+  "modes": [
+    "full",
+    "pooled",
+    "periodwise",
+    "continuous"
+  ],
+  "contracts": [
+    "zero",
+    "local",
+    "migration",
+    "concentration"
+  ],
+  "growth": 0.2,
+  "trial_timelimit_per_solve": 30,
+  "threads": 1,
+  "mip_gap": 0,
+  "concentration_rule": "allocate added demand to top ceil(T/4) total-load snapshots, in both design and heldout sets; stress transformation, not a forecast",
+  "formal_resource_protocol": "future benchmark: 3600s/12GB, cold repeats; this trial has no enforced memory cap and reports no speedup",
+  "B_status": "not integrated: new shared-access and siting constraints require interface verification"
+}

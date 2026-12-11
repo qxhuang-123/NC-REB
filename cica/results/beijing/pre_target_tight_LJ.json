@@ -1,0 +1,19 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 0.18100700000286452,
+  "bound": 290.0,
+  "objective": 290.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "mode": "LJ",
+  "n_pool": 584,
+  "n_laminar": null,
+  "lazy_supports": [],
+  "minutes_limit": 0.5833333333333334,
+  "new_capital": 290.0,
+  "original_capital": 3730.0,
+  "access_units": 0,
+  "access_groups": {},
+  "plan": "pre_target_tight_LJ.npy"
+}

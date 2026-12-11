@@ -1,0 +1,31 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 67.36377680000078,
+  "bound": 2458.0,
+  "objective": 2458.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "capital_at_targeted_restoration20",
+  "seeded_cuts": 382,
+  "separated_supports": [],
+  "mode": "full",
+  "capital_budget": null,
+  "restoration_parent": "targeted_access_restoration20",
+  "demand_sha256": "e5f05149feec8097b2421a08517080c81a69b74575309b350fc2ad0100541f13",
+  "contract_periods": 526,
+  "plan": "capital_at_targeted_restoration20.npy",
+  "plan_sha256": "9aedb0a9a20ae43442c32d1a0688c7e26c50c52cd55a323e771c7073590be52b",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 526,
+    "legal_access": true,
+    "total_cost": 2458.0,
+    "new_cost": 290.0,
+    "onsite_count": 367,
+    "new_count": 20,
+    "worst": null
+  }
+}

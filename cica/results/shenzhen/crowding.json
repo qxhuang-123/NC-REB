@@ -1,0 +1,84 @@
+{
+  "negative": 19,
+  "neutral_inside": 29,
+  "new_blockers": 7,
+  "examples": [
+    {
+      "cells": [
+        521
+      ],
+      "group": 124,
+      "outside_site": 2954,
+      "demand": 15,
+      "capacity_before": 16,
+      "capacity_after": 12,
+      "residual_before": 4
+    },
+    {
+      "cells": [
+        579
+      ],
+      "group": 135,
+      "outside_site": 2991,
+      "demand": 23,
+      "capacity_before": 24,
+      "capacity_after": 22,
+      "residual_before": 7
+    },
+    {
+      "cells": [
+        818
+      ],
+      "group": 184,
+      "outside_site": 3256,
+      "demand": 8,
+      "capacity_before": 10,
+      "capacity_after": 6,
+      "residual_before": 4
+    },
+    {
+      "cells": [
+        861
+      ],
+      "group": 184,
+      "outside_site": 3213,
+      "demand": 3,
+      "capacity_before": 6,
+      "capacity_after": 2,
+      "residual_before": 4
+    },
+    {
+      "cells": [
+        1149
+      ],
+      "group": 259,
+      "outside_site": 3560,
+      "demand": 17,
+      "capacity_before": 20,
+      "capacity_after": 16,
+      "residual_before": 4
+    },
+    {
+      "cells": [
+        1356
+      ],
+      "group": 313,
+      "outside_site": 3759,
+      "demand": 3,
+      "capacity_before": 6,
+      "capacity_after": 2,
+      "residual_before": 4
+    },
+    {
+      "cells": [
+        1364
+      ],
+      "group": 313,
+      "outside_site": 3751,
+      "demand": 3,
+      "capacity_before": 6,
+      "capacity_after": 2,
+      "residual_before": 4
+    }
+  ]
+}

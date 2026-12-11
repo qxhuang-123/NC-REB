@@ -1,0 +1,3044 @@
+[
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      635,
+      711
+    ],
+    "supply_indices": [
+      255,
+      533,
+      801,
+      3030,
+      3038,
+      3105,
+      3106
+    ],
+    "demand": 9,
+    "capacity": 8,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 79
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      990
+    ],
+    "supply_indices": [
+      991,
+      1179,
+      2280,
+      3372,
+      3385
+    ],
+    "demand": 24,
+    "capacity": 23,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 24
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1231,
+      1232
+    ],
+    "supply_indices": [
+      1915,
+      2384,
+      3618,
+      3626,
+      3627
+    ],
+    "demand": 100,
+    "capacity": 98,
+    "deficit": 2,
+    "rhs": 2,
+    "period": 247
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1102
+    ],
+    "supply_indices": [
+      1943,
+      3497,
+      3499,
+      3500
+    ],
+    "demand": 14,
+    "capacity": 13,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 55
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      607
+    ],
+    "supply_indices": [
+      1259,
+      3002,
+      3011
+    ],
+    "demand": 9,
+    "capacity": 8,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 399
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1312
+    ],
+    "supply_indices": [
+      2055,
+      3698,
+      3707
+    ],
+    "demand": 19,
+    "capacity": 18,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 72
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1287
+    ],
+    "supply_indices": [
+      1586,
+      3669,
+      3670,
+      3682
+    ],
+    "demand": 5,
+    "capacity": 4,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 295
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      772
+    ],
+    "supply_indices": [
+      568,
+      3146,
+      3167,
+      3190
+    ],
+    "demand": 19,
+    "capacity": 18,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 96
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      481
+    ],
+    "supply_indices": [
+      1264,
+      2876,
+      2898
+    ],
+    "demand": 7,
+    "capacity": 6,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 79
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      585,
+      591
+    ],
+    "supply_indices": [
+      759,
+      2344,
+      2966,
+      2980,
+      2981,
+      2986
+    ],
+    "demand": 25,
+    "capacity": 24,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 199
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1101,
+      1100
+    ],
+    "supply_indices": [
+      342,
+      1354,
+      1968,
+      3495,
+      3496
+    ],
+    "demand": 106,
+    "capacity": 100,
+    "deficit": 6,
+    "rhs": 6,
+    "period": 0
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1444,
+      1440
+    ],
+    "supply_indices": [
+      998,
+      1145,
+      3835,
+      3839
+    ],
+    "demand": 7,
+    "capacity": 5,
+    "deficit": 2,
+    "rhs": 2,
+    "period": 7
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      635
+    ],
+    "supply_indices": [
+      801,
+      3030,
+      3038
+    ],
+    "demand": 7,
+    "capacity": 6,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 79
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      275,
+      274
+    ],
+    "supply_indices": [
+      1123,
+      2257,
+      2669,
+      2670
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 2,
+    "period": 97
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      937
+    ],
+    "supply_indices": [
+      19,
+      154,
+      3332
+    ],
+    "demand": 55,
+    "capacity": 53,
+    "deficit": 2,
+    "rhs": 2,
+    "period": 0
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      592
+    ],
+    "supply_indices": [
+      575,
+      2145,
+      2987
+    ],
+    "demand": 73,
+    "capacity": 70,
+    "deficit": 3,
+    "rhs": 3,
+    "period": 0
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      709
+    ],
+    "supply_indices": [
+      643,
+      2185,
+      3104
+    ],
+    "demand": 17,
+    "capacity": 16,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 312
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      951
+    ],
+    "supply_indices": [
+      956,
+      3346
+    ],
+    "demand": 9,
+    "capacity": 8,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 79
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1373
+    ],
+    "supply_indices": [
+      706,
+      1815,
+      3768
+    ],
+    "demand": 52,
+    "capacity": 51,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 31
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      513
+    ],
+    "supply_indices": [
+      1356,
+      1835,
+      2908
+    ],
+    "demand": 20,
+    "capacity": 19,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 103
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1085
+    ],
+    "supply_indices": [
+      4,
+      3480
+    ],
+    "demand": 21,
+    "capacity": 20,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 0
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 28,
+    "capacity": 26,
+    "deficit": 2,
+    "rhs": 2,
+    "period": 24
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1111
+    ],
+    "supply_indices": [
+      83,
+      3506
+    ],
+    "demand": 3,
+    "capacity": 2,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 4
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1436
+    ],
+    "supply_indices": [
+      158,
+      3831
+    ],
+    "demand": 42,
+    "capacity": 40,
+    "deficit": 2,
+    "rhs": 2,
+    "period": 261
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      812
+    ],
+    "supply_indices": [
+      172,
+      3207
+    ],
+    "demand": 3,
+    "capacity": 2,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 0
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      784
+    ],
+    "supply_indices": [
+      223,
+      3179
+    ],
+    "demand": 7,
+    "capacity": 6,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 1
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      534
+    ],
+    "supply_indices": [
+      340,
+      2929
+    ],
+    "demand": 24,
+    "capacity": 22,
+    "deficit": 2,
+    "rhs": 2,
+    "period": 109
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      293
+    ],
+    "supply_indices": [
+      385,
+      2688
+    ],
+    "demand": 11,
+    "capacity": 10,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 0
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1445
+    ],
+    "supply_indices": [
+      526,
+      3840
+    ],
+    "demand": 17,
+    "capacity": 16,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 247
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1110
+    ],
+    "supply_indices": [
+      695,
+      3505
+    ],
+    "demand": 2,
+    "capacity": 1,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 0
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      968
+    ],
+    "supply_indices": [
+      717,
+      3363
+    ],
+    "demand": 13,
+    "capacity": 12,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 237
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      701
+    ],
+    "supply_indices": [
+      738,
+      3096
+    ],
+    "demand": 5,
+    "capacity": 4,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 7
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1117
+    ],
+    "supply_indices": [
+      748,
+      3512
+    ],
+    "demand": 16,
+    "capacity": 15,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 151
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1279
+    ],
+    "supply_indices": [
+      900,
+      3674
+    ],
+    "demand": 5,
+    "capacity": 4,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 14
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      521
+    ],
+    "supply_indices": [
+      1022,
+      2916
+    ],
+    "demand": 13,
+    "capacity": 12,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 30
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      283
+    ],
+    "supply_indices": [
+      1111,
+      2678
+    ],
+    "demand": 69,
+    "capacity": 68,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 55
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1382
+    ],
+    "supply_indices": [
+      1150,
+      3777
+    ],
+    "demand": 3,
+    "capacity": 2,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 37
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1441
+    ],
+    "supply_indices": [
+      1205,
+      3836
+    ],
+    "demand": 5,
+    "capacity": 4,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 13
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1327
+    ],
+    "supply_indices": [
+      1270,
+      3722
+    ],
+    "demand": 50,
+    "capacity": 49,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 55
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      328
+    ],
+    "supply_indices": [
+      1275,
+      2723
+    ],
+    "demand": 13,
+    "capacity": 12,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 0
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1094
+    ],
+    "supply_indices": [
+      1424,
+      3489
+    ],
+    "demand": 27,
+    "capacity": 26,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 181
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      861
+    ],
+    "supply_indices": [
+      1454,
+      3256
+    ],
+    "demand": 3,
+    "capacity": 2,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 28
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      337
+    ],
+    "supply_indices": [
+      1515,
+      2732
+    ],
+    "demand": 12,
+    "capacity": 11,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 25
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      334
+    ],
+    "supply_indices": [
+      1647,
+      2729
+    ],
+    "demand": 7,
+    "capacity": 6,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 67
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1364
+    ],
+    "supply_indices": [
+      1681,
+      3759
+    ],
+    "demand": 3,
+    "capacity": 2,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 2
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      413
+    ],
+    "supply_indices": [
+      1878,
+      2808
+    ],
+    "demand": 11,
+    "capacity": 10,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 31
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1471
+    ],
+    "supply_indices": [
+      1907,
+      3866
+    ],
+    "demand": 15,
+    "capacity": 14,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 409
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      479
+    ],
+    "supply_indices": [
+      2003,
+      2874
+    ],
+    "demand": 13,
+    "capacity": 12,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 0
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1356
+    ],
+    "supply_indices": [
+      2078,
+      3751
+    ],
+    "demand": 3,
+    "capacity": 2,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 0
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1470
+    ],
+    "supply_indices": [
+      2099,
+      3865
+    ],
+    "demand": 13,
+    "capacity": 12,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 229
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      818
+    ],
+    "supply_indices": [
+      2161,
+      3213
+    ],
+    "demand": 7,
+    "capacity": 6,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 9
+  },
+  {
+    "policy": "onsite",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1463
+    ],
+    "supply_indices": [
+      2366,
+      3858
+    ],
+    "demand": 3,
+    "capacity": 2,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 15
+  },
+  {
+    "policy": "onsite",
+    "lp": 110,
+    "rp": 200,
+    "demand_cells": [
+      97
+    ],
+    "supply_indices": [
+      796,
+      2359,
+      2492,
+      2512
+    ],
+    "demand": 13,
+    "capacity": 12,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 79
+  },
+  {
+    "policy": "onsite",
+    "lp": 110,
+    "rp": 200,
+    "demand_cells": [
+      172
+    ],
+    "supply_indices": [
+      38,
+      1780,
+      2547,
+      2567
+    ],
+    "demand": 20,
+    "capacity": 19,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 0
+  },
+  {
+    "policy": "onsite",
+    "lp": 110,
+    "rp": 200,
+    "demand_cells": [
+      1289
+    ],
+    "supply_indices": [
+      1402,
+      3675,
+      3684
+    ],
+    "demand": 13,
+    "capacity": 12,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 7
+  },
+  {
+    "policy": "onsite",
+    "lp": 110,
+    "rp": 200,
+    "demand_cells": [
+      896,
+      884,
+      883
+    ],
+    "supply_indices": [
+      1335,
+      1516,
+      1781,
+      1975,
+      3278,
+      3279,
+      3291
+    ],
+    "demand": 69,
+    "capacity": 66,
+    "deficit": 3,
+    "rhs": 3,
+    "period": 24
+  },
+  {
+    "policy": "onsite",
+    "lp": 110,
+    "rp": 200,
+    "demand_cells": [
+      1278
+    ],
+    "supply_indices": [
+      1535,
+      1793,
+      2016,
+      3673
+    ],
+    "demand": 17,
+    "capacity": 16,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 48
+  },
+  {
+    "policy": "onsite",
+    "lp": 110,
+    "rp": 200,
+    "demand_cells": [
+      579
+    ],
+    "supply_indices": [
+      881,
+      2974
+    ],
+    "demand": 21,
+    "capacity": 20,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 18
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      635,
+      711
+    ],
+    "supply_indices": [
+      255,
+      533,
+      801,
+      3030,
+      3038,
+      3105,
+      3106
+    ],
+    "demand": 9,
+    "capacity": 8,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 79
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      585,
+      591
+    ],
+    "supply_indices": [
+      759,
+      2344,
+      2966,
+      2980,
+      2981,
+      2986
+    ],
+    "demand": 25,
+    "capacity": 24,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 199
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      635
+    ],
+    "supply_indices": [
+      801,
+      3030,
+      3038
+    ],
+    "demand": 7,
+    "capacity": 6,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 79
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      990
+    ],
+    "supply_indices": [
+      991,
+      1179,
+      2280,
+      3372,
+      3385
+    ],
+    "demand": 24,
+    "capacity": 23,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 24
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1231,
+      1232
+    ],
+    "supply_indices": [
+      1915,
+      2384,
+      3618,
+      3626,
+      3627
+    ],
+    "demand": 100,
+    "capacity": 98,
+    "deficit": 2,
+    "rhs": 2,
+    "period": 247
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1102
+    ],
+    "supply_indices": [
+      1943,
+      3497,
+      3499,
+      3500
+    ],
+    "demand": 14,
+    "capacity": 13,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 55
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      607
+    ],
+    "supply_indices": [
+      1259,
+      3002,
+      3011
+    ],
+    "demand": 9,
+    "capacity": 8,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 399
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1312
+    ],
+    "supply_indices": [
+      2055,
+      3698,
+      3707
+    ],
+    "demand": 19,
+    "capacity": 18,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 72
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1287
+    ],
+    "supply_indices": [
+      1586,
+      3669,
+      3670,
+      3682
+    ],
+    "demand": 5,
+    "capacity": 4,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 295
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      772
+    ],
+    "supply_indices": [
+      568,
+      3146,
+      3167,
+      3190
+    ],
+    "demand": 19,
+    "capacity": 18,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 96
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      481
+    ],
+    "supply_indices": [
+      1264,
+      2876,
+      2898
+    ],
+    "demand": 7,
+    "capacity": 6,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 79
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1101,
+      1100
+    ],
+    "supply_indices": [
+      342,
+      1354,
+      1968,
+      3495,
+      3496
+    ],
+    "demand": 106,
+    "capacity": 100,
+    "deficit": 6,
+    "rhs": 6,
+    "period": 0
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1444,
+      1440
+    ],
+    "supply_indices": [
+      998,
+      1145,
+      3835,
+      3839
+    ],
+    "demand": 7,
+    "capacity": 5,
+    "deficit": 2,
+    "rhs": 2,
+    "period": 7
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      275,
+      274
+    ],
+    "supply_indices": [
+      1123,
+      2257,
+      2669,
+      2670
+    ],
+    "demand": 32,
+    "capacity": 30,
+    "deficit": 2,
+    "rhs": 2,
+    "period": 97
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      937
+    ],
+    "supply_indices": [
+      19,
+      154,
+      3332
+    ],
+    "demand": 55,
+    "capacity": 53,
+    "deficit": 2,
+    "rhs": 2,
+    "period": 0
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      592
+    ],
+    "supply_indices": [
+      575,
+      2145,
+      2987
+    ],
+    "demand": 73,
+    "capacity": 70,
+    "deficit": 3,
+    "rhs": 3,
+    "period": 0
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      709
+    ],
+    "supply_indices": [
+      643,
+      2185,
+      3104
+    ],
+    "demand": 17,
+    "capacity": 16,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 312
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1373
+    ],
+    "supply_indices": [
+      706,
+      1815,
+      3768
+    ],
+    "demand": 52,
+    "capacity": 51,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 31
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      513
+    ],
+    "supply_indices": [
+      1356,
+      1835,
+      2908
+    ],
+    "demand": 20,
+    "capacity": 19,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 103
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1085
+    ],
+    "supply_indices": [
+      4,
+      3480
+    ],
+    "demand": 21,
+    "capacity": 20,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 0
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      452
+    ],
+    "supply_indices": [
+      43,
+      2847
+    ],
+    "demand": 28,
+    "capacity": 26,
+    "deficit": 2,
+    "rhs": 2,
+    "period": 24
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1111
+    ],
+    "supply_indices": [
+      83,
+      3506
+    ],
+    "demand": 3,
+    "capacity": 2,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 4
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1436
+    ],
+    "supply_indices": [
+      158,
+      3831
+    ],
+    "demand": 42,
+    "capacity": 40,
+    "deficit": 2,
+    "rhs": 2,
+    "period": 261
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      812
+    ],
+    "supply_indices": [
+      172,
+      3207
+    ],
+    "demand": 3,
+    "capacity": 2,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 0
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      784
+    ],
+    "supply_indices": [
+      223,
+      3179
+    ],
+    "demand": 7,
+    "capacity": 6,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 1
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      534
+    ],
+    "supply_indices": [
+      340,
+      2929
+    ],
+    "demand": 24,
+    "capacity": 22,
+    "deficit": 2,
+    "rhs": 2,
+    "period": 109
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      293
+    ],
+    "supply_indices": [
+      385,
+      2688
+    ],
+    "demand": 11,
+    "capacity": 10,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 0
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1445
+    ],
+    "supply_indices": [
+      526,
+      3840
+    ],
+    "demand": 17,
+    "capacity": 16,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 247
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1110
+    ],
+    "supply_indices": [
+      695,
+      3505
+    ],
+    "demand": 2,
+    "capacity": 1,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 0
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      968
+    ],
+    "supply_indices": [
+      717,
+      3363
+    ],
+    "demand": 13,
+    "capacity": 12,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 237
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      701
+    ],
+    "supply_indices": [
+      738,
+      3096
+    ],
+    "demand": 5,
+    "capacity": 4,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 7
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1117
+    ],
+    "supply_indices": [
+      748,
+      3512
+    ],
+    "demand": 16,
+    "capacity": 15,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 151
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1279
+    ],
+    "supply_indices": [
+      900,
+      3674
+    ],
+    "demand": 5,
+    "capacity": 4,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 14
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      951
+    ],
+    "supply_indices": [
+      956,
+      3346
+    ],
+    "demand": 9,
+    "capacity": 8,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 79
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      521
+    ],
+    "supply_indices": [
+      1022,
+      2916
+    ],
+    "demand": 13,
+    "capacity": 12,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 30
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      283
+    ],
+    "supply_indices": [
+      1111,
+      2678
+    ],
+    "demand": 69,
+    "capacity": 68,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 55
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1382
+    ],
+    "supply_indices": [
+      1150,
+      3777
+    ],
+    "demand": 3,
+    "capacity": 2,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 37
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1441
+    ],
+    "supply_indices": [
+      1205,
+      3836
+    ],
+    "demand": 5,
+    "capacity": 4,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 13
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1327
+    ],
+    "supply_indices": [
+      1270,
+      3722
+    ],
+    "demand": 50,
+    "capacity": 49,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 55
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      328
+    ],
+    "supply_indices": [
+      1275,
+      2723
+    ],
+    "demand": 13,
+    "capacity": 12,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 0
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1094
+    ],
+    "supply_indices": [
+      1424,
+      3489
+    ],
+    "demand": 27,
+    "capacity": 26,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 181
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      861
+    ],
+    "supply_indices": [
+      1454,
+      3256
+    ],
+    "demand": 3,
+    "capacity": 2,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 28
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      337
+    ],
+    "supply_indices": [
+      1515,
+      2732
+    ],
+    "demand": 12,
+    "capacity": 11,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 25
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      334
+    ],
+    "supply_indices": [
+      1647,
+      2729
+    ],
+    "demand": 7,
+    "capacity": 6,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 67
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1364
+    ],
+    "supply_indices": [
+      1681,
+      3759
+    ],
+    "demand": 3,
+    "capacity": 2,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 2
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      413
+    ],
+    "supply_indices": [
+      1878,
+      2808
+    ],
+    "demand": 11,
+    "capacity": 10,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 31
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1471
+    ],
+    "supply_indices": [
+      1907,
+      3866
+    ],
+    "demand": 15,
+    "capacity": 14,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 409
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      479
+    ],
+    "supply_indices": [
+      2003,
+      2874
+    ],
+    "demand": 13,
+    "capacity": 12,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 0
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1356
+    ],
+    "supply_indices": [
+      2078,
+      3751
+    ],
+    "demand": 3,
+    "capacity": 2,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 0
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1470
+    ],
+    "supply_indices": [
+      2099,
+      3865
+    ],
+    "demand": 13,
+    "capacity": 12,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 229
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      818
+    ],
+    "supply_indices": [
+      2161,
+      3213
+    ],
+    "demand": 7,
+    "capacity": 6,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 9
+  },
+  {
+    "policy": "joint",
+    "lp": 105,
+    "rp": 200,
+    "demand_cells": [
+      1463
+    ],
+    "supply_indices": [
+      2366,
+      3858
+    ],
+    "demand": 3,
+    "capacity": 2,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 15
+  },
+  {
+    "policy": "joint",
+    "lp": 110,
+    "rp": 200,
+    "demand_cells": [
+      97
+    ],
+    "supply_indices": [
+      796,
+      2359,
+      2492,
+      2512
+    ],
+    "demand": 13,
+    "capacity": 12,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 79
+  },
+  {
+    "policy": "joint",
+    "lp": 110,
+    "rp": 200,
+    "demand_cells": [
+      172
+    ],
+    "supply_indices": [
+      38,
+      1780,
+      2547,
+      2567
+    ],
+    "demand": 20,
+    "capacity": 19,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 0
+  },
+  {
+    "policy": "joint",
+    "lp": 110,
+    "rp": 200,
+    "demand_cells": [
+      1289
+    ],
+    "supply_indices": [
+      1402,
+      3675,
+      3684
+    ],
+    "demand": 13,
+    "capacity": 12,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 7
+  },
+  {
+    "policy": "joint",
+    "lp": 110,
+    "rp": 200,
+    "demand_cells": [
+      896,
+      884,
+      883
+    ],
+    "supply_indices": [
+      1335,
+      1516,
+      1781,
+      1975,
+      3278,
+      3279,
+      3291
+    ],
+    "demand": 69,
+    "capacity": 66,
+    "deficit": 3,
+    "rhs": 3,
+    "period": 24
+  },
+  {
+    "policy": "joint",
+    "lp": 110,
+    "rp": 200,
+    "demand_cells": [
+      1278
+    ],
+    "supply_indices": [
+      1535,
+      1793,
+      2016,
+      3673
+    ],
+    "demand": 17,
+    "capacity": 16,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 48
+  },
+  {
+    "policy": "joint",
+    "lp": 110,
+    "rp": 200,
+    "demand_cells": [
+      579
+    ],
+    "supply_indices": [
+      881,
+      2974
+    ],
+    "demand": 21,
+    "capacity": 20,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 18
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      677,
+      696,
+      711
+    ],
+    "supply_indices": [
+      207,
+      255,
+      533,
+      899,
+      1157,
+      1169,
+      1613,
+      2100,
+      3072,
+      3073,
+      3091,
+      3092,
+      3105,
+      3106,
+      3107
+    ],
+    "demand": 54,
+    "capacity": 53,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 48
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      1149
+    ],
+    "supply_indices": [
+      9,
+      2388,
+      3544
+    ],
+    "demand": 17,
+    "capacity": 16,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 127
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      700,
+      711
+    ],
+    "supply_indices": [
+      255,
+      533,
+      1418,
+      2204,
+      3095,
+      3105,
+      3106,
+      3112
+    ],
+    "demand": 23,
+    "capacity": 22,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 27
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      677,
+      696
+    ],
+    "supply_indices": [
+      207,
+      899,
+      1157,
+      1169,
+      1613,
+      2100,
+      3072,
+      3073,
+      3091,
+      3092,
+      3107
+    ],
+    "demand": 52,
+    "capacity": 51,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 48
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      696
+    ],
+    "supply_indices": [
+      207,
+      1613,
+      3072,
+      3091,
+      3107
+    ],
+    "demand": 19,
+    "capacity": 18,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 48
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      700
+    ],
+    "supply_indices": [
+      1418,
+      2204,
+      3095,
+      3112
+    ],
+    "demand": 21,
+    "capacity": 20,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 27
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      336,
+      350
+    ],
+    "supply_indices": [
+      1029,
+      2369,
+      2714,
+      2731,
+      2745,
+      2763
+    ],
+    "demand": 66,
+    "capacity": 65,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 168
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      1047
+    ],
+    "supply_indices": [
+      122,
+      723,
+      3428,
+      3441,
+      3442
+    ],
+    "demand": 9,
+    "capacity": 8,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 264
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      492
+    ],
+    "supply_indices": [
+      611,
+      781,
+      2887,
+      2907
+    ],
+    "demand": 12,
+    "capacity": 11,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 27
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      859,
+      874
+    ],
+    "supply_indices": [
+      174,
+      182,
+      754,
+      1320,
+      1663,
+      3245,
+      3254,
+      3269,
+      3284
+    ],
+    "demand": 81,
+    "capacity": 80,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 223
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      921
+    ],
+    "supply_indices": [
+      1102,
+      2292,
+      3315,
+      3316
+    ],
+    "demand": 18,
+    "capacity": 17,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 48
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      873
+    ],
+    "supply_indices": [
+      511,
+      605,
+      1708,
+      3268,
+      3282
+    ],
+    "demand": 26,
+    "capacity": 25,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 96
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      1108,
+      1112
+    ],
+    "supply_indices": [
+      580,
+      1125,
+      1306,
+      1406,
+      3503,
+      3507,
+      3513
+    ],
+    "demand": 72,
+    "capacity": 71,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 48
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      1298,
+      1305,
+      1306
+    ],
+    "supply_indices": [
+      47,
+      486,
+      1444,
+      2327,
+      3693,
+      3694,
+      3699,
+      3700,
+      3701
+    ],
+    "demand": 57,
+    "capacity": 55,
+    "deficit": 2,
+    "rhs": 2,
+    "period": 79
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      112
+    ],
+    "supply_indices": [
+      602,
+      2487,
+      2507,
+      2528,
+      2529
+    ],
+    "demand": 17,
+    "capacity": 16,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 36
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      844
+    ],
+    "supply_indices": [
+      240,
+      1503,
+      3239,
+      3240
+    ],
+    "demand": 68,
+    "capacity": 65,
+    "deficit": 3,
+    "rhs": 3,
+    "period": 271
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      779,
+      803,
+      816
+    ],
+    "supply_indices": [
+      28,
+      258,
+      818,
+      1584,
+      1825,
+      2289,
+      3174,
+      3198,
+      3199,
+      3211,
+      3227
+    ],
+    "demand": 42,
+    "capacity": 40,
+    "deficit": 2,
+    "rhs": 2,
+    "period": 181
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      1366
+    ],
+    "supply_indices": [
+      962,
+      1089,
+      1958,
+      3756,
+      3761
+    ],
+    "demand": 10,
+    "capacity": 9,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 72
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      1087,
+      1096,
+      1098
+    ],
+    "supply_indices": [
+      338,
+      597,
+      1693,
+      2077,
+      3482,
+      3491,
+      3493,
+      3494
+    ],
+    "demand": 69,
+    "capacity": 68,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 144
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      1087
+    ],
+    "supply_indices": [
+      597,
+      1693,
+      2077,
+      3482,
+      3491
+    ],
+    "demand": 57,
+    "capacity": 56,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 144
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      1176,
+      1175,
+      1165
+    ],
+    "supply_indices": [
+      319,
+      684,
+      1129,
+      1288,
+      3560,
+      3570,
+      3571
+    ],
+    "demand": 41,
+    "capacity": 39,
+    "deficit": 2,
+    "rhs": 2,
+    "period": 175
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      676
+    ],
+    "supply_indices": [
+      445,
+      455,
+      1845,
+      2193,
+      2227,
+      3071
+    ],
+    "demand": 69,
+    "capacity": 68,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 78
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      1066,
+      1052
+    ],
+    "supply_indices": [
+      926,
+      1218,
+      1606,
+      3446,
+      3447,
+      3461
+    ],
+    "demand": 35,
+    "capacity": 34,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 0
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      1425,
+      1420
+    ],
+    "supply_indices": [
+      421,
+      561,
+      3815,
+      3820
+    ],
+    "demand": 27,
+    "capacity": 26,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 103
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      464,
+      463
+    ],
+    "supply_indices": [
+      1369,
+      2302,
+      2858,
+      2859
+    ],
+    "demand": 30,
+    "capacity": 28,
+    "deficit": 2,
+    "rhs": 2,
+    "period": 31
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      294
+    ],
+    "supply_indices": [
+      726,
+      1682,
+      2689
+    ],
+    "demand": 63,
+    "capacity": 62,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 55
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      276
+    ],
+    "supply_indices": [
+      848,
+      1706,
+      2671
+    ],
+    "demand": 21,
+    "capacity": 20,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 72
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      1095
+    ],
+    "supply_indices": [
+      303,
+      3490
+    ],
+    "demand": 23,
+    "capacity": 22,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 37
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      615
+    ],
+    "supply_indices": [
+      387,
+      3010
+    ],
+    "demand": 19,
+    "capacity": 18,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 7
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      544
+    ],
+    "supply_indices": [
+      604,
+      2939
+    ],
+    "demand": 18,
+    "capacity": 17,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 508
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      1400
+    ],
+    "supply_indices": [
+      626,
+      3795
+    ],
+    "demand": 22,
+    "capacity": 21,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 7
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      695
+    ],
+    "supply_indices": [
+      1302,
+      3090
+    ],
+    "demand": 95,
+    "capacity": 92,
+    "deficit": 3,
+    "rhs": 3,
+    "period": 36
+  },
+  {
+    "policy": "joint",
+    "lp": 115,
+    "rp": 200,
+    "demand_cells": [
+      602
+    ],
+    "supply_indices": [
+      2229,
+      2997
+    ],
+    "demand": 9,
+    "capacity": 8,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 120
+  },
+  {
+    "policy": "joint",
+    "lp": 120,
+    "rp": 200,
+    "demand_cells": [
+      696,
+      748
+    ],
+    "supply_indices": [
+      207,
+      496,
+      1613,
+      1957,
+      3072,
+      3091,
+      3107,
+      3126,
+      3143
+    ],
+    "demand": 54,
+    "capacity": 53,
+    "deficit": 1,
+    "rhs": 3,
+    "period": 240
+  },
+  {
+    "policy": "joint",
+    "lp": 120,
+    "rp": 200,
+    "demand_cells": [
+      1098
+    ],
+    "supply_indices": [
+      338,
+      597,
+      3491,
+      3493,
+      3494
+    ],
+    "demand": 15,
+    "capacity": 14,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 391
+  },
+  {
+    "policy": "joint",
+    "lp": 120,
+    "rp": 200,
+    "demand_cells": [
+      711,
+      748
+    ],
+    "supply_indices": [
+      255,
+      496,
+      533,
+      1957,
+      3105,
+      3106,
+      3126,
+      3143
+    ],
+    "demand": 36,
+    "capacity": 35,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 240
+  },
+  {
+    "policy": "joint",
+    "lp": 120,
+    "rp": 200,
+    "demand_cells": [
+      748
+    ],
+    "supply_indices": [
+      496,
+      1957,
+      3126,
+      3143
+    ],
+    "demand": 34,
+    "capacity": 33,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 240
+  },
+  {
+    "policy": "joint",
+    "lp": 120,
+    "rp": 200,
+    "demand_cells": [
+      1178
+    ],
+    "supply_indices": [
+      202,
+      331,
+      847,
+      1350,
+      1601,
+      3572,
+      3573,
+      3574,
+      3586,
+      3587
+    ],
+    "demand": 120,
+    "capacity": 119,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 96
+  },
+  {
+    "policy": "joint",
+    "lp": 120,
+    "rp": 200,
+    "demand_cells": [
+      199
+    ],
+    "supply_indices": [
+      218,
+      378,
+      463,
+      579,
+      583,
+      760,
+      1371,
+      1551,
+      2115,
+      2159,
+      2581,
+      2594
+    ],
+    "demand": 306,
+    "capacity": 298,
+    "deficit": 8,
+    "rhs": 12,
+    "period": 223
+  },
+  {
+    "policy": "joint",
+    "lp": 120,
+    "rp": 200,
+    "demand_cells": [
+      93,
+      94,
+      113,
+      114
+    ],
+    "supply_indices": [
+      520,
+      663,
+      667,
+      714,
+      1397,
+      1398,
+      1618,
+      1839,
+      1994,
+      2488,
+      2489,
+      2508,
+      2509
+    ],
+    "demand": 141,
+    "capacity": 137,
+    "deficit": 4,
+    "rhs": 4,
+    "period": 31
+  },
+  {
+    "policy": "joint",
+    "lp": 120,
+    "rp": 200,
+    "demand_cells": [
+      1462
+    ],
+    "supply_indices": [
+      120,
+      2071,
+      3857
+    ],
+    "demand": 14,
+    "capacity": 13,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 514
+  },
+  {
+    "policy": "joint",
+    "lp": 120,
+    "rp": 200,
+    "demand_cells": [
+      504
+    ],
+    "supply_indices": [
+      169,
+      911,
+      2877,
+      2899
+    ],
+    "demand": 44,
+    "capacity": 43,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 126
+  },
+  {
+    "policy": "joint",
+    "lp": 120,
+    "rp": 200,
+    "demand_cells": [
+      802,
+      761
+    ],
+    "supply_indices": [
+      381,
+      850,
+      1096,
+      3156,
+      3197
+    ],
+    "demand": 42,
+    "capacity": 41,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 29
+  },
+  {
+    "policy": "joint",
+    "lp": 120,
+    "rp": 200,
+    "demand_cells": [
+      819
+    ],
+    "supply_indices": [
+      1015,
+      1777,
+      1867,
+      3214
+    ],
+    "demand": 48,
+    "capacity": 47,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 223
+  },
+  {
+    "policy": "joint",
+    "lp": 120,
+    "rp": 200,
+    "demand_cells": [
+      1442
+    ],
+    "supply_indices": [
+      280,
+      3837
+    ],
+    "demand": 57,
+    "capacity": 56,
+    "deficit": 1,
+    "rhs": 1,
+    "period": 48
+  }
+]

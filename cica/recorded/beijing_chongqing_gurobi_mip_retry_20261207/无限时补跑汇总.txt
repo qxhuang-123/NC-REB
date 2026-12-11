@@ -1,0 +1,9 @@
+北京与重庆 Gurobi-MIP 无时间限制单次补跑
+时间：2026-12-07T12:52:27
+无时间限制与整机可用内存门槛；同模型、单线程、seed=0、MIPGap=0、冷启动。
+保留 6 GiB 单进程私有内存保护和 Gurobi 的 5 GiB SoftMemLimit。
+北京与重庆依次各运行一次，深圳单项结果及旧批次另存，上海沿用先前安排跳过。
+总时间=构建与搜索+原图独立复核；进程墙钟另列。内存守卫结束不等于不可行。
+城市 | 方法 | 状态 | 全城资本 | 下界 | 构建搜索s | 复核s | 总时间s | RSS MiB | 原因
+北京 | Gurobi-MIP | unfinished | — | — | — | — | — | 5725.4 | private_memory_guard
+重庆 | Gurobi-MIP | unfinished | — | — | — | — | — | 4890.0 | private_memory_guard

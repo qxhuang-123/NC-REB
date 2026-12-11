@@ -1,0 +1,96 @@
+{
+  "source_sha256": "690afdf4ee1635a461aa70ccb9d0180a4f818e84387baa4e6f6bc248047931a2",
+  "engine": "gurobi",
+  "source_code_sha256": "c221bf7075c783b09f231f09a875e8441a2c08424a2681e1c3396031a8c5b2a6",
+  "python": "3.12.10",
+  "numpy": "2.5.3",
+  "maximal_contracts": true,
+  "query_limit": 45.0,
+  "state_limit": 180000,
+  "complete": false,
+  "records": [
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 200,
+      "status": "optimal",
+      "cost": 0,
+      "rounds": 0,
+      "origin": "zero_certificate",
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "seconds": 3.0647419000006266
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 175,
+      "status": "optimal",
+      "cost": 0,
+      "rounds": 0,
+      "origin": "zero_certificate",
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "seconds": 0.010187199999563745
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 150,
+      "status": "optimal",
+      "cost": 0,
+      "rounds": 0,
+      "origin": "zero_certificate",
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "seconds": 0.00844749999941996
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 125,
+      "status": "optimal",
+      "cost": 0,
+      "rounds": 0,
+      "origin": "zero_certificate",
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "seconds": 0.009457000000111293
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 100,
+      "status": "optimal",
+      "cost": 0,
+      "rounds": 0,
+      "origin": "zero_certificate",
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "seconds": 0.009418600000572042
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 75,
+      "status": "optimal",
+      "cost": 0,
+      "rounds": 0,
+      "origin": "zero_certificate",
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "seconds": 0.00979890000053274
+    },
+    {
+      "policy": "onsite",
+      "pressure_percent": 100,
+      "access_percent": 50,
+      "status": "optimal",
+      "cost": 0,
+      "rounds": 0,
+      "origin": "zero_certificate",
+      "plan_hash": "7a04f9ab38d725343b8f09e407c48a603db8a110fe029a0eebc67aef812ee1d9",
+      "seconds": 0.009388199999193603
+    }
+  ],
+  "elapsed": 3.2199500999995507,
+  "stats": {
+    "zero_certificate": 7
+  },
+  "certification": [],
+  "optimization_backends_imported": []
+}

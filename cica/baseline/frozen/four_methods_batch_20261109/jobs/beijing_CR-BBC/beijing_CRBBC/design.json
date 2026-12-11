@@ -1,0 +1,75 @@
+{
+  "source": "E:\\PythonProject\\NCREB-四城完整实验-20261102\\research\\fourcity_pilot_20261101\\inputs\\beijing_case.npz",
+  "sha256": "1ed6f34eeadd39930135d3bdf5e7732cbb6b33d76c7647c2809b64ebeadbaca7",
+  "city": "Shenzhen",
+  "existing_supply_records": 3845,
+  "demand_cells": 2654,
+  "candidate_new_sites": 2654,
+  "candidate_rule": "500m grid centers, hypothetical, no land or connection clearance",
+  "service_unit": "reported simultaneous occupied-point equivalents; not kWh or identified latent demand",
+  "radius_m": 800,
+  "service_edges": 20027,
+  "training_dates": [
+    "2026-01-29",
+    "2026-02-21"
+  ],
+  "split_rule": "first 70 percent distinct dates; split date belongs to holdout",
+  "train_timestamps": 527,
+  "holdout_timestamps": 233,
+  "design_timestamps": [
+    "2026-02-07T00:00:00.000000000",
+    "2026-01-29T06:00:00.000000000",
+    "2026-02-06T14:00:00.000000000",
+    "2026-01-29T23:00:00.000000000"
+  ],
+  "baseline_capacity": "maximum reported capacity over training timestamps; static scenario envelope, not verified nameplate",
+  "existing_menu": [
+    [
+      0,
+      0
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      4,
+      8
+    ]
+  ],
+  "new_menu": [
+    [
+      0,
+      0
+    ],
+    [
+      4,
+      13
+    ],
+    [
+      8,
+      23
+    ]
+  ],
+  "costs": "normalized scenario units, not CNY",
+  "shared_access": "synthetic 2km spatial groups; gain quota max(8,ceil(0.5*existing capacity))",
+  "modes": [
+    "full",
+    "pooled",
+    "periodwise",
+    "continuous"
+  ],
+  "contracts": [
+    "zero",
+    "local",
+    "migration",
+    "concentration"
+  ],
+  "growth": 0.2,
+  "trial_timelimit_per_solve": 30,
+  "threads": 1,
+  "mip_gap": 0,
+  "concentration_rule": "allocate added demand to top ceil(T/4) total-load snapshots, in both design and heldout sets; stress transformation, not a forecast",
+  "formal_resource_protocol": "future benchmark: 3600s/12GB, cold repeats; this trial has no enforced memory cap and reports no speedup",
+  "B_status": "not integrated: new shared-access and siting constraints require interface verification"
+}

@@ -1,0 +1,11 @@
+{
+  "status": "running",
+  "job": 3,
+  "jobs": 7,
+  "city": "shanghai",
+  "method": "benders",
+  "supervisor_pid": 41224,
+  "started_local_time": "2026-12-02T09:37:43",
+  "time_limit_enabled": false,
+  "worker_pid": 13320
+}

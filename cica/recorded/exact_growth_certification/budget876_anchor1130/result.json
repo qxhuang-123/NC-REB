@@ -1,0 +1,103 @@
+{
+  "status": "exact_boundary",
+  "maximum_multiplier": "6/5",
+  "maximum_growth_percent": 20.0,
+  "minimum_boundary_capital": 876,
+  "right_contract_multiplier": "287/239",
+  "right_contract_result": {
+    "method": "native",
+    "status": "optimal",
+    "cost": 974,
+    "rounds": 1,
+    "lower_bound": 974,
+    "seconds": 2.2498210000012477,
+    "search": {
+      "largest_frontier": 116
+    },
+    "multiplier": "287/239",
+    "admissible_under_budget": false
+  },
+  "structural_upper": {
+    "cell": 283,
+    "raw_peak": 65,
+    "maximum_reachable_capacity": 80,
+    "groups": [
+      57
+    ],
+    "bound": "16/13"
+  },
+  "budget": 876,
+  "candidate_breakpoints": 20848,
+  "query_count": 2,
+  "queries": [
+    {
+      "method": "native",
+      "status": "optimal",
+      "cost": 876,
+      "rounds": 19,
+      "lower_bound": 876,
+      "seconds": 2.517976799999815,
+      "search": {
+        "largest_frontier": 54
+      },
+      "multiplier": "6/5",
+      "admissible_under_budget": true
+    },
+    {
+      "method": "native",
+      "status": "optimal",
+      "cost": 974,
+      "rounds": 1,
+      "lower_bound": 974,
+      "seconds": 2.2498210000012477,
+      "search": {
+        "largest_frontier": 116
+      },
+      "multiplier": "287/239",
+      "admissible_under_budget": false
+    }
+  ],
+  "anchor_multiplier": "6/5",
+  "algorithm_seconds": 4.885102199999892,
+  "source_sha256": "690afdf4ee1635a461aa70ccb9d0180a4f818e84387baa4e6f6bc248047931a2",
+  "original_request": {
+    "method": "native",
+    "status": "infeasible",
+    "cost": null,
+    "rounds": 0,
+    "origin": "spatial_proof",
+    "proof": {
+      "kind": "spatial_policy_cut",
+      "cells": [
+        283
+      ],
+      "period": 55,
+      "demand": 85,
+      "upper": 80,
+      "free_access_upper": 80,
+      "deficit": 5,
+      "bottleneck": "menu_or_support",
+      "groups": [],
+      "certificates_refuted": 4
+    },
+    "seconds": 0.0024716000007174443,
+    "search": {},
+    "multiplier": "13/10"
+  },
+  "historical_pool_used": false,
+  "optimization_backends_imported": [],
+  "requested_multiplier": "13/10",
+  "original_graph_validation": {
+    "capital": 876,
+    "shared_access_feasible": true,
+    "excess_access": 0,
+    "access_violations": [],
+    "service_feasible": true,
+    "violating_periods": 0,
+    "total_unserved": 0,
+    "worst_unserved": 0,
+    "verified_periods": 525,
+    "original_flows": 525
+  },
+  "total_seconds": 5.514586999999665
+}

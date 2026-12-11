@@ -1,0 +1,12 @@
+{
+  "case": "new_4",
+  "ratio": "6/5",
+  "right": false,
+  "radius": 800,
+  "percent": 100,
+  "budget": 876,
+  "unsupported": [],
+  "onsite_menu_unmet_periods": 52,
+  "joint_menu_unmet_periods": 4,
+  "classification": "joint_menu"
+}

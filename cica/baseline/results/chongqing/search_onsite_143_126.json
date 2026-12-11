@@ -1,0 +1,116 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 43.45761870000024,
+  "bound": 4913.0,
+  "objective": 4913.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "search_onsite_143_126",
+  "seeded_cuts": 942,
+  "separated_supports": [
+    [
+      1780,
+      1781,
+      1797
+    ],
+    [
+      1323,
+      1357
+    ],
+    [
+      1721,
+      1722
+    ],
+    [
+      1002,
+      1030,
+      1031,
+      1063
+    ],
+    [
+      1588,
+      1605,
+      1606,
+      1627,
+      1628,
+      1629
+    ],
+    [
+      275,
+      276,
+      277
+    ],
+    [
+      1030,
+      1031,
+      1063
+    ],
+    [
+      628,
+      629
+    ],
+    [
+      2903,
+      2907
+    ],
+    [
+      1119,
+      1120,
+      1145
+    ],
+    [
+      1992,
+      1993
+    ],
+    [
+      623,
+      624
+    ],
+    [
+      2139,
+      2140
+    ],
+    [
+      1973,
+      1974
+    ],
+    [
+      1347,
+      1374
+    ],
+    [
+      3123,
+      3124
+    ],
+    [
+      2815,
+      2816
+    ],
+    [
+      2081,
+      2087
+    ],
+    [
+      2287,
+      2292
+    ]
+  ],
+  "mode": "full",
+  "capital_budget": null,
+  "lambda_endpoint": "143/126",
+  "right_contract": true,
+  "plan": "search_onsite_143_126.npy",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 525,
+    "legal_access": true,
+    "total_cost": 4913.0,
+    "new_cost": 0.0,
+    "onsite_count": 931,
+    "new_count": 0,
+    "worst": null
+  }
+}

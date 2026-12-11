@@ -1,0 +1,30 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 57.911296799999946,
+  "bound": 5907.0,
+  "objective": 5907.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "local_greedy20_repair",
+  "seeded_cuts": 1047,
+  "separated_supports": [],
+  "mode": "full",
+  "capital_budget": null,
+  "demand_sha256": "1bc35f24cc37973136fdaa34e2ab9a916a73e1fae513f8f22f2b121961974445",
+  "contract_periods": 525,
+  "plan": "local_greedy20_repair.npy",
+  "plan_sha256": "c7061d4f85e07171201821b11f9af507024f85463b0a2a42151419ca89af9e2c",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 525,
+    "legal_access": true,
+    "total_cost": 5907.0,
+    "new_cost": 130.0,
+    "onsite_count": 1045,
+    "new_count": 10,
+    "worst": null
+  }
+}

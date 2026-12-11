@@ -1,0 +1,11 @@
+{
+  "local_time": "2026-12-07T12:49:39",
+  "elapsed_seconds": 70.23228180000001,
+  "pid": 25516,
+  "rss_mib": 4932.47265625,
+  "peak_rss_mib": 5318.1875,
+  "peak_private_mib": 5766.97265625,
+  "cpu_seconds": 69.390625,
+  "available_gib": 4.160114288330078,
+  "time_limit_enabled": false
+}

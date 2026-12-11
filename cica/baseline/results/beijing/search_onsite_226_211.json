@@ -1,0 +1,29 @@
+{
+  "status": "feasible",
+  "solver_status": 10,
+  "seconds": 37.68489150000005,
+  "bound": null,
+  "objective": 2440.0,
+  "gap": null,
+  "nodes": 0.0,
+  "tag": "search_onsite_226_211",
+  "seeded_cuts": 471,
+  "separated_supports": [],
+  "mode": "full",
+  "capital_budget": null,
+  "lambda_endpoint": "226/211",
+  "right_contract": true,
+  "plan": "search_onsite_226_211.npy",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 527,
+    "legal_access": true,
+    "total_cost": 2440.0,
+    "new_cost": 0.0,
+    "onsite_count": 371,
+    "new_count": 0,
+    "worst": null
+  }
+}

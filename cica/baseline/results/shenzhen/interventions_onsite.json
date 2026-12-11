@@ -1,0 +1,32 @@
+[
+  {
+    "tag": "right_onsite_unconstrained_access",
+    "status": "infeasible",
+    "objective": null,
+    "bound": null
+  },
+  {
+    "tag": "right_onsite_targeted_access_plus4",
+    "status": "infeasible",
+    "objective": null,
+    "bound": null
+  },
+  {
+    "tag": "right_onsite_onsite_menu_plus6_plus8",
+    "status": "optimal",
+    "objective": 379.0,
+    "bound": 379.0
+  },
+  {
+    "tag": "right_onsite_joint_existing_candidates",
+    "status": "optimal",
+    "objective": 388.0,
+    "bound": 388.0
+  },
+  {
+    "tag": "right_onsite_radius1000",
+    "status": "optimal",
+    "objective": 211.0,
+    "bound": 211.0
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "status": "optimal",
+  "solver_status": 2,
+  "seconds": 49.13592390000031,
+  "bound": 5889.0,
+  "objective": 5889.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "tag": "cover_noncancelable_completion20",
+  "seeded_cuts": 1046,
+  "separated_supports": [
+    [
+      660,
+      661
+    ]
+  ],
+  "mode": "full",
+  "capital_budget": null,
+  "demand_sha256": "1bc35f24cc37973136fdaa34e2ab9a916a73e1fae513f8f22f2b121961974445",
+  "contract_periods": 525,
+  "plan": "cover_noncancelable_completion20.npy",
+  "plan_sha256": "4b4286c5eb3b15936bab590bb317b8b8c64fdcd24ca57ace444bc78114e4b261",
+  "original_graph_audit": {
+    "total_deficit": 0,
+    "worst_period_deficit": 0,
+    "unmet_periods": 0,
+    "periods": 525,
+    "legal_access": true,
+    "total_cost": 5889.0,
+    "new_cost": 130.0,
+    "onsite_count": 1045,
+    "new_count": 10,
+    "worst": null
+  }
+}
