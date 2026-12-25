@@ -22,6 +22,10 @@ def run(a):
         result,plan=engine.solve(target,data['quotas'],seconds=max(.01,deadline-perf_counter()))
         result.update(operating_oracle=engine.oracle.stats,generated_rows=len(engine.pool),
             finite_supports=[list(s) for s,n in engine.pool])
+    else:
+        import single_tree
+        single_tree.LocalOracle=BatchOracle
+        result,plan=single_tree.solve(data,target,base,deadline,root=False)
     solved=perf_counter();record.update(result);record['method']=a.method
     record['build_and_search_seconds']=solved-prepared
     save(folder/'search_outcome_before_verification.json',record)
@@ -41,6 +45,6 @@ def run(a):
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--city',choices=['shenzhen','beijing','shanghai','chongqing'],required=True);p.add_argument('--level',choices=['observed','shift4','shift16','shift64'],required=True)
     p.add_argument('--access',type=int,required=True);p.add_argument('--growth',type=int,default=120)
-    p.add_argument('--method',choices=['CICA-R','CICA-B'],default='CICA-R');p.add_argument('--replica',type=int,default=1)
+    p.add_argument('--method',choices=['CICA-R','CICA-B','BBC-multi'],default='CICA-R');p.add_argument('--replica',type=int,default=1)
     p.add_argument('--seconds',type=float,default=600);
     run(p.parse_args())
