@@ -3,6 +3,35 @@
 Code and data for multi-period EV charging infrastructure planning.
 No manuscript, LaTeX, bibliography or article figure PDF is distributed here.
 
+## CICA reproduction
+
+The four planning inputs and their SHA-256 manifest are in cica/data/inputs.
+See [input provenance](cica/data/README.md). Credit: Yu ruotao,
+https://doi.org/10.6084/m9.figshare.32917595.v1 (CC BY 4.0).
+No historical solutions or release archives are required for these commands.
+Use Python 3.12 from the repository root, with assertions enabled.
+
+```sh
+python -m pip install -r cica/stress/requirements.txt
+python cica/run.py --city shenzhen --method CICA --variant standard --seconds 600
+python cica/run.py --city shenzhen --method CICA --variant M3 --seconds 600
+python cica/stress/worker.py --city shenzhen --level shift16 --access 75 --method CICA-R
+```
+
+Replace shenzhen with beijing, shanghai or chongqing. Standard uses one cut per round.
+M3 adds query counters. Expected standard costs in the listed city order
+(Shenzhen, Beijing, Shanghai, Chongqing) are 876, 3354, 2456 and 5889.
+The stress implementation uses one witness per failing component, bitset dominance
+and exact reuse of unchanged investment components (CICA-R). CICA-B disables
+investment reuse. Use a fresh Python process for each call. The enhanced worker
+changes the contract index for that process. It uses a cooperative search
+deadline only. The original external memory and CPU controls are separate.
+Use observed, shift4 or shift16 with access 100 or 75 (percentage of quota).
+The shifted contracts are synthetic, generated locally with fixed seeds.
+At shift16 the corresponding costs are 936, 3538, 2670 and 6207 for both quotas.
+Results are written under cica/outputs. Increment --replica for repeated stress runs.
+Only status optimal with original graph validation certifies the reported cost.
+
 ## Four exact methods
 
 | Method | Four-city entrypoints | Core |
