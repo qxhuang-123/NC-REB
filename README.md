@@ -1,110 +1,86 @@
-## Four-city access pricing and temporal contracts
+# NC-REB: Common-Investment Planning and CICA
 
-**[Download four city databases and Excel-readable planning tables](https://github.com/qxhuang-123/NC-REB/releases/tag/cica-inputs-v1)** | [Original full archive](https://doi.org/10.6084/m9.figshare.32917595.v1)
+Code, processed four-city planning inputs, and reproducibility records for multi-period urban EV charging infrastructure common-investment planning under discrete engineering menus and shared grid-access quotas.
 
-[Pricing code, input plans and checks](cica/pricing/README.md) | [Four-city inputs](cica/data/inputs) | [CICA implementation](cica/code) | [Stress cases](cica/stress)
+**[Download four-city databases & Excel-readable planning tables (`cica-inputs-v1`)](https://github.com/qxhuang-123/NC-REB/releases/tag/cica-inputs-v1)** · **[Upstream raw archive (Yu, 2026, CC BY 4.0)](https://doi.org/10.6084/m9.figshare.32917595.v1)**
 
-The CR-BBC, D-MIP, HR-MIP and MILP folders in baseline/frozen are archived runs used for plan verification. Use the current entry points below for new runs.
+> No manuscript PDF, LaTeX source, or bibliography file is distributed here. Historical v0.1.0 `CR-BBC` / `D-MIP` / `HR-MIP` / `MILP` 154-contract archives are preserved cleanly under [`archive/v0.1.0_historical/`](archive/v0.1.0_historical/).
 
-# NC-REB: common-investment planning and CICA
+---
 
-Code and data for multi-period EV charging infrastructure planning.
-No manuscript, LaTeX, bibliography or article figure PDF is distributed here.
+## Repository Structure at a Glance
 
-## CICA reproduction
+| Path | Contents |
+|---|---|
+| [`methods/CICA/`](methods/CICA/) | **CICA** — dedicated MIP-solver-free exact algorithm (resource-block DP + 3-level certification) |
+| [`methods/B-and-BC/`](methods/B-and-BC/) | **B\&BC** — single-tree multi-cut Branch-and-Benders-Cut sharing the CICA batch certification engine |
+| [`methods/Benders-plus/`](methods/Benders-plus/) | **Benders+** — component-enhanced outer-loop Benders with local demand deduplication & plan reuse |
+| [`methods/Benders/`](methods/Benders/) | **Benders** — classical full-network outer-loop Benders with Gurobi integer master |
+| [`methods/Gurobi-MIP/`](methods/Gurobi-MIP/) | **Gurobi-MIP** — explicit edge-by-period flow MILP on investment-closed blocks |
+| [`cica/code/`](cica/code/) | Core Python implementations (`projection_native.py`, `exact_algorithm_benchmark.py`, `exact_fourcity_worker.py`, `laminar_projection.py`, etc.) |
+| [`cica/stress/`](cica/stress/) | 16x temporal stress tests (`CICA-R`, `CICA-B`, `BBC-multi` / `single_tree.py`, up to 8,432 periods & $2.12\times 10^8$ equiv. explicit flow variables) |
+| [`cica/pricing/`](cica/pricing/) | Four-city access-capital frontier verification, critical price audits, and publication-grade Figure 5 scripts (`draw_price_upgraded.py`) |
+| [`cica/data/inputs/`](cica/data/inputs/) | Four compact SHA-256 verified planning inputs (`shenzhen.npz`, `beijing.npz`, `shanghai.npz`, `chongqing.npz`) |
+| [`cica/recorded/`](cica/recorded/) | Unmodified historical run logs, resource monitors, and stopping rules ([`cica/RECORDED_RUNS.md`](cica/RECORDED_RUNS.md)) |
+| [`archive/v0.1.0_historical/`](archive/v0.1.0_historical/) | Archived v0.1.0 `CR-BBC`, `D-MIP`, `HR-MIP`, and `MILP` records (kept for auditability; not relabeled CICA) |
 
-The four planning inputs and their SHA-256 manifest are in cica/data/inputs.
-See [input provenance](cica/data/README.md). Credit: Yu ruotao,
-https://doi.org/10.6084/m9.figshare.32917595.v1 (CC BY 4.0).
-No historical solutions or release archives are required for these commands.
-Use Python 3.12 from the repository root, with assertions enabled.
+---
+
+## Five Exact Methods (Quick Start)
+
+Use Python 3.12 from the repository root (with assertions enabled). CICA does **not** import `gurobipy`, `highspy`, or `scipy.optimize`; `Gurobi-MIP`, `Benders`, `Benders+`, and `B&BC` require a valid Gurobi license.
 
 ```sh
-python -m pip install -r cica/stress/requirements.txt
-python cica/run.py --city shenzhen --method CICA --variant standard --seconds 600
-python cica/run.py --city shenzhen --method CICA --variant M3 --seconds 600
-python cica/stress/worker.py --city shenzhen --level shift16 --access 75 --method CICA-R
+python -m pip install -r cica/requirements.txt
+python cica/run.py --check-inputs
 ```
 
-Replace shenzhen with beijing, shanghai or chongqing. Standard uses one cut per round.
-M3 adds query counters. Expected standard costs in the listed city order
-(Shenzhen, Beijing, Shanghai, Chongqing) are 876, 3354, 2456 and 5889.
-The stress implementation uses one witness per failing component, bitset dominance
-and exact reuse of unchanged investment components (CICA-R). CICA-B disables
-investment reuse. Use a fresh Python process for each call. The enhanced worker
-changes the contract index for that process. It uses a cooperative search
-deadline only. The original external memory and CPU controls are separate.
-Use observed, shift4 or shift16 with access 100 or 75 (percentage of quota).
-The shifted contracts are synthetic, generated locally with fixed seeds.
-At shift16 the corresponding costs are 936, 3538, 2670 and 6207 for both quotas.
-Results are written under cica/outputs. Increment --replica for repeated stress runs.
-Only status optimal with original graph validation certifies the reported cost.
+### 1. Standard Four-City Exact Benchmarks (Table 4)
 
-## Four exact methods
+Replace `shenzhen` with `beijing`, `shanghai`, or `chongqing`. Certified global optimal standardized capitals under the 20% nominal growth joint policy are **876** (Shenzhen), **3,354** (Beijing), **2,456** (Shanghai), and **5,889** (Chongqing).
 
-| Method | Four-city entrypoints | Core |
-|---|---|---|
-| CICA | cica/methods/CICA/{city}.py | Finite-menu DP with exact spatial certification |
-| Gurobi-MIP | cica/methods/Gurobi-MIP/{city}.py | Time/edge flow MILP on investment-closed blocks |
-| Benders | cica/methods/Benders/{city}.py | Integer master and original-network period cuts |
-| Benders-plus | cica/methods/Benders-plus/{city}.py | Component separation and identical-plan reuse |
+```sh
+python methods/CICA/shenzhen.py --seconds 600
+python methods/B-and-BC/shenzhen.py --level observed --access 100 --seconds 600
+python methods/Benders-plus/shenzhen.py --seconds 600
+python methods/Benders/shenzhen.py --seconds 600
+python methods/Gurobi-MIP/shenzhen.py --seconds 600
+```
 
-Cities: shenzhen, beijing, shanghai, chongqing.
-All methods enforce the same menus, shared access and complete design demand.
+### 2. Three-Level Certification Ablation (Table 5: M0–M3)
 
-    python -m pip install -r cica/requirements.txt
-    python cica/run.py --check-inputs
-    python cica/fetch_data.py
-    python cica/methods/CICA/shenzhen.py --seconds 120
-    python cica/methods/Gurobi-MIP/shenzhen.py --seconds 120
-    python cica/methods/Benders/beijing.py --seconds 120
-    python cica/methods/Benders-plus/shanghai.py --seconds 120
-    python cica/verify.py
+```sh
+python methods/CICA/beijing.py --variant M0 --seconds 600
+python methods/CICA/beijing.py --variant M1 --seconds 600
+python methods/CICA/beijing.py --variant M2 --seconds 600
+python methods/CICA/beijing.py --variant M3 --seconds 600
+```
 
-Gurobi requires a separate valid license. CICA does not import Gurobi, HiGHS or scipy.optimize.
-Menus, fees and access quotas are planning scenarios, not calibrated physical-grid costs.
+- `M0`: original-graph max-flow certification
+- `M1`: identical-neighborhood service core + laminar linear-time recurrence
+- `M2`: add coordinate-wise local maximal contract reduction
+- `M3`: add cross-plan historical feasible-load reuse (full 3-level certification)
 
-## Data and records
+### 3. 16x Temporal Synchronicity Stress Tests (Table 6: up to $2.12\times 10^8$ equiv. flow variables)
 
-Four compact inputs are included in cica/data/inputs/. Their manifest contains SHA256s.
-Original data: Yu ruotao, DOI 10.6084/m9.figshare.32917595.v1, CC BY 4.0.
-See [data provenance](cica/data/README.md). Full raw databases are not required.
-Final-figure table data are in cica/data/figure_tables/.
+```sh
+python cica/stress/worker.py --city shanghai --level shift16 --access 100 --method CICA-R --seconds 600
+python cica/stress/worker.py --city shanghai --level shift16 --access 100 --method BBC-multi --seconds 600
+```
 
-cica/recorded/ preserves actual historical results, returned plans, progress and resources.
-Algorithm time excludes preprocessing but includes build/search and final original-network checks.
-Process wall time is separate. Memory is peak sampled RSS; private bytes are measured separately.
-See [cohort stopping rules](cica/RECORDED_RUNS.md).
+Use `--level observed | shift4 | shift16` and `--access 100 | 75`. At `shift16`, certified optimal capitals are **936** (Shenzhen), **3,538** (Beijing), **2,670** (Shanghai), and **6,207** (Chongqing) for both 100% and 75% access quotas.
 
-## Scaling and ablation
+### 4. Access Pricing Frontier & Upgraded Figure 5 (Section 6)
 
-    python cica/run.py --city shanghai --method CICA --radius 2800 --variant active --seconds 600
-    python cica/run.py --city shanghai --method Benders-plus --radius 2800 --seconds 600
-    python cica/run.py --city beijing --method CICA --variant M0 --seconds 120
-    python cica/run.py --city beijing --method CICA --variant M1 --seconds 120
-    python cica/run.py --city beijing --method CICA --variant M2 --seconds 120
-    python cica/run.py --city beijing --method CICA --variant M3 --seconds 120
+```sh
+python cica/pricing/priceaudit.py
+python cica/pricing/draw_price_upgraded.py
+```
 
-M0: original graph; M1: service core plus laminar recurrences;
-M2: add maximal contracts; M3: add history certification.
-The active variant adds aggregate-load history and removes currently zero-capacity supply classes.
-A billion equivalent explicit-flow variables do not mean CICA materializes those variables.
+---
 
-New runs only write cica/outputs/ and never overwrite saved runs.
-The portable CLI defaults to 6 GiB private memory and no system-available-memory guard.
-Add --minimum-system-free-gib 1.5 to reproduce that guard.
-The outer wall guard is algorithm budget plus 60 seconds. Choose a new --output for another run.
-Historical cohorts have distinct protocols. Interrupted trials are not relabeled infeasible or TL.
+## Data Provenance & Licensing
 
-## Historical study
-
-The original CR-BBC/D-MIP/HR-MIP 154-contract study is preserved in
-[v0.1.0](https://github.com/qxhuang-123/NC-REB/releases/tag/v0.1.0) and git history.
-It is not relabeled CICA. Historical recorded outcomes remain under results/.
-Management routines and engineering evidence are in cica/code/, cica/baseline/code/,
-cica/results/ and cica/baseline/results/. See cica/MANAGEMENT.md.
-
-Code: MIT. Data: separately attributed CC BY 4.0. Solver licenses and credentials are excluded.
-
-Historical engineering arrays are distributed as checksum-verified data-only release assets.
-Run python cica/fetch_data.py before verification or management replay. The four compact planning inputs remain in Git.
+- **Processed planning inputs**: Four compact `.npz` files (`cica/data/inputs/`) with SHA-256 manifest, plus Excel-readable CSV archives (`*_Excel.zip`) and per-city SQLite databases in Release [`cica-inputs-v1`](https://github.com/qxhuang-123/NC-REB/releases/tag/cica-inputs-v1). See [`cica/data/README.md`](cica/data/README.md).
+- **Upstream raw observations**: Yu ruotao (2026), *A spatiotemporal dataset of electric vehicle charging station utilization in four major Chinese cities*, Figshare DOI [`10.6084/m9.figshare.32917595.v1`](https://doi.org/10.6084/m9.figshare.32917595.v1), licensed under **CC BY 4.0**. Processed planning inputs aggregate stations onto 500 m demand grids, 800 m service radii, and 2 km shared access groups; engineering menus and access quotas are standardized planning scenarios.
+- **License**: Code under MIT License; processed planning data attributed under CC BY 4.0. Solver licenses and credentials are excluded.
