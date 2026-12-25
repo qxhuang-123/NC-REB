@@ -1,0 +1,422 @@
+{
+  "city": "shanghai",
+  "source": "cica/data/inputs/shanghai.npz",
+  "source_sha256": "3075c9e3a4e565f43db42b3953f7e804e6cd4802dc677ac5b64a1887de4c978a",
+  "split_date": "2026-02-21",
+  "original_sites": 4400,
+  "new_sites": 2784,
+  "sites": 7184,
+  "cells": 2784,
+  "service_edges": 25156,
+  "periods": 526,
+  "access_groups": 857,
+  "level": "observed",
+  "scenario_kind": "observed",
+  "seed": 2026121209,
+  "temporal_multiplier": 1,
+  "original_periods": 526,
+  "radius_m": 800,
+  "access_percent": 75,
+  "growth_percent": 120,
+  "demand_sha256": "e5f05149feec8097b2421a08517080c81a69b74575309b350fc2ad0100541f13",
+  "offsets_sha256": null,
+  "per_cell_maximum_preserved": true,
+  "per_cell_histogram_preserved_per_replica": true,
+  "explicit_flow_equivalent": 13232056,
+  "interpretation": "synthetic synchrony stress on real city geometry, not observed annual data; cannot assert realistic spatial correlations",
+  "method": "CICA-R",
+  "replica": 1,
+  "input_generation_seconds": 0.26792199999908917,
+  "budget_seconds": 600.0,
+  "initial_pool": "positive singleton spatial requirements; no archived solution or supports",
+  "cold_start": true,
+  "threads": 1,
+  "optimizer_seed": 0,
+  "contract_index": "exact coordinate-dominance bitsets, shared by all compared methods",
+  "status": "optimal",
+  "cost": 2456,
+  "rounds": 3,
+  "batch_spatial_rows_added": 75,
+  "lower_bound": 2456,
+  "seconds": 24.972382999998445,
+  "search": {
+    "largest_frontier": 108,
+    "component_solution_cache_misses": 333,
+    "dp_merge_trials": 4140,
+    "dp_states_retained": 1594,
+    "component_solution_cache_hits": 561
+  },
+  "operating_oracle": {
+    "topology_seconds": 0.23587679999945976,
+    "contract_seconds": 1.9435221000003366,
+    "requests": 3,
+    "profile_hits": 1246,
+    "profile_misses": 737,
+    "flows": 12792,
+    "formula_calls": 772,
+    "capacity_aggregations": 1488,
+    "original_local_rows": 347686,
+    "unique_local_rows": 84812,
+    "maximal_local_rows": 13488,
+    "certificate_seconds": 22.64403869999842,
+    "early_failures": 75
+  },
+  "generated_rows": 75,
+  "finite_supports": [
+    [
+      1155,
+      1188
+    ],
+    [
+      189,
+      190,
+      191,
+      210,
+      211,
+      224
+    ],
+    [
+      621,
+      622
+    ],
+    [
+      1218,
+      1506,
+      1554
+    ],
+    [
+      2399,
+      2400,
+      2418
+    ],
+    [
+      1170,
+      1171
+    ],
+    [
+      2370,
+      2371
+    ],
+    [
+      714,
+      757,
+      758
+    ],
+    [
+      2647,
+      2656,
+      2657,
+      2658
+    ],
+    [
+      2186,
+      2203
+    ],
+    [
+      2764,
+      2765,
+      2769,
+      2772,
+      2776,
+      2778
+    ],
+    [
+      2102,
+      2126,
+      2145,
+      2146,
+      2147
+    ],
+    [
+      637,
+      659,
+      660,
+      687
+    ],
+    [
+      693,
+      694
+    ],
+    [
+      2712,
+      2721
+    ],
+    [
+      527,
+      548
+    ],
+    [
+      2257,
+      2276
+    ],
+    [
+      1182,
+      1183
+    ],
+    [
+      26,
+      27,
+      28
+    ],
+    [
+      753,
+      754,
+      755,
+      756,
+      784
+    ],
+    [
+      2253,
+      2269,
+      2270,
+      2291,
+      2308
+    ],
+    [
+      1425,
+      1460
+    ],
+    [
+      262,
+      283,
+      302
+    ],
+    [
+      2330,
+      2351
+    ],
+    [
+      2500,
+      2510,
+      2511,
+      2520
+    ],
+    [
+      122,
+      130,
+      146,
+      147
+    ],
+    [
+      1622,
+      1623,
+      1660,
+      1661
+    ],
+    [
+      2160,
+      2161,
+      2178
+    ],
+    [
+      2617,
+      2618
+    ],
+    [
+      219,
+      229
+    ],
+    [
+      603,
+      604
+    ],
+    [
+      2704,
+      2709
+    ],
+    [
+      2083,
+      2108,
+      2130
+    ],
+    [
+      934,
+      935,
+      968
+    ],
+    [
+      1593,
+      1594
+    ],
+    [
+      2444,
+      2459
+    ],
+    [
+      657,
+      682
+    ],
+    [
+      77,
+      82
+    ],
+    [
+      414,
+      441
+    ],
+    [
+      1031,
+      1055
+    ],
+    [
+      2012,
+      2013
+    ],
+    [
+      2735,
+      2740
+    ],
+    [
+      1791,
+      1823
+    ],
+    [
+      897,
+      933
+    ],
+    [
+      404,
+      405
+    ],
+    [
+      336,
+      337
+    ],
+    [
+      2197,
+      2209
+    ],
+    [
+      500,
+      501
+    ],
+    [
+      2389,
+      2409
+    ],
+    [
+      2611,
+      2626
+    ],
+    [
+      2762,
+      2766
+    ],
+    [
+      79,
+      87
+    ],
+    [
+      270,
+      271
+    ],
+    [
+      2255,
+      2273
+    ],
+    [
+      782,
+      814
+    ],
+    [
+      2015,
+      2016
+    ],
+    [
+      624,
+      646
+    ],
+    [
+      2683,
+      2688
+    ],
+    [
+      1658,
+      1695
+    ],
+    [
+      1667,
+      1697
+    ],
+    [
+      208,
+      209
+    ],
+    [
+      2770,
+      2773
+    ],
+    [
+      1348,
+      1383
+    ],
+    [
+      1273,
+      1310
+    ],
+    [
+      2759,
+      2761
+    ],
+    [
+      177,
+      188
+    ],
+    [
+      2296,
+      2317
+    ],
+    [
+      2169,
+      2185
+    ],
+    [
+      358,
+      375
+    ],
+    [
+      2237,
+      2238
+    ],
+    [
+      2122,
+      2139
+    ],
+    [
+      1102,
+      1103
+    ],
+    [
+      2764,
+      2765,
+      2769
+    ],
+    [
+      2048,
+      2080
+    ],
+    [
+      755,
+      756,
+      784
+    ]
+  ],
+  "build_and_search_seconds": 25.380038200000854,
+  "original_graph_validation": {
+    "capital": 2456,
+    "shared_access_feasible": true,
+    "excess_access": 0,
+    "access_violations": [],
+    "service_feasible": true,
+    "violating_periods": 0,
+    "total_unserved": 0,
+    "worst_unserved": 0,
+    "verified_periods": 526,
+    "original_flows": 526
+  },
+  "plan_sha256": "fdd312c05f75cec6b420579a9dedc038b77a317575b8f9b3ec373db0a06d62bd",
+  "verification_seconds": 5.328223900000012,
+  "total_seconds": 30.708262100000866,
+  "end_to_end_seconds": 30.976184099999955,
+  "optimization_backends_imported": []
+}

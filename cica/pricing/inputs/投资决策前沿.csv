@@ -1,0 +1,19 @@
+﻿city,level,threshold_percent,stress_percent,locked_extra,added_access,capital,premium,edited_sites,groups,replay
+shenzhen,observed,50,49,8,8,876,0,0,"{""108"": 1, ""184"": 1, ""212"": 1, ""248"": 1, ""313"": 1, ""342"": 1, ""354"": 1, ""356"": 1}",identical validated plan
+shenzhen,shift4,50,49,8,8,896,0,0,"{""108"": 1, ""184"": 1, ""212"": 1, ""248"": 1, ""313"": 1, ""342"": 1, ""354"": 1, ""356"": 1}",identical validated plan
+shenzhen,shift16,50,49,8,8,936,0,0,"{""108"": 1, ""184"": 1, ""212"": 1, ""248"": 1, ""313"": 1, ""342"": 1, ""354"": 1, ""356"": 1}",identical validated plan
+beijing,observed,75,74,4,2,3354,0,2,"{""155"": 1, ""613"": 1}",fresh
+beijing,shift4,75,74,4,2,3459,0,2,"{""155"": 1, ""613"": 1}",fresh
+beijing,shift16,75,74,5,2,3538,0,4,"{""155"": 1, ""613"": 1}",fresh
+shanghai,observed,67,66,2,1,2458,2,2,"{""83"": 1}",identical validated plan
+shanghai,observed,67,66,2,2,2456,0,0,"{""83"": 1, ""190"": 1}",identical validated plan
+shanghai,shift4,67,66,2,1,2524,2,2,"{""83"": 1}",identical validated plan
+shanghai,shift4,67,66,2,2,2522,0,0,"{""83"": 1, ""190"": 1}",identical validated plan
+shanghai,shift16,67,66,2,2,2670,0,0,"{""83"": 1, ""190"": 1}",identical validated plan
+chongqing,observed,75,74,8,2,5894,5,7,"{""241"": 1, ""937"": 1}",fresh
+chongqing,observed,75,74,8,3,5889,0,4,"{""241"": 1, ""305"": 1, ""937"": 1}",identical validated plan
+chongqing,shift4,75,74,11,3,6040,7,11,"{""241"": 1, ""851"": 1, ""937"": 1}",fresh
+chongqing,shift4,75,74,11,4,6035,2,8,"{""241"": 1, ""305"": 1, ""851"": 1, ""937"": 1}",fresh
+chongqing,shift4,75,74,11,5,6033,0,6,"{""241"": 1, ""305"": 1, ""851"": 1, ""934"": 1, ""937"": 1}",fresh
+chongqing,shift16,75,74,13,3,6212,5,13,"{""241"": 1, ""851"": 1, ""937"": 1}",fresh
+chongqing,shift16,75,74,13,4,6207,0,10,"{""241"": 1, ""305"": 1, ""851"": 1, ""937"": 1}",fresh

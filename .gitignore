@@ -30,3 +30,4 @@ research/four_methods_batch_20261109/*.resource.json
 *.pptx
 cica/outputs/
 !cica/data/inputs/*.npz
+/cica/pricing/outputs/

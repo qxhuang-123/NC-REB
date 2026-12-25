@@ -1,0 +1,543 @@
+{
+  "city": "beijing",
+  "source": "cica/data/inputs/beijing.npz",
+  "source_sha256": "1ed6f34eeadd39930135d3bdf5e7732cbb6b33d76c7647c2809b64ebeadbaca7",
+  "split_date": "2026-02-21",
+  "original_sites": 3845,
+  "new_sites": 2654,
+  "sites": 6499,
+  "cells": 2654,
+  "service_edges": 20027,
+  "periods": 527,
+  "access_groups": 1008,
+  "level": "observed",
+  "scenario_kind": "observed",
+  "seed": 2026121208,
+  "temporal_multiplier": 1,
+  "original_periods": 527,
+  "radius_m": 800,
+  "access_percent": 75,
+  "growth_percent": 120,
+  "demand_sha256": "5e47761a6804f39e940f6344471471be86126e467e1a0eb6976472b7654be8a9",
+  "offsets_sha256": null,
+  "per_cell_maximum_preserved": true,
+  "per_cell_histogram_preserved_per_replica": true,
+  "explicit_flow_equivalent": 10554229,
+  "interpretation": "synthetic synchrony stress on real city geometry, not observed annual data; cannot assert realistic spatial correlations",
+  "method": "CICA-R",
+  "replica": 1,
+  "input_generation_seconds": 0.27076950000082434,
+  "budget_seconds": 600.0,
+  "initial_pool": "positive singleton spatial requirements; no archived solution or supports",
+  "cold_start": true,
+  "threads": 1,
+  "optimizer_seed": 0,
+  "contract_index": "exact coordinate-dominance bitsets, shared by all compared methods",
+  "status": "optimal",
+  "cost": 3354,
+  "rounds": 5,
+  "batch_spatial_rows_added": 101,
+  "lower_bound": 3354,
+  "seconds": 27.105817200001184,
+  "search": {
+    "largest_frontier": 92,
+    "component_solution_cache_misses": 466,
+    "dp_merge_trials": 7866,
+    "dp_states_retained": 2671,
+    "component_solution_cache_hits": 1583
+  },
+  "operating_oracle": {
+    "topology_seconds": 0.2528543999997055,
+    "contract_seconds": 2.8405395000008866,
+    "requests": 5,
+    "profile_hits": 3343,
+    "profile_misses": 962,
+    "flows": 11174,
+    "formula_calls": 1004,
+    "capacity_aggregations": 3645,
+    "original_local_rows": 453747,
+    "unique_local_rows": 66821,
+    "maximal_local_rows": 12060,
+    "certificate_seconds": 23.494188500000746,
+    "early_failures": 101
+  },
+  "generated_rows": 101,
+  "finite_supports": [
+    [
+      626,
+      627,
+      701
+    ],
+    [
+      950,
+      951,
+      1247,
+      1248,
+      1249,
+      1250,
+      1251,
+      1252,
+      1276,
+      1277,
+      1278
+    ],
+    [
+      1866,
+      1867
+    ],
+    [
+      1552,
+      1553
+    ],
+    [
+      260,
+      276
+    ],
+    [
+      604,
+      628,
+      650,
+      678
+    ],
+    [
+      1493,
+      1511,
+      1540
+    ],
+    [
+      2365,
+      2366
+    ],
+    [
+      635,
+      656,
+      657
+    ],
+    [
+      1561,
+      1585
+    ],
+    [
+      2206,
+      2231
+    ],
+    [
+      2127,
+      2151,
+      2171
+    ],
+    [
+      1815,
+      1840
+    ],
+    [
+      1186,
+      1187,
+      1209
+    ],
+    [
+      70,
+      75,
+      76
+    ],
+    [
+      1342,
+      1379
+    ],
+    [
+      231,
+      232
+    ],
+    [
+      1402,
+      1403
+    ],
+    [
+      1733,
+      1734,
+      1749,
+      1750,
+      1778
+    ],
+    [
+      2109,
+      2125,
+      2142
+    ],
+    [
+      2292,
+      2305,
+      2306,
+      2320,
+      2338,
+      2352
+    ],
+    [
+      2291,
+      2304,
+      2319,
+      2336
+    ],
+    [
+      1718,
+      1742,
+      1743,
+      1744,
+      1765
+    ],
+    [
+      808,
+      809,
+      810,
+      846
+    ],
+    [
+      2503,
+      2510,
+      2517,
+      2522
+    ],
+    [
+      1907,
+      1908,
+      1909,
+      1940,
+      1970
+    ],
+    [
+      352,
+      368
+    ],
+    [
+      324,
+      331,
+      332,
+      333
+    ],
+    [
+      263,
+      264,
+      265,
+      279
+    ],
+    [
+      721,
+      722,
+      747,
+      748
+    ],
+    [
+      282,
+      283
+    ],
+    [
+      1735,
+      1752
+    ],
+    [
+      1234,
+      1259,
+      1284
+    ],
+    [
+      1263,
+      1264,
+      1265
+    ],
+    [
+      1357,
+      1358,
+      1359
+    ],
+    [
+      1463,
+      1464
+    ],
+    [
+      1404,
+      1433,
+      1434
+    ],
+    [
+      87,
+      96
+    ],
+    [
+      388,
+      404,
+      420
+    ],
+    [
+      475,
+      502,
+      503
+    ],
+    [
+      38,
+      40,
+      41
+    ],
+    [
+      1058,
+      1099
+    ],
+    [
+      393,
+      411
+    ],
+    [
+      151,
+      152
+    ],
+    [
+      1260,
+      1261
+    ],
+    [
+      2264,
+      2299
+    ],
+    [
+      607,
+      608
+    ],
+    [
+      1560,
+      1584
+    ],
+    [
+      821,
+      862
+    ],
+    [
+      2403,
+      2404
+    ],
+    [
+      2646,
+      2648
+    ],
+    [
+      2326,
+      2327
+    ],
+    [
+      970,
+      971
+    ],
+    [
+      2390,
+      2391
+    ],
+    [
+      2118,
+      2130
+    ],
+    [
+      2038,
+      2057
+    ],
+    [
+      1731,
+      1747
+    ],
+    [
+      218,
+      219
+    ],
+    [
+      2443,
+      2448
+    ],
+    [
+      2560,
+      2566
+    ],
+    [
+      176,
+      177
+    ],
+    [
+      2505,
+      2511
+    ],
+    [
+      2401,
+      2408
+    ],
+    [
+      2481,
+      2482
+    ],
+    [
+      719,
+      745
+    ],
+    [
+      2144,
+      2159
+    ],
+    [
+      63,
+      64
+    ],
+    [
+      1343,
+      1344
+    ],
+    [
+      334,
+      335
+    ],
+    [
+      1885,
+      1903
+    ],
+    [
+      267,
+      291
+    ],
+    [
+      1178,
+      1179
+    ],
+    [
+      1884,
+      1902
+    ],
+    [
+      2618,
+      2623
+    ],
+    [
+      633,
+      634
+    ],
+    [
+      2625,
+      2626
+    ],
+    [
+      1267,
+      1289
+    ],
+    [
+      2143,
+      2158
+    ],
+    [
+      2227,
+      2228
+    ],
+    [
+      2126,
+      2149
+    ],
+    [
+      2542,
+      2546
+    ],
+    [
+      683,
+      712
+    ],
+    [
+      899,
+      900
+    ],
+    [
+      2528,
+      2531
+    ],
+    [
+      2121,
+      2135
+    ],
+    [
+      1360,
+      1361
+    ],
+    [
+      2551,
+      2552
+    ],
+    [
+      2094,
+      2108
+    ],
+    [
+      659,
+      660
+    ],
+    [
+      2092,
+      2107
+    ],
+    [
+      2278,
+      2294
+    ],
+    [
+      597,
+      615
+    ],
+    [
+      2008,
+      2009
+    ],
+    [
+      626,
+      627
+    ],
+    [
+      1439,
+      1470
+    ],
+    [
+      1733,
+      1734
+    ],
+    [
+      2503,
+      2510
+    ],
+    [
+      588,
+      626,
+      627
+    ],
+    [
+      1439,
+      1470,
+      1493,
+      1511,
+      1540
+    ],
+    [
+      2517,
+      2522
+    ],
+    [
+      573,
+      586
+    ]
+  ],
+  "build_and_search_seconds": 27.507457499999873,
+  "original_graph_validation": {
+    "capital": 3354,
+    "shared_access_feasible": true,
+    "excess_access": 0,
+    "access_violations": [],
+    "service_feasible": true,
+    "violating_periods": 0,
+    "total_unserved": 0,
+    "worst_unserved": 0,
+    "verified_periods": 527,
+    "original_flows": 527
+  },
+  "plan_sha256": "eebbba5c7fd70f49abd92a3389177907e3d5af38df4ad0d6d35bcfaf9b344d61",
+  "verification_seconds": 5.500440300000264,
+  "total_seconds": 33.00789780000014,
+  "end_to_end_seconds": 33.27866730000096,
+  "optimization_backends_imported": []
+}

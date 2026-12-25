@@ -1,3 +1,9 @@
+## Four-city access pricing and temporal contracts
+
+[Pricing code, input plans and checks](cica/pricing/README.md) | [Four-city inputs](cica/data/inputs) | [CICA implementation](cica/code) | [Stress cases](cica/stress)
+
+The CR-BBC, D-MIP, HR-MIP and MILP folders in baseline/frozen are archived runs used for plan verification. Use the current entry points below for new runs.
+
 # NC-REB: common-investment planning and CICA
 
 Code and data for multi-period EV charging infrastructure planning.

@@ -1,0 +1,164 @@
+{
+  "city": "shenzhen",
+  "source": "cica/data/inputs/shenzhen.npz",
+  "source_sha256": "690afdf4ee1635a461aa70ccb9d0180a4f818e84387baa4e6f6bc248047931a2",
+  "split_date": "2026-02-21",
+  "original_sites": 2395,
+  "new_sites": 1475,
+  "sites": 3870,
+  "cells": 1475,
+  "service_edges": 14514,
+  "periods": 525,
+  "access_groups": 359,
+  "level": "observed",
+  "scenario_kind": "observed",
+  "seed": 2026121207,
+  "temporal_multiplier": 1,
+  "original_periods": 525,
+  "radius_m": 800,
+  "access_percent": 75,
+  "growth_percent": 120,
+  "demand_sha256": "8b7d590b690f9c5518c8165fc4f80abebf3ab7c8d21ec0adbb37ceae73f77597",
+  "offsets_sha256": null,
+  "per_cell_maximum_preserved": true,
+  "per_cell_histogram_preserved_per_replica": true,
+  "explicit_flow_equivalent": 7619850,
+  "interpretation": "synthetic synchrony stress on real city geometry, not observed annual data; cannot assert realistic spatial correlations",
+  "method": "CICA-R",
+  "replica": 1,
+  "input_generation_seconds": 0.11036849999982223,
+  "budget_seconds": 600.0,
+  "initial_pool": "positive singleton spatial requirements; no archived solution or supports",
+  "cold_start": true,
+  "threads": 1,
+  "optimizer_seed": 0,
+  "contract_index": "exact coordinate-dominance bitsets, shared by all compared methods",
+  "status": "optimal",
+  "cost": 876,
+  "rounds": 2,
+  "batch_spatial_rows_added": 18,
+  "lower_bound": 876,
+  "seconds": 9.61206680000032,
+  "search": {
+    "largest_frontier": 54,
+    "component_solution_cache_misses": 90,
+    "dp_merge_trials": 1863,
+    "dp_states_retained": 709,
+    "component_solution_cache_hits": 69
+  },
+  "operating_oracle": {
+    "topology_seconds": 0.11676110000007611,
+    "contract_seconds": 0.90989190000073,
+    "requests": 2,
+    "profile_hits": 186,
+    "profile_misses": 222,
+    "flows": 6927,
+    "formula_calls": 251,
+    "capacity_aggregations": 272,
+    "original_local_rows": 107100,
+    "unique_local_rows": 38362,
+    "maximal_local_rows": 7159,
+    "certificate_seconds": 8.605235899998661,
+    "early_failures": 18
+  },
+  "generated_rows": 18,
+  "finite_supports": [
+    [
+      677,
+      696,
+      711
+    ],
+    [
+      336,
+      350
+    ],
+    [
+      859,
+      874
+    ],
+    [
+      1231,
+      1232
+    ],
+    [
+      1108,
+      1112
+    ],
+    [
+      1298,
+      1305,
+      1306
+    ],
+    [
+      779,
+      803,
+      816
+    ],
+    [
+      585,
+      591
+    ],
+    [
+      93,
+      94,
+      113,
+      114
+    ],
+    [
+      1165,
+      1175,
+      1176
+    ],
+    [
+      883,
+      884,
+      896
+    ],
+    [
+      1052,
+      1066
+    ],
+    [
+      1100,
+      1101
+    ],
+    [
+      761,
+      802
+    ],
+    [
+      1420,
+      1425
+    ],
+    [
+      1440,
+      1444
+    ],
+    [
+      274,
+      275
+    ],
+    [
+      463,
+      464
+    ]
+  ],
+  "build_and_search_seconds": 9.801514700000553,
+  "original_graph_validation": {
+    "capital": 876,
+    "shared_access_feasible": true,
+    "excess_access": 0,
+    "access_violations": [],
+    "service_feasible": true,
+    "violating_periods": 0,
+    "total_unserved": 0,
+    "worst_unserved": 0,
+    "verified_periods": 525,
+    "original_flows": 525
+  },
+  "plan_sha256": "50c12940284f98305fa83bad957a88113663945bd3e29d23242a085958e48d50",
+  "verification_seconds": 2.1993280999995477,
+  "total_seconds": 12.0008428000001,
+  "end_to_end_seconds": 12.111211299999923,
+  "optimization_backends_imported": []
+}
